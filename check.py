@@ -1229,8 +1229,12 @@ if JAN_LATER and shutil.which("node"):       # "Fits before January 8 if you sta
     except (ValueError, subprocess.SubprocessError) as e:
         problems.append(f"the January box's script could not be run in node: {e}")
 
+if '/[?&]from=(letter|owner-test)(?:&|$)/.test(location.search))history.replaceState(' not in build.ANALYTICS or 'contains "from=letter"' not in next(p["body"] for p in pages if p["slug"] == "privacy"):
+    problems.append("analytics.html no longer counts a visit from an email of ours (from=letter), or the privacy page no longer says so")
+
 if "--built" in sys.argv:       # what stays in the reader's browser: a number of people and a payday, in the tab's own memory, and two pages say so (2026-12-22)
     _keeps = {f'sessionStorage.{x}' for x in ('getItem("payday")', 'setItem("payday",p)')}
+    _letter = {f'sessionStorage.{x}' for x in ('getItem("letter-"+i)', 'setItem("letter-"+i,v)')}      # a letter's company, business and client number; never its last payday, which would stop payroll unseen
     for p in pages:
         f = (docs if p["slug"] == "index" else docs / p["slug"]) / "index.html"
         h = f.read_text() if f.exists() else ""
@@ -1238,7 +1242,10 @@ if "--built" in sys.argv:       # what stays in the reader's browser: a number o
         has = any(f'id="{i}"' in rest for i in build.PEOPLE_FIELDS)
         if has != (rest != h) or (has and h.find(build.PEOPLE_JS) > h.find("</head>")):
             problems.append(f"{p['slug']}: a tool asks for a number of people and the head's script that keeps it is not there, or the other way round")
-        other = set(re.findall(r"(?:session|local)Storage[.\[][^;}]*?\)", rest)) - _keeps
+        said = set(re.findall(r"(?:session|local)Storage[.\[][^;}]*?\)", rest))
+        if ('id="rr-l"' in rest) != (_letter <= said) or ('id="rr-l"' in rest and (rest.count('["rr-c","rr-b","rr-n"].forEach(') != 1 or rest.count("keep(i,") != 3)):
+            problems.append(f"{p['slug']}: a letter keeps something other than the company, the business and the client number in the reader's tab")
+        other = said - _keeps - (_letter if 'id="rr-l"' in rest else set())
         if other or "document.cookie" in rest:
             problems.append(f"{p['slug']}: a script keeps something else in the reader's browser: {', '.join(sorted(other))[:120]}")
         for i in build.PEOPLE_FIELDS:
@@ -1246,8 +1253,8 @@ if "--built" in sys.argv:       # what stays in the reader's browser: a number o
             if f'id="{i}"' in rest and not (m and "people" in m[1].lower()):
                 problems.append(f"{p['slug']}: the field {i} is kept as a number of people, and its label does not ask for one: {m and m[1]!r}")
     for slug in ("privacy", "disclosure"):
-        if "stay in the browser tab you are using" not in next(p["body"] for p in pages if p["slug"] == slug):
-            problems.append(f"{slug}: does not say that the number of people and the payday stay in the browser tab")
+        if "The number of people you type into a tool, the first payday you pick, and the company, your business and the client number you type into a letter also stay in the browser tab you are using" not in next(p["body"] for p in pages if p["slug"] == slug):
+            problems.append(f"{slug}: does not say what stays in the browser tab: the number of people, the payday, and what is typed into a letter")
 
 if "--built" in sys.argv:
     home_links = INBOUND  # {page: the pages that link it}

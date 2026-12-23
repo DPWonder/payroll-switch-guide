@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/disclosure/
 Checked: 2026-12-09
+Updated: 2026-12-23
 
 Some provider buttons on this site are referral links. Each one is listed below, with the program and what the site owner may earn, in words, and the words beside the button say the same. Every other provider button is a plain link to the provider's own page and says so: "This is not a referral link."
 
@@ -26,13 +27,13 @@ A provider cannot pay to be listed, to be listed first, or to have anything it s
 
 ## What this site is not
 
-It is not a payroll provider, an accounting firm or a law firm, and it is not run by or affiliated with any provider named on it. It is information, not tax, legal or payroll advice. Switching payroll has real tax and filing consequences, so ask your accountant about your own case.
+It is not a payroll provider, an accounting firm or a law firm, and no provider named on it runs it. It is information, not tax, legal or payroll advice. Switching payroll has real tax and filing consequences, so ask your accountant about your own case.
 
 ## Cookies and counting
 
 Since December 2, 2026 this site counts visits with Google Analytics, a tool made by Google. No other tracker is loaded, and the site shows no ads.
 
-What it stores: two cookies in your browser, `_ga` and one whose name starts with `_ga_`, each kept for up to two years. They hold a random number that tells one browser from another. They do not hold your name or email address, and this site has no forms that ask for either. The number of people you type into a tool, and the first payday you pick, also stay in the browser tab you are using, so that the next page's tool starts with them. They are gone when you close the tab. The number can also stand in a page's address, which your browser's history keeps.
+What it stores: two cookies in your browser, `_ga` and one whose name starts with `_ga_`, each kept for up to two years. They hold a random number that tells one browser from another. They do not hold your name or email address, and this site has no forms that ask for either. The number of people you type into a tool, the first payday you pick, and the company, your business and the client number you type into a letter also stay in the browser tab you are using, so that the next page starts with them. They are gone when you close the tab. The number of people can also stand in a page's address, which your browser's history keeps.
 
 What it counts: which pages are opened, the site or search that led here, the kind of device and browser, the country and city Google works out for the visit, presses on a button or on a link in a tool, and that a tool on a page was used or a table copied. With a tool's use goes at most the number of people you typed, the company or first payday you picked, how often you pay, or how many days away your start is. A pay, a price or a bill you type is not sent.
 

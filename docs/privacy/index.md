@@ -2,17 +2,17 @@
 
 Source: https://payrollswitchguide.com/privacy/
 Checked: 2026-12-21
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 This policy covers payrollswitchguide.com. It was last changed on December 23, 2026. If it changes, the date above changes with it.
 
 ## What this site collects
 
 - **Visit counts.** Since December 2, 2026 the site counts visits with Google Analytics. It sets two cookies, `_ga` and one whose name starts with `_ga_`, each kept for up to two years. They hold a random number, not a name or an email address. The count covers which pages are opened, the site or search that led here, the kind of device and browser, the country and city Google works out for the visit, presses on a button or on a link in a tool, and that a tool on a page was used or a table copied. With a tool's use goes at most the number of people you typed, the company or first payday you picked, how often you pay, or how many days away your start is. A pay, a price or a bill you type is not sent.
-- **In your browser tab.** The number of people you type into a tool, and the first payday you pick, also stay in the browser tab you are using, so that the next page's tool starts with them. They are gone when you close the tab. The number can also stand in a page's address, which your browser's history keeps.
+- **In your browser tab.** The number of people you type into a tool, the first payday you pick, and the company, your business and the client number you type into a letter also stay in the browser tab you are using, so that the next page starts with them. They are gone when you close the tab. The number of people can also stand in a page's address, which your browser's history keeps.
 - **The one-question form.** The foot of every page links to a [Google Forms](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform) form that asks what the page did not answer. It asks for no name and no email address. What is typed there, and the address of the page it was opened from, go to a spreadsheet only this site's team reads.
 - **Email you send us.** If you write to team@payrollswitchguide.com, the message is kept so it can be answered, and is not added to any mailing list.
-- **Email we send.** From December 22, 2026 we may write once to a bookkeeping or accounting firm, or to an association, a newsletter or an editor whose readers run payroll, at the address they publish on their own website, to point to a page here. If the answer is "no thanks", we do not write again. We keep the name, that address and the date, so that nobody is written to twice. This site sends no newsletters.
+- **Email we send.** From December 22, 2026 we may write once to a bookkeeping or accounting firm, or to an association, a newsletter or an editor whose readers run payroll, at the address they publish on their own website, to point to a page here. From December 23, 2026 the link in such an email contains "from=letter", the same in every one, so that a visit through it is counted as coming from an email. If the answer is "no thanks", we do not write again. We keep the name, that address and the date, so that nobody is written to twice. This site sends no newsletters.
 
 The site has no accounts, no sign-up and no payment forms, and it shows no ads.
 

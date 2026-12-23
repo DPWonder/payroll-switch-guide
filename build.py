@@ -2459,7 +2459,7 @@ def home_strip():
 
 SITE_PAGES = []         # every page, filled by all_pages(); the related links under a page are made from it
 HOME_IDS = set()        # the ids of the home page's sections, filled by all_pages()
-STRAP = "Independent. Not run by, or affiliated with, any payroll provider."
+STRAP = "Run by no payroll provider. Links that can earn us a fee say so."
 # D. The link-preview image (1200x630) and the square logo (512x512): static files in this folder, copied to docs/ by
 # main(). Both are drawn from the stylesheet's own values (paper, ink, the serif in fonts/); the logo is FAVICON's drawing.
 OG_IMAGE, LOGO = "og.png", "logo.png"
@@ -3398,12 +3398,12 @@ def page_html(pg, published, modified=None):
 {related_html(pg)}</main>
 <footer><div class="wrap">
 <div class="cols">
-<div><p class="brand2">{e(NAME)}</p><p>{e(NAME)} is independent. It is not run by, or affiliated with, any payroll provider. Provider names are the trademarks of their owners and are used only to say whose page was read.</p></div>
+<div><p class="brand2">{e(NAME)}</p><p>No payroll provider runs {e(NAME)} or approves what it says. A few can pay it a fee when a reader signs up through a link here, and each of those links says so. Provider names are the trademarks of their owners and are used only to say whose page was read.</p></div>
 <div><p class="eyebrow">Prices and offers</p><ul><li><a href="{BASE}payroll-prices-today/">Prices today</a></li><li><a href="{BASE}offers/">Offers</a></li><li><a href="{BASE}payroll-switching-data/">Free data file</a></li><li><a href="{BASE}#providers">Provider pages</a></li><li><a href="{BASE}#questions">Questions</a></li></ul></div>
 <div><p class="eyebrow">This site</p><ul><li><a href="{BASE}how-we-check-facts/">How we check facts</a></li><li><a href="{BASE}disclosure/">How this site earns</a></li><li><a href="{BASE}about/">About</a></li><li><a href="{BASE}contact/">Contact</a></li><li><a href="{BASE}privacy/">Privacy policy</a></li><li><a href="{BASE}terms/">Terms of use</a></li>{md_link}</ul></div>
 </div>
 <p class="colophon"><strong>One question: what did this page not answer?</strong> <a href="{ask_url}" rel="noopener nofollow">Tell us in one line</a> (a Google form; no name or email asked). Found a mistake? Write to <a href="mailto:team@payrollswitchguide.com">team@payrollswitchguide.com</a> or <a href="https://github.com/{REPO}/issues" rel="noopener">open an issue</a>, with the page address. <a href="{BASE}">Home</a></p>
-<p class="colophon">Product names and trademarks belong to their owners. This site is not run by, endorsed by or affiliated with any payroll provider named on it. <a href="{BASE}disclosure/">How this site earns</a></p>
+<p class="colophon">Product names and trademarks belong to their owners. No payroll provider named on this site runs or endorses it. <a href="{BASE}disclosure/">How this site earns</a></p>
 </div></footer>
 </body>
 </html>
@@ -3609,7 +3609,7 @@ PASTE = re.compile(r"((?:^\|.*\n)+)\n*<!--paste-->\n*", re.M)
 # which of the sources in a row's "times" cell speak of the bank step and which of the payroll step (0 = the first one)
 PASTE_SRC = {"Gusto": ([1], [0]), "OnPay": ([1, 2], [0]), "Patriot Software": ([0], [0]), "QuickBooks Payroll": ([1], [0]),
              "Square Payroll": ([2], [0, 1]), "SurePayroll": ([1], [0])}
-PASTE_COUNT = {"Gusto": 2, "OnPay": 3, "Patriot Software": 2, "QuickBooks Payroll": 2, "Square Payroll": 3, "SurePayroll": 2}
+PASTE_COUNT = {"Gusto": 2, "OnPay": 3, "Patriot Software": 2, "QuickBooks Payroll": 2, "Square Payroll": 3, "SurePayroll": 3}
 
 
 def paste_rows(body):
@@ -4309,6 +4309,8 @@ LETTER_JS = (
     'var M=["January","February","March","April","May","June","July","August","September","October","November","December"],C=@NAMES@,'
     'r=/^https?:\\/\\/([^\\/]+)\\/(?:cancel|switch-from)-([a-z-]+?)(?:-payroll|-to-[a-z-]+)\\/(?:[?#]|$)/.exec(d.referrer||"");'
     'if(r&&r[1]===location.host&&!X.value)X.value=C[r[2].replace(/-(payroll|software)$/,"")]||"";'
+    'function keep(i,v){try{return v===undefined?sessionStorage.getItem("letter-"+i)||"":sessionStorage.setItem("letter-"+i,v)}catch(e){return""}}'
+    '["rr-c","rr-b","rr-n"].forEach(function(i){var x=g(i);if(!x)return;if(x.value)keep(i,x.value);else x.value=keep(i);x.addEventListener("input",function(){keep(i,x.value)})});'
     'function put(k,v){W[k].forEach(function(x){x[0].textContent=v||x[1]})}'
     'function say(v){var m=/^(\\d{4})-(\\d\\d)-(\\d\\d)$/.exec(v);return m&&M[m[2]-1]+" "+ +m[3]+", "+m[1]}'
     'function years(s,z){var y=+s.slice(0,4),lo=s.slice(5,7)==="01"?y-1:y,hi=+(z||s).slice(0,4);if(!y)return"";if(hi<lo)lo=hi;return lo===hi?""+hi:lo+(hi-lo>1?" to ":" and ")+hi}'      # the years whose returns and W-2s are still open: from the day the letter is sent (in January last year's too) to its last payday
@@ -4342,7 +4344,7 @@ LETTER_HOW = {**{s: (w, "By its own pages, {} is cancelled inside the account, n
     "adp": ("RUN terms (effective February 12, 2026): either party can end the agreement at any time with at least thirty (30) days", "That is the rule in ADP's RUN terms; another ADP service can have its own."),
     "deel": ("Organization Settings > Security > Close Account", "By its own pages, a Deel account is closed inside the account or by email; nothing is said about ending payroll alone: @."),
     "justworks": ("email support@payroll.justworks.com", "By its own pages, Justworks Payroll is cancelled by email: @."),
-    "paychex": ("Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term", "A Paychex HR PEO agreement runs to the last day of its term instead."),
+    "paychex": ("Paychex HR PEO only (terms version effective 10/7/2026): it can be ended on the last day of a Term", "If you have Paychex HR PEO, a different service, that agreement runs to the last day of its term instead."),
     "paycom": ("They mention an early termination fee", "Its report says this of many clients. Its terms speak of a fee for ending before the term is over, and let Paycom end at once if you stop using only Paycom for payroll."),
     "paycor": ("account closure form guide", "Paycor's terms send you to its own form guide for this: @."),
     "remote": ("90 days' prior written notice for Payroll Services", "That is the rule for Payroll Services."),
@@ -4352,9 +4354,22 @@ LETTER_HOW = {**{s: (w, "By its own pages, {} is cancelled inside the account, n
 }
 
 
+# Where the letter goes, for the company typed above it and no other (2026-12-23): a shop owner had copied it at 2:05, looked for his own company among fifteen and was sent back
+# to the page he came from. slug: (words of the page's own text under the letter or of a newest reading, the line). "@" = a link to that company's own cancel page.
+NOTICE_PAGE = "payroll-provider-cancellation-notice"
+LETTER_WAY = {
+    "adp": ("ADP's RUN terms ask for writing and name no address", "ADP's RUN terms ask for writing and name no address. If your agreement names a way, use that one. If not, ask your ADP service center (@): is an email enough as written notice, and to which address? Get the answer in writing."),
+    "paychex": ("877-729-2439", "Paychex's public pages name no address and no form. If your agreement names a way, use that one. If not, ask your payroll contact there, or its line for payroll clients, 877-729-2439: is an email enough as written notice, and to which address? Get the answer in writing."),
+    "paycom": ("or through your account on its website", "Paycom's terms name no address for this: ask Paycom where in your account on its website the notice goes."),
+    "remote": ("Remote's take legal notices in writing by email", "Remote's terms take legal notices in writing by email."),
+    "rippling": ("2443 Fillmore St #380-7361, San Francisco, CA 94115, with a copy to support@rippling.com", "Rippling's terms want it by mail to its Legal Department, 2443 Fillmore St #380-7361, San Francisco, CA 94115, with a copy to support@rippling.com."),
+    "trinet": ("TriNet's HR Platform terms on TriNet's notices page", "TriNet's HR Platform terms take legal notices on TriNet's notices page."),
+}
+
+
 # Without a last payday the letter must never stop payroll: with "run no payroll for a later payday" in it a company not yet set up elsewhere would have left seven
 # people unpaid (a reader in the part of a bookkeeper, 2026-12-23). check.py holds this sentence in the built page.
-NOTICE_GOES_ON = "Please run our payroll as usual until the service ends, or until an earlier last payday we name in writing."
+NOTICE_GOES_ON = "Please run our payroll as usual through the day the service ends, or until an earlier last payday we name in writing."
 
 
 def notice_letter_box(letter):
@@ -4365,13 +4380,16 @@ def notice_letter_box(letter):
         if not any(words in r["value"] for r in rows(slug, "leaving_how_to_cancel") + rows(slug, "leaving_notice_or_fees")):
             raise SystemExit(f"cancellation letter: {slug}'s newest cancel steps no longer say '{words}'; look how it is ended now")
         key = re.sub("-(payroll|software)$", "", slug)
-        how[key.split("-")[0]] = [line.replace("{}", next(p["name"] for p in PROVIDERS if p["slug"] == slug)), f"/cancel-{key}-payroll/"]
+        way = LETTER_WAY.get(slug, ("", ""))
+        if way[0] not in (ROOT / "content" / f"{NOTICE_PAGE}.md").read_text(encoding="utf-8"):
+            raise SystemExit(f"cancellation letter: the page no longer says '{way[0]}' of {slug}; look where its notice goes now")
+        how[key.split("-")[0]] = [line.replace("{}", next(p["name"] for p in PROVIDERS if p["slug"] == slug)), f"/cancel-{key}-payroll/", way[1]]
     draw = ('var c=X.value.trim(),n=g("rr-n").value.trim(),z=g("rr-d").value,k=days(),q=ends(k);if(!own)e.value=q;'
             'put("c",c);put("a",say(a.value));put("e",say(e.value)&&say(e.value)+", or on the first later day our agreement allows");put("d",say(z)&&"The last payday you run for us is "+say(z)+". Please run no payroll for a later payday.");'
             'put("f",say(ends(14)));put("y",years(a.value,z||e.value||ends(30)));put("b",g("rr-b").value.trim());W.n[0][0].textContent=n?", client number "+n:"";'
-            'var h=I[who()]||[""],s=q?"At least "+k+" days, by the table above: notice on "+say(a.value)+" runs until "+say(q)+". ":"";'
+            'var h=I[who()]||["","",""],s=q?"At least "+k+" days\u2019 notice: sent on "+say(a.value)+", it runs until "+say(q)+". ":"";'
             's=(s+h[0]).trim();if(q)s+=" Your own agreement decides.";if(c&&!s)s="The table above has no number of days for this company. Look under \\u201cNotice periods named on the providers\\u2019 own pages\\u201d below, and in your agreement.";if(own&&q&&e.value<q)s+=" The day you typed comes before those days are over.";if(say(z))s+=" Every payday after "+say(z)+" has to run at the new company.";if(z&&e.value&&z>e.value)s+=" The last payday you typed is after the day the service ends.";'
-            'H.textContent="";s.split("@").forEach(function(x,i){if(i){var u=d.createElement("a");u.href=h[1];u.className="tx";u.textContent="its steps";H.appendChild(u)}H.appendChild(d.createTextNode(x))});')
+            'fill(H,s,h[1],"its steps");fill(Y,h[2],h[1],"its phone lines");Y.parentNode.hidden=!h[2];')
     return ('<section class="jb rr" id="notice-letter" aria-label="Cancellation letter to your payroll company">'
             '<div class="jb-f" id="rr-f" hidden><p><label for="rr-c">Payroll company you are leaving</label><input id="rr-c" type="text" maxlength="60"></p>'
             '<p><label for="rr-d">Last payday with them (leave empty until the new company has confirmed its first one)</label><input id="rr-d" type="date"></p>'
@@ -4381,9 +4399,11 @@ def notice_letter_box(letter):
             '<p class="jb-a" id="rr-h" aria-live="polite"></p>'
             f'<div class="rr-l" id="rr-l">{letter.strip()}</div>'
             '<p class="pc-b" id="rr-k" hidden><button type="button" id="rr-y">Copy the letter</button><button type="button" id="rr-p">Print</button><span id="rr-s" role="status" aria-live="polite"></span></p>'
+            '<p class="jb-a" id="rr-w" hidden><strong>Where to send it.</strong> <span></span></p>'
             '<p class="jb-s">What you type stays in your browser. Information, not legal advice.</p></section>\n'
             "<script>" + letter_js("notice", "Copied.", ("rr-c", "rr-d", "rr-b", "rr-n"), draw,
-                                   f'var a=g("nb-d"),T=g("nb-t").querySelector("table"),e=g("rr-e"),H=g("rr-h"),I={json.dumps(how, separators=(",", ":"))},own=false;'
+                                   f'var a=g("nb-d"),T=g("nb-t").querySelector("table"),e=g("rr-e"),H=g("rr-h"),Y=g("rr-w").lastChild,I={json.dumps(how, separators=(",", ":"))},own=false;'
+                                   'function fill(o,s,u,t){o.textContent="";s.split(/@(?![a-z])/).forEach(function(x,i){if(i){var l=d.createElement("a");l.href=u;l.className="tx";l.textContent=t;o.appendChild(l)}o.appendChild(d.createTextNode(x))})}'
                                    'function who(){var w=X.value.trim().toLowerCase().split(/[^a-z]/)[0];return w==="intuit"?"quickbooks":w}'
                                    'function days(){var l=who(),k=0;[].forEach.call(T.tBodies[0].rows,function(r){if(l&&l===r.cells[0].textContent.toLowerCase().split(/[ (]/)[0])k=parseInt(r.cells[1].textContent,10)});return k}'
                                    'function ends(k){return k&&say(a.value)?new Date(Date.parse(a.value)+k*864e5).toISOString().slice(0,10):""}'

@@ -42,4 +42,4 @@ The prices stand on the site only, where each is read again and dated; a copy he
 
 Found something that does not match a provider's page? Open an issue with the page address.
 
-The site is independent and is not affiliated with any payroll provider. Provider names are trademarks of their owners.
+No payroll provider runs the site or approves what it says; a few can pay it a fee when a reader signs up through a link on it. Provider names are trademarks of their owners.

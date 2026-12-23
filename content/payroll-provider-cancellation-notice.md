@@ -29,7 +29,7 @@ The five in the table, Rippling and TriNet were read on December 22, 2026. The d
 
 ## A payroll cancellation letter to copy or print {#letter}
 
-For a payroll company that asks for written notice. The day the service ends is counted from the table above; you can type a later one. Leave the last payday empty until the new company has confirmed its first one: the letter then asks for payroll as usual. Once it has, name the last payday in a short message, or both companies may pay your people; a new letter would count the days again. Payroll stops when the service ends, even if you named none.
+For a payroll company that asks for written notice. The day the service ends is counted from the table above; you can type a later one. Leave the last payday empty until the new company has confirmed its first one: until then the letter asks for payroll as usual, and the company you have now pays your people. Payroll stops when the service ends, even if you named no last payday.
 
 <!--notice-letter-->
 
@@ -41,7 +41,7 @@ Date: [today's date]
 
 This is our written notice: we are moving our payroll to another company, and our business goes on. Please end our payroll service with you on the first day our agreement allows without a charge for ending early. If our agreement for payroll has a term, we do not renew it.
 
-Please run our payroll as usual until the service ends, or until an earlier last payday we name in writing.
+Please run our payroll as usual through the day the service ends, or until an earlier last payday we name in writing.
 
 Please confirm in writing by [a day two weeks from now]:
 
@@ -56,15 +56,17 @@ From: [your business], client number [client number]
 
 <!--/notice-letter-->
 
+**Once the new company has confirmed its first payday,** send the old one a single sentence: "The last payday you run for us is [date]. Please run no payroll for a later payday." Without it both companies may pay your people. A second letter is not needed: its new date would start the days again. Ask the old company now by which day it needs that sentence. If payroll runs there by itself (at ADP: RUN & Done), switch that off after the last run.
+
 **How it has to reach them** is in your signed agreement, and some public terms say it too, read on December 22, 2026. Rippling's want it by mail to its Legal Department, 2443 Fillmore St #380-7361, San Francisco, CA 94115, with a copy to support@rippling.com ([section 9.3](https://app.rippling.com/legal)). Remote's take legal notices in writing by email ([section 8.2](https://remote.com/policy/terms-of-service)), TriNet's HR Platform terms on TriNet's notices page ([section 19.4](https://www.trinet.com/legal/msa)). Paycom's want notices as its General Terms say or through your account on its website ([section 11](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf)).
 
-ADP's RUN terms ask for writing and name no address ([ADP's support lines](/cancel-adp-payroll/#how-adp-says-to-cancel)), and Paychex's public pages name no form and no address ([its line for payroll clients](/cancel-paychex-payroll/#start-before)). Paycor's terms send the client to its account closure form guide, and Toast has [its own form](/cancel-toast-payroll/). Buddy Punch, Gusto, OnPay, Patriot Software, QuickBooks Payroll, Square Payroll and Wave Payroll are cancelled inside the account, and Justworks Payroll by email: their steps, each with the day it was read, are on [the company's own cancel page](#cancel-pages).
+ADP's RUN terms ask for writing and name no address ([ADP's support lines](/cancel-adp-payroll/#how-adp-says-to-cancel)), and Paychex's public pages name no form and no address; its line for payroll clients is 877-729-2439 ([Paychex support](https://www.paychex.com/support), read December 15, 2026). Paycor's terms send the client to its account closure form guide, and Toast has [its own form](/cancel-toast-payroll/). Buddy Punch, Gusto, OnPay, Patriot Software, QuickBooks Payroll, Square Payroll and Wave Payroll are cancelled inside the account, and Justworks Payroll by email: their steps, each with the day it was read, are on [the company's own cancel page](#cancel-pages).
 
-With a last payday typed in, the letter names it and says "Please run no payroll for a later payday." Every payday after it has to run at the new company. For the records to take along there is [a one-page request](/what-reports-do-i-need-from-my-old-payroll-provider/#request).
+With a last payday typed in, the letter itself names it, and every payday after it has to run at the new company. For the records to take along there is [a one-page request](/what-reports-do-i-need-from-my-old-payroll-provider/#request).
 
 ## Can the new company pay your people while the notice still runs? {#start-before}
 
-In ADP's RUN terms and Paycor's General Terms this site found no clause against it. Paycom's have one: Paycom can end the agreement at once if a client stops using Paycom alone for payroll for one or more pay periods ([section 8](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf)). Paychex's payroll agreement is not on a public page. All three terms were read on December 22, 2026; your own contract decides, and the old company may bill until the notice ends.
+In ADP's RUN terms and Paycor's General Terms this site found no clause against it. Paycom's have one: Paycom can end the agreement at once if a client stops using Paycom alone for payroll for one or more pay periods ([section 8](https://cdn.paycom.com/mkon/www/media/resources-content/General_Terms_and_Conditions.pdf)). Paychex's payroll agreement is not on a public page. All three terms were read on December 22, 2026; your own contract decides, and the old company may bill until the notice ends. With paydays at both companies in one quarter, settle which of them files that quarter's Form 941: [what each says](/who-files-form-941-for-the-quarter-i-switch-payroll-providers/).
 
 ## How do I cancel at my provider? {#cancel-pages}
 

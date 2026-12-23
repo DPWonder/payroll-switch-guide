@@ -1,7 +1,7 @@
 {
  "about": {
-  "hash": "3cf12a1647a820f7ed6d3b691c77dc9d",
-  "modified": "2026-12-09T14:30:28-08:00"
+  "hash": "48a3ac6e569fd94d602467dcc6c6fef3",
+  "modified": "2026-12-23T02:36:04-08:00"
  },
  "adp-payroll-cost": {
   "hash": "a6db6c6c3ebf882f537dcc7674e60e38",
@@ -24,8 +24,8 @@
   "modified": "2026-12-22T16:18:43-08:00"
  },
  "cancel-adp-payroll": {
-  "hash": "50ac34a8a0ef651a2c6e2408989ce92e",
-  "modified": "2026-12-23T01:33:34-08:00"
+  "hash": "f61fe394c1300e12a1c392ab4dd497b2",
+  "modified": "2026-12-23T02:36:04-08:00"
  },
  "cancel-buddy-punch-payroll": {
   "hash": "040ac15c3c2afb35fa7e414ea2bf1c0e",
@@ -52,8 +52,8 @@
   "modified": "2026-12-21T23:34:13-08:00"
  },
  "cancel-paychex-payroll": {
-  "hash": "6f778260b1b6665327ad63eedf85e8b0",
-  "modified": "2026-12-23T01:33:34-08:00"
+  "hash": "de94d17377aa017f5bc7006370bba69e",
+  "modified": "2026-12-23T02:36:04-08:00"
  },
  "cancel-paycom-payroll": {
   "hash": "ac4d2518c1fe7acf77d72c94ab780632",
@@ -84,8 +84,8 @@
   "modified": "2026-12-22T04:55:27-08:00"
  },
  "cancel-surepayroll-payroll": {
-  "hash": "64413de3267c98831951cdc97165a1f3",
-  "modified": "2026-12-22T04:55:27-08:00"
+  "hash": "f01def42578e05b998c3f3c0515a7d8b",
+  "modified": "2026-12-23T02:36:04-08:00"
  },
  "cancel-toast-payroll": {
   "hash": "57251783c042e2966df7c690784b746c",
@@ -112,8 +112,8 @@
   "modified": "2026-12-07T15:12:02-08:00"
  },
  "disclosure": {
-  "hash": "4f73bce4e45866ea1853b80e7543d6a7",
-  "modified": "2026-12-09T13:52:12-08:00"
+  "hash": "d7cf0a516d38bc51e8b792b8ee5f4388",
+  "modified": "2026-12-23T02:36:04-08:00"
  },
  "do-employees-need-a-new-w4-when-you-switch-payroll-providers": {
   "hash": "8d81e2383eaa75371e425d07eb251ab7",
@@ -204,8 +204,8 @@
   "modified": "2026-12-23T00:37:45-08:00"
  },
  "is-it-too-late-to-switch-payroll-before-january-1": {
-  "hash": "9d98b8f822e02cd43b25ee8a9deb4b34",
-  "modified": "2026-12-23T00:37:45-08:00"
+  "hash": "5802ac98230794568c27b7a1045479f8",
+  "modified": "2026-12-23T02:36:04-08:00"
  },
  "is-there-free-payroll-software": {
   "hash": "99d03eb6e4465ead5de667902bdbd4c9",
@@ -276,8 +276,8 @@
   "modified": "2026-12-22T22:25:33-08:00"
  },
  "payroll-provider-cancellation-notice": {
-  "hash": "ced2636452ba1aa4648512558540a0dd",
-  "modified": "2026-12-23T01:33:34-08:00"
+  "hash": "ef41ddc5cc4d70bf2141a1570ddc4ab1",
+  "modified": "2026-12-23T02:36:04-08:00"
  },
  "payroll-provider-programs-for-accountants-and-bookkeepers": {
   "hash": "9048d4a96fadb1dc814f8ce19d058158",
@@ -300,12 +300,12 @@
   "modified": "2026-12-22T16:18:43-08:00"
  },
  "payroll-year-end-checklist": {
-  "hash": "76826500cbaa8b8205708665466ac9e2",
-  "modified": "2026-12-23T00:37:45-08:00"
+  "hash": "41237e1a3c5617b3c40c5d9727b2d314",
+  "modified": "2026-12-23T02:36:04-08:00"
  },
  "privacy": {
-  "hash": "39aa9366f2c9d0494faff2255c4a186e",
-  "modified": "2026-12-22T04:55:27-08:00"
+  "hash": "de4c64b723fb5cfcb82c8701bd997ad4",
+  "modified": "2026-12-23T02:36:04-08:00"
  },
  "questions-to-ask-when-switching-payroll-providers": {
   "hash": "ea3a7c3fbbc75cd4fb4de4b7b1db0f58",
@@ -812,8 +812,8 @@
   "modified": "2026-12-08T07:32:12-08:00"
  },
  "what-happens-to-payroll-records-when-i-leave-quickbooks-payroll": {
-  "hash": "f01d58172f6aeaa6668ba7aecfddd505",
-  "modified": "2026-12-22T10:26:00-08:00"
+  "hash": "825f29f00aa13b47f92a6882be9bb95d",
+  "modified": "2026-12-23T02:36:04-08:00"
  },
  "what-happens-to-payroll-taxes-and-w2s-when-i-leave-a-peo": {
   "hash": "af80b50b8644f203acec6b135e8bf278",

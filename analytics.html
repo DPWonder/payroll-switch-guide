@@ -4,6 +4,8 @@
 (function(){
   var n=navigator;
   if(n.globalPrivacyControl||n.doNotTrack==="1"||window.doNotTrack==="1")return;
+  /* The link in an email of ours contains from=letter, the same in every one (see /privacy/). Google knows a source only as utm_source, so the address says that before its script is loaded. */
+  if(/[?&]from=(letter|owner-test)(?:&|$)/.test(location.search))history.replaceState(history.state,"",location.pathname+location.search.replace(/([?&])from=/,"$1utm_source=")+location.hash);
   var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtm.js?id=GTM-KS79SCNB";document.head.appendChild(s);
   window.dataLayer=window.dataLayer||[];
   window.gtag=function(){dataLayer.push(arguments);};

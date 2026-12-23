@@ -29,7 +29,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="/fonts/source-serif-4-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/style.css?v=e942d4bb">
+<link rel="stylesheet" href="/style.css?v=6c7a77f9">
 <script>(function(){var s,v,q=/[?&]people=(\d{1,4})(?:&|$)/.exec(location.search);function ok(x){return/^\d{1,4}$/.test(x)&&+x>0&&+x<1001}function put(x){try{if(ok(x))s.setItem("people",+x)}catch(e){}}try{s=sessionStorage;v=s.getItem("people")}catch(e){}if(q)put(q[1]);window.PEOPLE=q?location.search:ok(v)?"?people="+v:"";document.addEventListener("input",function(e){var t=e.target;if(t&&/^(?:jb-n|yb-n|mb-n|fy-n|fb-n|calc-n|sb-n)$/.test(t.id))put(t.value.trim())})})();</script>
 <meta name="fo-verify" content="343dc423-8ba7-48de-b0e5-be860903e140" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Which payroll providers have an offer for new or switching customers?", "description": "Payroll switch promotions in December 2026: the free months, trials and discounts ADP, Gusto, OnPay, Patriot, Paylocity and others state on their own pages.", "image": ["https://payrollswitchguide.com/og/offers-8117eca8.png"], "datePublished": "2026-12-02T00:00:00-08:00", "dateModified": "2026-12-23T00:37:45-08:00", "mainEntityOfPage": "https://payrollswitchguide.com/offers/", "author": {"@type": "Organization", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/about/"}, "publisher": {"@type": "Organization", "name": "Payroll Switch Guide", "url": "https://payrollswitchguide.com/about/", "logo": "https://payrollswitchguide.com/logo.png"}}</script>
@@ -42,6 +42,8 @@
 (function(){
   var n=navigator;
   if(n.globalPrivacyControl||n.doNotTrack==="1"||window.doNotTrack==="1")return;
+  /* The link in an email of ours contains from=letter, the same in every one (see /privacy/). Google knows a source only as utm_source, so the address says that before its script is loaded. */
+  if(/[?&]from=(letter|owner-test)(?:&|$)/.test(location.search))history.replaceState(history.state,"",location.pathname+location.search.replace(/([?&])from=/,"$1utm_source=")+location.hash);
   var s=document.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtm.js?id=GTM-KS79SCNB";document.head.appendChild(s);
   window.dataLayer=window.dataLayer||[];
   window.gtag=function(){dataLayer.push(arguments);};
@@ -65,7 +67,7 @@
 <div class="bar"><div class="wrap"><span>Read from each provider's own pages</span><span>Latest fact check: December 22, 2026</span></div></div>
 <header class="mast"><div class="wrap">
 <a class="brand" href="/">Payroll Switch Guide</a>
-<p class="strap">Independent. Not run by, or affiliated with, any payroll provider.</p>
+<p class="strap">Run by no payroll provider. Links that can earn us a fee say so.</p>
 </div></header>
 <nav class="sections" aria-label="Sections"><div class="wrap">
 <a href="/#providers">Providers</a><a href="/#questions">Questions</a><a href="/payroll-prices-today/">Prices today</a><a href="/offers/">Offers</a><a href="/payroll-cost-calculator/">Calculator</a><a href="/how-we-check-facts/">How we check</a>
@@ -286,12 +288,12 @@
 </main>
 <footer><div class="wrap">
 <div class="cols">
-<div><p class="brand2">Payroll Switch Guide</p><p>Payroll Switch Guide is independent. It is not run by, or affiliated with, any payroll provider. Provider names are the trademarks of their owners and are used only to say whose page was read.</p></div>
+<div><p class="brand2">Payroll Switch Guide</p><p>No payroll provider runs Payroll Switch Guide or approves what it says. A few can pay it a fee when a reader signs up through a link here, and each of those links says so. Provider names are the trademarks of their owners and are used only to say whose page was read.</p></div>
 <div><p class="eyebrow">Prices and offers</p><ul><li><a href="/payroll-prices-today/">Prices today</a></li><li><a href="/offers/">Offers</a></li><li><a href="/payroll-switching-data/">Free data file</a></li><li><a href="/#providers">Provider pages</a></li><li><a href="/#questions">Questions</a></li></ul></div>
 <div><p class="eyebrow">This site</p><ul><li><a href="/how-we-check-facts/">How we check facts</a></li><li><a href="/disclosure/">How this site earns</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy policy</a></li><li><a href="/terms/">Terms of use</a></li><li><a href="https://payrollswitchguide.com/offers/index.md">This page as Markdown</a></li></ul></div>
 </div>
 <p class="colophon"><strong>One question: what did this page not answer?</strong> <a href="https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform?usp=pp_url&amp;entry.368672093=https%3A%2F%2Fpayrollswitchguide.com%2Foffers%2F" rel="noopener nofollow">Tell us in one line</a> (a Google form; no name or email asked). Found a mistake? Write to <a href="mailto:team@payrollswitchguide.com">team@payrollswitchguide.com</a> or <a href="https://github.com/DPWonder/payroll-switch-guide/issues" rel="noopener">open an issue</a>, with the page address. <a href="/">Home</a></p>
-<p class="colophon">Product names and trademarks belong to their owners. This site is not run by, endorsed by or affiliated with any payroll provider named on it. <a href="/disclosure/">How this site earns</a></p>
+<p class="colophon">Product names and trademarks belong to their owners. No payroll provider named on this site runs or endorses it. <a href="/disclosure/">How this site earns</a></p>
 </div></footer>
 </body>
 </html>

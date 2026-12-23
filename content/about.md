@@ -22,7 +22,7 @@ This site reads those pages, writes down what each one says with the date and a 
 
 ## Who runs it
 
-An independent publisher. The site is not run by, or affiliated with, any payroll provider, and provider names are used only to say whose page was read. The source files and every reading are public at [github.com/DPWonder/payroll-switch-guide](https://github.com/DPWonder/payroll-switch-guide).
+A small publisher; no payroll provider runs the site or approves what it says. A few can pay it a fee when a reader signs up through a link here ([how this site earns](/disclosure/)). Provider names are used only to say whose page was read. The source files and every reading are public at [github.com/DPWonder/payroll-switch-guide](https://github.com/DPWonder/payroll-switch-guide).
 
 ## Contact
 

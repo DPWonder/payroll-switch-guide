@@ -246,7 +246,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/about/
 Checked: 2026-12-02
-Updated: 2026-12-09
+Updated: 2026-12-23
 
 Payroll Switch Guide is a small independent site about one thing: moving a business's payroll from one provider to another. It started on December 2, 2026.
 
@@ -265,7 +265,7 @@ This site reads those pages, writes down what each one says with the date and a 
 
 ## Who runs it
 
-An independent publisher. The site is not run by, or affiliated with, any payroll provider, and provider names are used only to say whose page was read. The source files and every reading are public at [github.com/DPWonder/payroll-switch-guide](https://github.com/DPWonder/payroll-switch-guide).
+A small publisher; no payroll provider runs the site or approves what it says. A few can pay it a fee when a reader signs up through a link here ([how this site earns](https://payrollswitchguide.com/disclosure/)). Provider names are used only to say whose page was read. The source files and every reading are public at [github.com/DPWonder/payroll-switch-guide](https://github.com/DPWonder/payroll-switch-guide).
 
 ## Contact
 
@@ -300,6 +300,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/disclosure/
 Checked: 2026-12-09
+Updated: 2026-12-23
 
 Some provider buttons on this site are referral links. Each one is listed below, with the program and what the site owner may earn, in words, and the words beside the button say the same. Every other provider button is a plain link to the provider's own page and says so: "This is not a referral link."
 
@@ -324,13 +325,13 @@ A provider cannot pay to be listed, to be listed first, or to have anything it s
 
 ## What this site is not
 
-It is not a payroll provider, an accounting firm or a law firm, and it is not run by or affiliated with any provider named on it. It is information, not tax, legal or payroll advice. Switching payroll has real tax and filing consequences, so ask your accountant about your own case.
+It is not a payroll provider, an accounting firm or a law firm, and no provider named on it runs it. It is information, not tax, legal or payroll advice. Switching payroll has real tax and filing consequences, so ask your accountant about your own case.
 
 ## Cookies and counting
 
 Since December 2, 2026 this site counts visits with Google Analytics, a tool made by Google. No other tracker is loaded, and the site shows no ads.
 
-What it stores: two cookies in your browser, `_ga` and one whose name starts with `_ga_`, each kept for up to two years. They hold a random number that tells one browser from another. They do not hold your name or email address, and this site has no forms that ask for either. The number of people you type into a tool, and the first payday you pick, also stay in the browser tab you are using, so that the next page's tool starts with them. They are gone when you close the tab. The number can also stand in a page's address, which your browser's history keeps.
+What it stores: two cookies in your browser, `_ga` and one whose name starts with `_ga_`, each kept for up to two years. They hold a random number that tells one browser from another. They do not hold your name or email address, and this site has no forms that ask for either. The number of people you type into a tool, the first payday you pick, and the company, your business and the client number you type into a letter also stay in the browser tab you are using, so that the next page starts with them. They are gone when you close the tab. The number of people can also stand in a page's address, which your browser's history keeps.
 
 What it counts: which pages are opened, the site or search that led here, the kind of device and browser, the country and city Google works out for the visit, presses on a button or on a link in a tool, and that a tool on a page was used or a table copied. With a tool's use goes at most the number of people you typed, the company or first payday you picked, how often you pay, or how many days away your start is. A pay, a price or a bill you type is not sent.
 
@@ -385,17 +386,17 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/privacy/
 Checked: 2026-12-21
-Updated: 2026-12-22
+Updated: 2026-12-23
 
 This policy covers payrollswitchguide.com. It was last changed on December 23, 2026. If it changes, the date above changes with it.
 
 ## What this site collects
 
 - **Visit counts.** Since December 2, 2026 the site counts visits with Google Analytics. It sets two cookies, `_ga` and one whose name starts with `_ga_`, each kept for up to two years. They hold a random number, not a name or an email address. The count covers which pages are opened, the site or search that led here, the kind of device and browser, the country and city Google works out for the visit, presses on a button or on a link in a tool, and that a tool on a page was used or a table copied. With a tool's use goes at most the number of people you typed, the company or first payday you picked, how often you pay, or how many days away your start is. A pay, a price or a bill you type is not sent.
-- **In your browser tab.** The number of people you type into a tool, and the first payday you pick, also stay in the browser tab you are using, so that the next page's tool starts with them. They are gone when you close the tab. The number can also stand in a page's address, which your browser's history keeps.
+- **In your browser tab.** The number of people you type into a tool, the first payday you pick, and the company, your business and the client number you type into a letter also stay in the browser tab you are using, so that the next page starts with them. They are gone when you close the tab. The number of people can also stand in a page's address, which your browser's history keeps.
 - **The one-question form.** The foot of every page links to a [Google Forms](https://docs.google.com/forms/d/e/1FAIpQLScX69JY-jjFmjE7c71AZwTJE134ZlhSqxSYazbPNlZ9hDLxtw/viewform) form that asks what the page did not answer. It asks for no name and no email address. What is typed there, and the address of the page it was opened from, go to a spreadsheet only this site's team reads.
 - **Email you send us.** If you write to team@payrollswitchguide.com, the message is kept so it can be answered, and is not added to any mailing list.
-- **Email we send.** From December 22, 2026 we may write once to a bookkeeping or accounting firm, or to an association, a newsletter or an editor whose readers run payroll, at the address they publish on their own website, to point to a page here. If the answer is "no thanks", we do not write again. We keep the name, that address and the date, so that nobody is written to twice. This site sends no newsletters.
+- **Email we send.** From December 22, 2026 we may write once to a bookkeeping or accounting firm, or to an association, a newsletter or an editor whose readers run payroll, at the address they publish on their own website, to point to a page here. From December 23, 2026 the link in such an email contains "from=letter", the same in every one, so that a visit through it is counted as coming from an email. If the answer is "no thanks", we do not write again. We keep the name, that address and the date, so that nobody is written to twice. This site sends no newsletters.
 
 The site has no accounts, no sign-up and no payment forms, and it shows no ads.
 

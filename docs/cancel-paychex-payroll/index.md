@@ -10,9 +10,11 @@ Paychex payroll can generally be ended with 30 days' notice: Paychex's 2026 annu
 
 Paychex's payroll agreement is not on a public page, so look in yours for a rule against it. The guide of another payroll company, Gusto, closes the old account only after the first payroll at the new one ([its switching guide](https://gusto.com/resources/guides/switch-payroll-providers), read December 12, 2026). Whether Paychex bills until the notice ends is in your agreement.
 
-**What can go to Paychex today?** A notice, in the form your agreement asks for: [here is a cancellation letter to copy or print](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#letter). It has today's date and the day the 30 days run out, and asks for payroll as usual until you name the last payday; leave that empty until the new company has confirmed its first one. Paychex's public pages name no form and no address for it; the support line for payroll clients is 877-PAYCHEX (877-729-2439). With the notice can go [a one-page request for your records](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/#request).
+**What can go to Paychex today?** A notice, in the form your agreement asks for: [here is a cancellation letter to copy or print](https://payrollswitchguide.com/payroll-provider-cancellation-notice/#letter). It has today's date and the day the 30 days run out, and asks for payroll as usual until the service ends or you name an earlier last payday; leave that empty until the new company has confirmed its first one. Paychex's public pages name no form and no address for it; the support line for payroll clients is 877-PAYCHEX (877-729-2439). With the notice can go [a one-page request for your records](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/#request).
 
-One of the six companies in the table behind the next button, SurePayroll, belongs to Paychex: Paychex's [home page](https://www.paychex.com/), read December 12, 2026, calls it a subsidiary.
+The whole move from Paychex, in order: to ADP, [Gusto](https://payrollswitchguide.com/switch-from-paychex-to-gusto/), OnPay, Paylocity, QuickBooks Payroll or [Rippling](https://payrollswitchguide.com/switch-from-paychex-to-rippling/).
+
+The next button opens a table of six payroll companies. One of them, SurePayroll, belongs to Paychex: Paychex's [home page](https://www.paychex.com/), read December 12, 2026, calls it a subsidiary.
 
 Each line below is dated and links the Paychex page it came from; where a page was silent or could not be read, this page says so. Your own Paychex agreement, not read here, holds your terms. This page is information, not tax, legal or payroll advice.
 
@@ -25,6 +27,8 @@ Switching to Paychex: [How do I switch to Paychex, and what does it need from my
 For direct deposit on December 31, 2026: December 29, counted from the two banking days before the check date that Paychex's 2021 year-end guide asks for around the holidays ([guide, PDF](https://go.paychex.com/sites/go/files/2021-10/2021-YE_EmployerGuide-Final-1029.pdf)); its payroll demonstration of October 2025 recommends two days as well ([demonstration](https://webinars.paychex.com/flex/smarter-payroll-with-paychex-flex), both read December 22, 2026). Its year-end page for 2026 names no direct deposit day, so ask Paychex for your day and hour. What that page does name is a day for reporting: December 31, 2026 at 4 PM local time, or before your first payroll with a 2027 check date if that comes first, is the deadline for fourth-quarter and year-end payroll information and changes. An adjustment after it goes through the service representative, with an additional charge and a processing delay ([Paychex's tax and year-end page](https://go.paychex.com/tax-filing), read December 21, 2026). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
 
 ## How Paychex says to cancel
+
+Its pages publish no steps. Its line for payroll clients is 877-729-2439; its contact page gives 833-299-0168 for other support.
 
 No cancel steps stated. A customer who needs to reach Paychex is pointed to the customer support page, or to 'call 833-299-0168 for additional support options.'. Source: [paychex.com/contact](https://www.paychex.com/contact), read December 15, 2026.
 
@@ -78,7 +82,7 @@ Form 8655 in full: [Do I need a new Form 8655 when I switch payroll providers?](
 Each line repeats a reading above.
 
 - Paychex's annual report described notice in general terms. The notice in a customer's own service agreement is the one that applies.
-- No public Paychex page said how long pay records or W-2s stay reachable in Paychex Flex after the service ends, so the readings give no date to plan a download around.
+- No public Paychex page said how long pay records or W-2s stay reachable in Paychex Flex after the service ends.
 - Paychex's W-2 FAQ said that for a former client, W-2s are printed and shipped to the employer or straight to its employees. No public Paychex page said who files the quarter's Form 941 after a payroll client leaves, which leaves that to be settled with Paychex in writing.
 - Paychex's pages gave no cancel steps, but its support page lists the phone line for Paychex Flex payroll clients, 877-PAYCHEX (877-729-2439), and its contact page gives 833-299-0168.
 - Paychex's 401(k) services agreement said ending payroll services with Paychex does not end that agreement; it has its own 30 days' written notice.
