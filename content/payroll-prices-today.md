@@ -55,16 +55,18 @@ Offers for new or switching customers, with their terms and end dates, are on [W
 
 {{when:..2027-01-07|## Answers for the days around January 1
 
-}}{{when:..2026-12-31|- [What is the last day to run payroll for 2026?](/payroll-year-end-checklist/#last-day-2026-payroll) 12 companies side by side.
-- [Does a payroll run for a bonus cost extra?](/payroll-w2-1099-fees/#bonus-payroll) 13 companies.
-}}{{when:..2027-01-07|- [Which payroll company is the fastest to set up?](/is-it-too-late-to-switch-payroll-before-january-1/#fastest-setup) 11 companies.
-- [How long does direct deposit take at each payroll company?](/how-do-i-pay-employees/#direct-deposit-speed) 12 companies.
-- [Is my payroll company down, and how do I still pay people?](/how-do-i-pay-employees/#payroll-is-down)
-- [Which state unemployment sites are down for employers?](/which-state-unemployment-sites-are-down-for-employers/)
-- [A payroll tax deposit falls on Christmas Day or New Year's Day: when is it due?](/when-are-payroll-tax-deposits-and-forms-due/#december-deposits)
-- [Are there 26 or 27 pay periods in 2027?](/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/#pay-periods-2027)
-- [When do I cancel the old payroll company if the new one starts in January?](/who-files-w2s-if-i-switch-payroll/#when-to-cancel)
-- [Can we keep our 401(k) if we leave our payroll company?](/what-happens-to-401k-deductions-when-i-switch-payroll-providers/#keep-plan)
+Each answer in short; the page behind it has the companies side by side, the sources and the day they were read.
+
+}}{{when:..2026-12-31|- [What is the last day to run payroll for 2026?](/payroll-year-end-checklist/#last-day-2026-payroll) Between December 22 and 31, depending on the company and the speed of its direct deposit.
+- [Does a payroll run for a bonus cost extra?](/payroll-w2-1099-fees/#bonus-payroll) Not at nine of the 13 companies, by their own pages. ADP's RUN charges a fee and does not show how much.
+}}{{when:..2027-01-07|- [Which payroll company is the fastest to set up?](/is-it-too-late-to-switch-payroll-before-january-1/#fastest-setup) Seven of 11 companies name a time for their own service. Counted in days, the shortest is 2, at ADP, for "some customers".
+- [How long does direct deposit take at each payroll company?](/how-do-i-pay-employees/#direct-deposit-speed) Ten of 12 usually want payroll 2 to 5 business days before payday. The shortest is 1, at ADP (RUN), for eligible businesses.
+- [Is my payroll company down, and how do I still pay people?](/how-do-i-pay-employees/#payroll-is-down) Nine companies have a public status page. A check the employer writes does not need the software.
+- [Which state unemployment sites are down for employers?](/which-state-unemployment-sites-are-down-for-employers/) {{sites:accessline}}
+- [A payroll tax deposit falls on Christmas Day or New Year's Day: when is it due?](/when-are-payroll-tax-deposits-and-forms-due/#december-deposits) By the next business day: Monday, December 28, 2026 and Monday, January 4, 2027.
+- [Are there 26 or 27 pay periods in 2027?](/can-i-change-my-pay-schedule-when-i-switch-payroll-providers/#pay-periods-2027) A two-week schedule has 26, whatever the weekday, except the Friday schedule that includes January 1: that one has 27 if the New Year's payday is paid on January 4. [Months with three paydays](/when-are-payroll-tax-deposits-and-forms-due/#three-paydays-2027).
+- [When do I cancel the old payroll company if the new one starts in January?](/who-files-w2s-if-i-switch-payroll/#when-to-cancel) At most companies, let the service end only after the last 2026 payroll has been paid. At some of them the day decides who files the 2026 W-2s.
+- [Can we keep our 401(k) if we leave our payroll company?](/what-happens-to-401k-deductions-when-i-switch-payroll-providers/#keep-plan) Yes, by the pages of ADP, Gusto and Paychex. What changes is how the money and the data reach the plan.
 
 }}## One provider's price on a page of its own
 
