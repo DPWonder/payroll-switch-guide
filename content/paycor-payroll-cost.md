@@ -6,6 +6,7 @@ type: question
 dated: reading
 checked: 2026-12-04
 description: Paycor pricing per month in {{n:year}}: what Paycor's own pages showed on {{pday:paycor,plan}} for each plan, any offer and the fees outside the plan price.
+google_noindex: true
 ---
 {{cost:paycor,lead}}
 

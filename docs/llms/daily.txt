@@ -14,7 +14,7 @@ On December 22, 2026, the newest price reading, the plans that 10 payroll provid
 
 ## Work out the listed monthly price for your number of people {#work-it-out}
 
-Starting with a new provider in January? For a first payday on January 8, the last day for the bank check falls between December 23 and 31, and the whole setup can take longer: [both days for each provider](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday).
+Starting with a new provider in January? For a first payday on January 8, the last day for the bank check falls between December 24 and 31, and the whole setup can take longer: [both days for each provider](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday).
 
 | Provider: plan | Listed rate | 5 people | 10 people | 25 people | Read on the provider's page |
 |---|---|---|---|---|---|
@@ -245,7 +245,7 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/payroll-prices-today/
 Checked: 2026-12-22
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 On December 22, 2026, the newest price reading, the plans that 10 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate); [every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)). 14 of the 19 payroll providers this site reads showed a dollar price on their own public pages and 5 (ADP, Paycom, Paycor, Paylocity and TriNet) showed none; ADP's separate payroll app, [Roll by ADP](https://payrollswitchguide.com/roll-by-adp-cost/), showed $59 a month plus $7 per employee on [its own pricing page](https://www.rollbyadp.com/pricing) (read December 21, 2026).
 
@@ -298,9 +298,9 @@ Where a provider lists a plan as a monthly base fee plus a fee for each person p
 
 These totals add up each provider's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
-**Starting in January: the last day to start the setup, for the prices above.** Counted on December 23 from six providers' own pages:
+**Starting in January: the last day to start the setup, for the prices above.** Counted on December 24 from six providers' own pages:
 
-- **Payday January 8:** OnPay (start by December 24) fits by the times its pages give; Gusto (December 24) fits if it takes no more than 2 weeks; Patriot (December 23) if it takes no more than 6 business days; SurePayroll (December 23) if it takes no more than 2 weeks; QuickBooks and Square give no time, so ask.
+- **Payday January 8:** OnPay (start by December 24) fits by the times its pages give; Gusto (December 24) fits if it takes no more than 2 weeks; at SurePayroll, even 2 weeks is longer than the time left, so ask; the last day to start has passed at Patriot; QuickBooks and Square give no time, so ask.
 - **Payday January 15:** OnPay (start by January 4) fits by the times its pages give; Gusto (December 31) fits if it takes no more than 2 weeks; Patriot (December 31) if it takes no more than 6 business days; SurePayroll (December 30) if it takes no more than 2 weeks; QuickBooks and Square give no time, so ask.
 
 Gusto's own pages give from less than seven days to six weeks for a switch ([its glossary](https://gusto.com/resources/glossary/payroll-provider): two to six weeks for most companies; read December 23, 2026), so ask Gusto to confirm your day.

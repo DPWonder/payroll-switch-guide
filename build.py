@@ -733,7 +733,8 @@ def provider_page(p):
     b.append("\n".join(srcs))
     title = f"How do I switch to {n}, and what does it need from my old provider?"
     return {"slug": p["page"], "title": title, "seo_title": provider_seo_title(p), "type": "provider", "checked": day_iso,
-            "provider": slug, "description": provider_description(p, lead_day), "body": "\n\n".join(b), "cta": cta_for(p)}
+            "provider": slug, "description": provider_description(p, lead_day), "body": "\n\n".join(b), "cta": cta_for(p),
+            "google_noindex": "true" if p["page"] in HUBS_HIDDEN_FROM_GOOGLE else ""}
 
 
 # A. <title> for search results (audit item 2). The visible <h1>, og:title and llms.txt keep the full question; only
@@ -2954,6 +2955,12 @@ def own_description(pg):
         return (clip(f"Cancelling {name(s)}, from its own pages on "
                      f"{long(first_row(s, 'leaving_notice_or_fees', 'leaving_how_to_cancel')['date_read'])}: {say}", 160) if say else None)
     return None
+
+
+# Hidden from Google only (owner, 2026-12-24): Google read these "How do I switch to X" pages and refused every one of them (owner/index-reasons.json,
+# read 12-22), and so many pages of one build are our best guess why it stopped showing the site on 12-14. Readers, Bing, ChatGPT and Perplexity see no
+# difference. Not in the list: Paycom and QuickBooks (Google holds them), Rippling (assistants link it most) and Gusto (its test runs until 2027-01-05).
+HUBS_HIDDEN_FROM_GOOGLE = {"switch-to-adp", "switch-to-buddy-punch", "switch-to-deel", "switch-to-justworks", "switch-to-onpay", "switch-to-patriot-software", "switch-to-paychex", "switch-to-paycor", "switch-to-paylocity", "switch-to-remote", "switch-to-square-payroll", "switch-to-surepayroll", "switch-to-toast-payroll", "switch-to-trinet", "switch-to-wave-payroll"}
 
 
 def is_google_noindex(pg):

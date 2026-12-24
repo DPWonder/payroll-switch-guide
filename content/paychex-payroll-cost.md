@@ -6,6 +6,7 @@ type: question
 dated: reading
 checked: 2026-12-21
 description: Paychex pricing per month in {{n:year}}: what Paychex's own pages showed on {{pday:paychex,plan}} for each plan, any offer and the fees outside the plan price.
+google_noindex: true
 ---
 {{cost:paychex,lead}}
 

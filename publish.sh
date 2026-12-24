@@ -87,31 +87,6 @@ except Exception as e:
     save(False)
 PY
 
-# Brave (the search behind Claude) takes pages only by hand, so publishing does it: the new pages and the ones whose
-# title or description changed since Brave last got them, 8 at most, in the background, 100 s apart, through the line.
-B=$(python3 owner/tools/weak_spots.py brave-pending --max 8 2>/dev/null || true)
-# owner/BRAVE_HOLD (its first line says why) keeps every page back and counts none: Brave reads only so many hand-ins a day from one computer.
-if [ -f owner/BRAVE_HOLD ]; then echo "Brave: on hold ($(head -1 owner/BRAVE_HOLD))"; B=""; fi
-# Boardroom 12-09: Brave gets 20 pages a day at most, and one page at most once in 7 days (owner/brave-cap.json).
-B=$(echo "$B" | python3 -c '
-import sys, json, time, datetime
-p = "owner/brave-cap.json"
-try: st = json.load(open(p))
-except Exception: st = {}
-today = datetime.date.today().isoformat(); now = time.time()
-sent = st.get("sent", {}); n = st.get("count", 0) if st.get("day") == today else 0
-out = []
-for u in (l.strip() for l in sys.stdin if l.strip()):
-    if n >= 20: break
-    if now - sent.get(u, 0) < 7 * 86400: continue
-    out.append(u); sent[u] = now; n += 1
-json.dump({"day": today, "count": n, "sent": sent}, open(p, "w"), indent=0, sort_keys=True)
-print("\n".join(out))')
-if [ -n "$B" ]; then
-  nohup sh owner/tools/brave_submit_run.sh $B >> "$HOME/Products/_work/payroll-switch/brave-queue.out" 2>&1 &
-  echo "Brave: $(echo "$B" | wc -l | tr -d ' ') pages queued in the background (owner/brave-submit.log)."
-fi
-
 # Hugging Face dataset copy: pushes docs/data only when it changed.
 # Its result (ok or the error) goes to ~/Products/_work/payroll-switch/hf/status.json; weak_spots.py opens auto-hf-push on a failure.
 .venv/bin/python owner/tools/hf_push.py --quiet

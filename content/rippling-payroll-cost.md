@@ -7,6 +7,7 @@ dated: reading
 checked: 2026-12-22
 opening: answer
 description: Rippling pricing per month in {{n:year}}: what Rippling's own pages showed on {{pday:rippling,plan}} for each plan, any offer and the fees outside the plan price.
+google_noindex: true
 ---
 {{cost:rippling,lead}}
 

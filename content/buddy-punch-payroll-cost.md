@@ -7,6 +7,7 @@ dated: reading
 checked: 2026-12-22
 opening: answer
 description: Buddy Punch pricing per month in {{n:year}}: what Buddy Punch's own pages showed on {{pday:buddy-punch,plan}} for each plan, any offer and the fees outside the plan price.
+google_noindex: true
 ---
 {{cost:buddy-punch,lead}}
 
