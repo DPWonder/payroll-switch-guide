@@ -9,6 +9,8 @@ description: Small business payroll software pricing per month on {{n:day}}: wha
 ---
 On {{n:priceday}}, the newest price reading, {{range:listed}} ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate); [every reading, with the provider's page linked]({{site}}data/pricing-history.csv)). {{n:priced}} of the {{n:n}} payroll providers this site reads showed a dollar price on their own public pages and {{n:unpriced}} ({{n:unpriced_names}}) showed none; ADP's separate payroll app, [Roll by ADP](/roll-by-adp-cost/), showed $59 a month plus $7 per employee on [its own pricing page]({{purl:adp,price_of_other_product}}) (read {{pday:adp,price_of_other_product}}).
 
+**Regular readings are paused since December 24, 2026.** The prices below may have changed since the day shown next to them; the provider's own page, linked with each, has the current ones.
+
 The tables give each plan and its price in the provider's own terms, read on the date shown. They are not a ranking. The only totals are the labelled "at the listed rate" figures; a "starting at" price gets no total. This page is information, not tax, legal or payroll advice. Ask the provider for a written quote before you compare.
 
 ## How much does a payroll service cost for a small business?

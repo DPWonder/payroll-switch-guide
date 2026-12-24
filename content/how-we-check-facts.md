@@ -14,11 +14,11 @@ Every fact about a payroll provider on this site was read from that provider's o
 3. **Silence is recorded as silence.** When a provider's pages do not say something (for example, a cutoff date for a January 1 start), the row says "not stated" and the page says the provider's pages did not state it. When a page will not load for a plain reader, the row says "could not be read". Neither is filled in with a guess.
 4. **Figures are confirmed in the page's own text.** A price, a number of days or a date goes on the site only when it was seen in the text of the provider's page itself.
 5. **Official facts come from official pages.** What the IRS, the Social Security Administration and state agencies say about deposits, Forms 941 and W-2, and who stays responsible is read from their own pages and linked: [official facts (CSV)]({{site}}data/official.csv).
-6. **Read again, and dated.** Prices and offers are read again every few days, the way a visitor sees the page, and each line shows the day it was last read. Every reading is kept in the [price history (CSV)]({{site}}data/pricing-history.csv); a listed price or an offer that really changed is on [What changed in payroll prices and offers?](/payroll-price-changes/)
+6. **Read again, and dated.** Prices and offers were read again every few days until December 24, 2026, the way a visitor sees the page; the regular readings are paused since that day. Each line shows the day it was last read. Every reading is kept in the [price history (CSV)]({{site}}data/pricing-history.csv); a listed price or an offer that really changed is on [What changed in payroll prices and offers?](/payroll-price-changes/)
 
 ## Who does the reading
 
-AI tools do most of the work on this site: they read the providers' pages, write the text, and read prices and offers again every few days, which a small publisher could not do by hand for {{n:n}} providers. They can make mistakes. That is why every fact carries the page it came from and the day it was read: you can check it yourself.
+AI tools do most of the work on this site: they read the providers' pages, write the text, and read prices and offers again every few days until December 24, 2026, which a small publisher could not do by hand for {{n:n}} providers. They can make mistakes. That is why every fact carries the page it came from and the day it was read: you can check it yourself.
 
 ## The limits
 

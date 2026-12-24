@@ -132,8 +132,8 @@
   "modified": "2026-12-07T16:29:08-08:00"
  },
  "do-payroll-providers-charge-a-setup-fee-to-switch": {
-  "hash": "162d53089622df3c3c959fb8a44e1877",
-  "modified": "2026-12-22T20:34:57-08:00"
+  "hash": "263249a11691f2d4141cf20f36571eed",
+  "modified": "2026-12-24T08:09:25-08:00"
  },
  "do-payroll-providers-charge-after-you-cancel": {
   "hash": "2b82141a6bbb6beccebe204152e11ae6",
@@ -196,8 +196,8 @@
   "modified": "2026-12-07T14:48:17-08:00"
  },
  "how-we-check-facts": {
-  "hash": "bdecb224de05816b36d9d1c04496e679",
-  "modified": "2026-12-22T14:27:26-08:00"
+  "hash": "cb8183b466e6500d66ee396d62ad2e40",
+  "modified": "2026-12-24T08:09:25-08:00"
  },
  "index": {
   "hash": "a78e3bff389f3351799a3b227e504b29",
@@ -220,8 +220,8 @@
   "modified": "2026-12-22T07:13:48-08:00"
  },
  "offers": {
-  "hash": "1995c7adf5373fc86dc2578a77841281",
-  "modified": "2026-12-23T08:46:42-08:00"
+  "hash": "8dd9651102d2689f763ec4676cdf55d2",
+  "modified": "2026-12-24T08:09:25-08:00"
  },
  "onpay-payroll-cost": {
   "hash": "e5c5cec05e4cf43b200c38348667c4e4",
@@ -272,8 +272,8 @@
   "modified": "2026-12-09T08:14:57-08:00"
  },
  "payroll-prices-today": {
-  "hash": "790338feac5471a89429ce15bbbdd132",
-  "modified": "2026-12-24T05:15:17-08:00"
+  "hash": "d59301d8162cc701e3b509db249542ac",
+  "modified": "2026-12-24T08:09:25-08:00"
  },
  "payroll-provider-cancellation-notice": {
   "hash": "042a57ade49ad76f4db8f8c414b86a62",
@@ -372,7 +372,7 @@
   "modified": "2026-12-15T22:05:40-08:00"
  },
  "rippling-vs-square-payroll": {
-  "hash": "a06e5aceeff3ea4f30363f6a64f1a120",
+  "hash": "fccda2d5a4d7661b777e49ea50618c3a",
   "modified": "2026-12-15T22:05:40-08:00"
  },
  "rippling-vs-surepayroll": {
@@ -404,8 +404,8 @@
   "modified": "2026-12-22T16:18:43-08:00"
  },
  "square-payroll-cost": {
-  "hash": "b81ceab3387ea57b105cd107adffb286",
-  "modified": "2026-12-22T22:22:28-08:00"
+  "hash": "d07c1aca3c3fa3ded253a61a9fe25856",
+  "modified": "2026-12-24T08:09:25-08:00"
  },
  "surepayroll-payroll-cost": {
   "hash": "705f9113f50e60a087cb5c6a1c793699",
@@ -772,8 +772,8 @@
   "modified": "2026-12-21T22:17:35-08:00"
  },
  "switch-to-square-payroll": {
-  "hash": "a5304734828879ea7544fb23bf5518ad",
-  "modified": "2026-12-23T00:37:45-08:00"
+  "hash": "8e37fc7d77c515e19503a57ad962fc8d",
+  "modified": "2026-12-24T08:09:25-08:00"
  },
  "switch-to-surepayroll": {
   "hash": "121972b38533d1cc7d93ae2512b74254",
@@ -868,8 +868,8 @@
   "modified": "2026-12-24T05:15:17-08:00"
  },
  "who-does-the-setup-when-switching-payroll-providers": {
-  "hash": "ffc67f2e090458e50d630ff7e1195876",
-  "modified": "2026-12-22T20:34:57-08:00"
+  "hash": "f1428eb0aa98aab28665452f26c6c7d6",
+  "modified": "2026-12-24T08:09:25-08:00"
  },
  "who-files-form-941-for-the-quarter-i-switch-payroll-providers": {
   "hash": "305be0c6c46b5b9d5cacf094783607c3",

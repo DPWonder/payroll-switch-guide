@@ -7,6 +7,7 @@ dated: reading
 opening: answer
 checked: 2026-12-04
 description: Gusto pricing per month in {{n:year}}: what Gusto's own pages showed on {{pday:gusto,plan}} for each plan, any offer and the fees outside the plan price.
+google_noindex: true
 ---
 {{cost:gusto,lead}}
 

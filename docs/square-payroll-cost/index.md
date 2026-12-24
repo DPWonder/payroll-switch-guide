@@ -2,6 +2,7 @@
 
 Source: https://payrollswitchguide.com/square-payroll-cost/
 Checked: 2026-12-22
+Updated: 2026-12-24
 
 At its listed price, Square Payroll costs $35 a month plus $6 per person paid for full-service payroll, with the payroll taxes filed for you ([Square Payroll's pricing page](https://squareup.com/us/en/payroll/pricing), read December 22, 2026). This page works out your month for the number of people you pay, next to eight other providers.
 
@@ -60,8 +61,6 @@ The customer does the setup in Square Dashboard and supplies the prior payroll h
 
 Prior-provider history that was not submitted in time to be included in filings can be added later only through the paid Square Payroll Amendment Service; cost is a per-case estimate (no price shown); filing generally 2-4 weeks after the invoice is paid. Source: [squareup.com/help/us/en/article/7859-square-payroll-amend...](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq), read December 9, 2026.
 
-On Square's own community event page, a featured guest's reply of November 14, 2024 says there are no fees for onboarding or switching. It is a community reply, not a pricing or terms page. Source: [community.squareup.com/t5/Community-Events/New-Year-New-P...](https://community.squareup.com/t5/Community-Events/New-Year-New-Payroll-Why-This-is-the-Best-Time-to-Switch-and-How/ev-p/757859), read December 9, 2026.
-
 Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
 ## Quick answers
@@ -90,8 +89,6 @@ The customer does the setup in Square Dashboard and supplies the prior payroll h
 
 Prior-provider history that was not submitted in time to be included in filings can be added later only through the paid Square Payroll Amendment Service; cost is a per-case estimate (no price shown); filing generally 2-4 weeks after the invoice is paid. Source: [squareup.com/help/us/en/article/7859-square-payroll-amend...](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq), read December 9, 2026.
 
-On Square's own community event page, a featured guest's reply of November 14, 2024 says there are no fees for onboarding or switching. It is a community reply, not a pricing or terms page. Source: [community.squareup.com/t5/Community-Events/New-Year-New-P...](https://community.squareup.com/t5/Community-Events/New-Year-New-Payroll-Why-This-is-the-Best-Time-to-Switch-and-How/ev-p/757859), read December 9, 2026.
-
 ### Is there a free trial or discount on Square Payroll right now?
 
 What Square Payroll's own pages showed on the day they were read. An offer can end or change after that day.
@@ -117,7 +114,6 @@ Every line from Square Payroll above links the page of Square Payroll's it was r
 - [Square Payroll: squareup.com/us/en/legal/general/payroll-referral](https://squareup.com/us/en/legal/general/payroll-referral) (read December 9, 2026)
 - [Square Payroll: squareup.com/us/en/legal/general/affiliate](https://squareup.com/us/en/legal/general/affiliate) (read December 9, 2026)
 - [Square Payroll: squareup.com/help/us/en/article/7859-square-payroll-amend...](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq) (read December 9, 2026)
-- [Square Payroll: community.squareup.com/t5/Community-Events/New-Year-New-P...](https://community.squareup.com/t5/Community-Events/New-Year-New-Payroll-Why-This-is-the-Best-Time-to-Switch-and-How/ev-p/757859) (read December 9, 2026)
 - [Price history: every reading (CSV)](https://payrollswitchguide.com/data/pricing-history.csv)
 - [Every provider reading, with the page it came from (CSV)](https://payrollswitchguide.com/data/provider-facts.csv)
 

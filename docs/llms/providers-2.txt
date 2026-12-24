@@ -8,7 +8,7 @@ The full text of 9 pages, one after another. Every page: https://payrollswitchgu
 
 Source: https://payrollswitchguide.com/switch-to-square-payroll/
 Checked: 2026-12-22
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 On December 9 and 22, 2026, Square Payroll's own [help article on signing up](https://squareup.com/help/us/en/article/5605-sign-up-for-square-payroll) said that setup starts in Square Dashboard: sign up, add tax information, link a bank account and authorize Square as Reporting Agent. A midyear switch also needs each W-2 employee's exact year-to-date gross wages and the old provider's payroll reports, including an earnings report with every paystub this year.
 
@@ -61,8 +61,6 @@ Every provider on this: [How do I enter prior payroll history when I switch payr
 The customer does the setup in Square Dashboard and supplies the prior payroll history. No setup, onboarding or migration fee is shown on the pricing page; 'Live support for account setup' is listed as Included on both plans. Source: [squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing), read December 9, 2026.
 
 Prior-provider history that was not submitted in time to be included in filings can be added later only through the paid Square Payroll Amendment Service; cost is a per-case estimate (no price shown); filing generally 2-4 weeks after the invoice is paid. Source: [squareup.com/help/us/en/article/7859-square-payroll-amend...](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq), read December 9, 2026.
-
-On Square's own community event page, a featured guest's reply of November 14, 2024 says there are no fees for onboarding or switching. It is a community reply, not a pricing or terms page. Source: [community.squareup.com/t5/Community-Events/New-Year-New-P...](https://community.squareup.com/t5/Community-Events/New-Year-New-Payroll-Why-This-is-the-Best-Time-to-Switch-and-How/ev-p/757859), read December 9, 2026.
 
 Every provider on this: [Do payroll providers charge a setup fee when I switch?](https://payrollswitchguide.com/do-payroll-providers-charge-a-setup-fee-to-switch/)
 
@@ -171,7 +169,6 @@ Square Payroll's own page, read December 9, 2026, said: Sign-up is described as 
 - [Square Payroll: squareup.com/help/us/en/article/5445-understanding-and-di...](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s) (read December 9, 2026)
 - [Square Payroll: squareup.com/us/en/payroll/pricing](https://squareup.com/us/en/payroll/pricing) (read December 9, 2026)
 - [Square Payroll: squareup.com/help/us/en/article/7859-square-payroll-amend...](https://squareup.com/help/us/en/article/7859-square-payroll-amendment-service-faq) (read December 9, 2026)
-- [Square Payroll: community.squareup.com/t5/Community-Events/New-Year-New-P...](https://community.squareup.com/t5/Community-Events/New-Year-New-Payroll-Why-This-is-the-Best-Time-to-Switch-and-How/ev-p/757859) (read December 9, 2026)
 - [Square Payroll: squareup.com/help/us/en/article/5683-square-payroll-feder...](https://squareup.com/help/us/en/article/5683-square-payroll-federal-tax-filings) (read December 9, 2026)
 - [Square Payroll: squareup.com/us/en/payroll](https://squareup.com/us/en/payroll) (read December 22, 2026)
 - [Square Payroll: squareup.com/us/en/legal/general/payroll-referral](https://squareup.com/us/en/legal/general/payroll-referral) (read December 9, 2026)

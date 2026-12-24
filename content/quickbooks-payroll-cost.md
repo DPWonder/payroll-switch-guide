@@ -7,6 +7,7 @@ dated: reading
 opening: answer
 checked: 2026-12-04
 description: QuickBooks Payroll pricing per month in {{n:year}}: what its own pages showed on {{pday:quickbooks-payroll,plan}} for each plan, any offer and the fees outside the plan price.
+google_noindex: true
 ---
 {{cost:quickbooks-payroll,lead}}
 

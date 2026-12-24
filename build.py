@@ -2959,8 +2959,8 @@ def own_description(pg):
 
 # Hidden from Google only (owner, 2026-12-24): Google read these "How do I switch to X" pages and refused every one of them (owner/index-reasons.json,
 # read 12-22), and so many pages of one build are our best guess why it stopped showing the site on 12-14. Readers, Bing, ChatGPT and Perplexity see no
-# difference. Not in the list: Paycom and QuickBooks (Google holds them), Rippling (assistants link it most) and Gusto (its test runs until 2027-01-05).
-HUBS_HIDDEN_FROM_GOOGLE = {"switch-to-adp", "switch-to-buddy-punch", "switch-to-deel", "switch-to-justworks", "switch-to-onpay", "switch-to-patriot-software", "switch-to-paychex", "switch-to-paycor", "switch-to-paylocity", "switch-to-remote", "switch-to-square-payroll", "switch-to-surepayroll", "switch-to-toast-payroll", "switch-to-trinet", "switch-to-wave-payroll"}
+# difference. Not in the list: Paycom and QuickBooks (Google holds them), Rippling (assistants link it most).
+HUBS_HIDDEN_FROM_GOOGLE = {"switch-to-gusto", "switch-to-adp", "switch-to-buddy-punch", "switch-to-deel", "switch-to-justworks", "switch-to-onpay", "switch-to-patriot-software", "switch-to-paychex", "switch-to-paycor", "switch-to-paylocity", "switch-to-remote", "switch-to-square-payroll", "switch-to-surepayroll", "switch-to-toast-payroll", "switch-to-trinet", "switch-to-wave-payroll"}
 
 
 def is_google_noindex(pg):

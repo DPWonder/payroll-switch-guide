@@ -249,6 +249,8 @@ Updated: 2026-12-24
 
 On December 22, 2026, the newest price reading, the plans that 10 payroll providers list on their own pricing pages as a monthly base fee plus a fee per person paid ran from $17 to $179 a month in base fees and from $4 to $22 per person ([each plan, with its page](#how-much-is-payroll-for-5-10-or-25-people-at-the-listed-rate); [every reading, with the provider's page linked](https://payrollswitchguide.com/data/pricing-history.csv)). 14 of the 19 payroll providers this site reads showed a dollar price on their own public pages and 5 (ADP, Paycom, Paycor, Paylocity and TriNet) showed none; ADP's separate payroll app, [Roll by ADP](https://payrollswitchguide.com/roll-by-adp-cost/), showed $59 a month plus $7 per employee on [its own pricing page](https://www.rollbyadp.com/pricing) (read December 21, 2026).
 
+**Regular readings are paused since December 24, 2026.** The prices below may have changed since the day shown next to them; the provider's own page, linked with each, has the current ones.
+
 The tables give each plan and its price in the provider's own terms, read on the date shown. They are not a ranking. The only totals are the labelled "at the listed rate" figures; a "starting at" price gets no total. This page is information, not tax, legal or payroll advice. Ask the provider for a written quote before you compare.
 
 ## How much does a payroll service cost for a small business?
@@ -566,9 +568,11 @@ This page is information, not tax, legal or payroll advice.
 
 Source: https://payrollswitchguide.com/offers/
 Checked: 2026-12-22
-Updated: 2026-12-23
+Updated: 2026-12-24
 
 On December 22, 2026, the day of its newest reading, this site had an offer or promotion for new customers on file from 15 of the 19 payroll providers it reads, each from the provider's own public pages; some apply only to certain customers, such as startups, referred clients or one product ([every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)).
+
+**Regular readings are paused since December 24, 2026.** The offers below may have changed since the day shown next to them; the provider's own page, linked with each, has the current ones.
 
 **Six of them side by side:** the offer, the price for your own number of people, and the last day to start for a January payday.
 

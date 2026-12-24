@@ -9,6 +9,8 @@ description: Payroll switch promotions in {{n:month}}: the free months, trials a
 ---
 On {{n:day}}, the day of its newest reading, this site had an offer or promotion for new customers on file from {{n:offers}} of the {{n:n}} payroll providers it reads, each from the provider's own public pages; some apply only to certain customers, such as startups, referred clients or one product ([every reading, with the provider's page linked]({{site}}data/provider-facts.csv)).
 
+**Regular readings are paused since December 24, 2026.** The offers below may have changed since the day shown next to them; the provider's own page, linked with each, has the current ones.
+
 {{when:..2027-01-07|**Six of them side by side:** the offer, the price for your own number of people, and the last day to start for a January payday.
 
 <!--january-box-->}}
