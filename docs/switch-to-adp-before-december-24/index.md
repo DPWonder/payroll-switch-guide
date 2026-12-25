@@ -3,19 +3,15 @@
 Source: https://payrollswitchguide.com/switch-to-adp-before-december-24/
 Checked: 2026-12-22
 
-On December 22, 2026, ADP's own pages showed an offer requiring a signed sales order and first payroll run by December 24, 2026 to get up to 6 months of payroll free ([ADP's offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 2026). ADP's switching page said most businesses can switch in just a few days, some within 2 days and others over a few weeks. The offer needs payroll started, not only an order signed, by Thursday, December 24. This page contains only what ADP's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On December 22, 2026, ADP's own pages showed an offer requiring a signed sales order and first payroll run by December 24, 2026 to get up to 6 months of payroll free ([ADP's offer terms](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 2026). ADP's switching page said most businesses can switch in just a few days, some within 2 days and others over a few weeks. **That offer ended on December 24, 2026.** It needed payroll started by that day, not only an order signed. This page contains only what ADP's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What is ADP's December 24, 2026 offer?
 
-Switch payroll and HR by December 24, 2026 and get up to six months free on RUN Powered by ADP. The site's banner names the day without a year; the offer's terms give the year. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 22, 2026.
-
-Up to six free months, not in a row. For new ADP clients in the Continental U.S. with 5 to 49 employees that use RUN Powered by ADP and pay by Direct Debit of Fees. The sales order must be signed and payroll started by December 24, 2026. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026.
+ADP's offer ended on December 24, 2026, the date its own page gave. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 22, 2026.
 
 Must keep processing 3 consecutive months at the same bundle, frequency and discount level. Free months are 4, 5, 6 and 13, 14, 15, if in good standing. RUN Essential Payroll bought by digital self-onboarding gets three months only. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026.
 
 Not combinable with other promotions, except free 2026 W2s when available. Covers standard payroll processing on the regular cycle; excludes non-payroll services, pass-through costs, courier and delivery fees, off-cycle fees, hardware, penalties and interest. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026.
-
-Three of those six months fall in the first year. What that leaves to pay on your own quote, next to other companies' listed prices: [type its price for a month](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
 
 ## How long does ADP say switching takes?
 
@@ -61,7 +57,7 @@ For more on quarterly and year-end filing responsibilities, see [Who files Form 
 
 ## Who should not switch now
 
-- A business that has not confirmed with ADP that its setup can be completed and first payroll run by December 24, 2026 (the offer's hard deadline).
+- A business that was counting on ADP's December offer: it ended on December 24, 2026.
 - A business mid-quarter with an open payroll tax notice or correction in progress.
 - A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due February 1, 2027, because January 31 is a Sunday; [IRS dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)) and the 2026 W-2s.
 
@@ -71,7 +67,7 @@ For more on year-end timing, see [What payroll switch offers expire before Janua
 
 ### What is ADP's December 24, 2026 offer?
 
-Switch payroll and HR by December 24, 2026 and get up to six months free on RUN Powered by ADP. The site's banner names the day without a year; the offer's terms give the year. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 22, 2026.
+ADP's offer ended on December 24, 2026, the date its own page gave. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 22, 2026.
 
 ### How long does ADP say it takes to switch?
 

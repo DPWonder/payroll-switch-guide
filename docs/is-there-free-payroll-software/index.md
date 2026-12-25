@@ -64,9 +64,7 @@ In alphabetical order. Each has conditions; the provider's terms page is linked 
 
 ### ADP
 
-Switch payroll and HR by December 24, 2026 and get up to six months free on RUN Powered by ADP. The site's banner names the day without a year; the offer's terms give the year. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 22, 2026.
-
-Up to six free months, not in a row. For new ADP clients in the Continental U.S. with 5 to 49 employees that use RUN Powered by ADP and pay by Direct Debit of Fees. The sales order must be signed and payroll started by December 24, 2026. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026.
+ADP's offer ended on December 24, 2026, the date its own page gave. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 22, 2026.
 
 Must keep processing 3 consecutive months at the same bundle, frequency and discount level. Free months are 4, 5, 6 and 13, 14, 15, if in good standing. RUN Essential Payroll bought by digital self-onboarding gets three months only. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026.
 

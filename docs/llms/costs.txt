@@ -66,7 +66,7 @@ What Roll by ADP's own pages say about its price, how it is billed and whether t
 
 ## How has ADP's published price changed?
 
-This site has read ADP's pages on 13 days, from December 2, 2026 to December 22, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price was shown to a visitor on any of them. No offer changed either.
+This site has read ADP's pages on 13 days, from December 2, 2026 to December 22, 2026, and keeps each day's lines in the [price history (CSV)](https://payrollswitchguide.com/data/pricing-history.csv). No plan price was shown to a visitor on any of them.
 
 Every provider's changes: [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
 
@@ -74,11 +74,9 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 
 **Limited-time price.** Not stated: no price is shown, so no limited-time price. The only time-limited item is the up-to-6-months-free offer dated December 24th. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 21, 2026.
 
-**Offer for new or switching customers.** Switch payroll and HR by December 24, 2026 and get up to six months free on RUN Powered by ADP. The site's banner names the day without a year; the offer's terms give the year. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 22, 2026.
+**Offer for new or switching customers.** ADP's offer ended on December 24, 2026, the date its own page gave. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 22, 2026.
 
-**Terms of the offer.** Up to six free months, not in a row. For new ADP clients in the Continental U.S. with 5 to 49 employees that use RUN Powered by ADP and pay by Direct Debit of Fees. The sales order must be signed and payroll started by December 24, 2026. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026.
-
-Must keep processing 3 consecutive months at the same bundle, frequency and discount level. Free months are 4, 5, 6 and 13, 14, 15, if in good standing. RUN Essential Payroll bought by digital self-onboarding gets three months only. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026.
+**Terms of the offer.** Must keep processing 3 consecutive months at the same bundle, frequency and discount level. Free months are 4, 5, 6 and 13, 14, 15, if in good standing. RUN Essential Payroll bought by digital self-onboarding gets three months only. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026.
 
 Not combinable with other promotions, except free 2026 W2s when available. Covers standard payroll processing on the regular cycle; excludes non-payroll services, pass-through costs, courier and delivery fees, off-cycle fees, hardware, penalties and interest. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026.
 
@@ -130,11 +128,9 @@ What ADP's own pages showed on the day they were read. An offer can end or chang
 
 **Limited-time price.** Not stated: no price is shown, so no limited-time price. The only time-limited item is the up-to-6-months-free offer dated December 24th. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 21, 2026.
 
-**Offer for new or switching customers.** Switch payroll and HR by December 24, 2026 and get up to six months free on RUN Powered by ADP. The site's banner names the day without a year; the offer's terms give the year. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 22, 2026.
+**Offer for new or switching customers.** ADP's offer ended on December 24, 2026, the date its own page gave. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 22, 2026.
 
-**Terms of the offer.** Up to six free months, not in a row. For new ADP clients in the Continental U.S. with 5 to 49 employees that use RUN Powered by ADP and pay by Direct Debit of Fees. The sales order must be signed and payroll started by December 24, 2026. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026.
-
-Must keep processing 3 consecutive months at the same bundle, frequency and discount level. Free months are 4, 5, 6 and 13, 14, 15, if in good standing. RUN Essential Payroll bought by digital self-onboarding gets three months only. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026.
+**Terms of the offer.** Must keep processing 3 consecutive months at the same bundle, frequency and discount level. Free months are 4, 5, 6 and 13, 14, 15, if in good standing. RUN Essential Payroll bought by digital self-onboarding gets three months only. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026.
 
 Not combinable with other promotions, except free 2026 W2s when available. Covers standard payroll processing on the regular cycle; excludes non-payroll services, pass-through costs, courier and delivery fees, off-cycle fees, hardware, penalties and interest. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026.
 

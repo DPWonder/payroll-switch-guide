@@ -105,7 +105,7 @@ Read December 23, 2026 (Paylocity and OnPay's year-end dates December 12). A to 
 
 **Federal tax on a bonus:** you may withhold a flat 22% income tax if you pay the bonus separately or show its amount, and withheld income tax from that person's regular pay this year or last; otherwise, or if you choose, tax is figured as if bonus and regular pay were one payment. Social Security, Medicare and federal unemployment tax apply either way ([IRS Publication 15 for 2026](https://www.irs.gov/pub/irs-prior/p15--2026.pdf), section 7; other rules above $1 million). Cash and gift cards count as pay, however small ([Publication 15-B](https://www.irs.gov/publications/p15b)).
 
-**By when:** a bonus counts in the year it is paid ([IRS](https://www.irs.gov/instructions/iw2w3)). The last day to send it, by company, is in [our table](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll). Toast's off-cycle runs need longer than its regular ones: [four business days](https://support.toasttab.com/en/article/Toast-Payroll-Off-Cycle-Payrolls) if paid through Toast, so by our count the last moment for 2026 is December 24, 4:20 PM CST, if Toast works that day.
+**By when:** a bonus counts in the year it is paid ([IRS](https://www.irs.gov/instructions/iw2w3)). The last day to send it, by company, is in [our table](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll). Toast's off-cycle runs need [four business days](https://support.toasttab.com/en/article/Toast-Payroll-Off-Cycle-Payrolls) if paid through Toast: sent now, by our count, they are paid in 2027.
 
 Listed monthly prices for your number of people: [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
 

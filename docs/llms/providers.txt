@@ -12,7 +12,7 @@ Updated: 2026-12-23
 
 On December 12 and 22, 2026, Gusto's own [page about switching](https://gusto.com/product/solutions/switch-providers) said that a switch starts with its step-by-step onboarding, which says what forms and information each step needs, and that payroll runs once Gusto confirms setup. A Gusto help article asks for the old provider's year-to-date payroll reports, current-quarter paystubs and proof of this year's payroll tax payments.
 
-**Starting with Gusto in January:** **it fits before January 8 only if it takes no more than 2 weeks and you start by December 24.** Whole setup: 2 to 6 weeks for most companies, by its glossary; 2 weeks from the kickoff with its team until your team is paid, by its offer page; less than a week, by its switching page. For a first payday on January 8, enter your business bank account by December 28 at the latest and send payroll by January 4; for January 15, by January 5 and January 11 ([how the days are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)). Only Gusto can confirm it. Listed price: $49 a month plus $7 a person, with the payroll taxes filed for you (for one state; more states need its Plus plan). [Six companies side by side, for your own number of people](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january).
+**Starting with Gusto in January:** **even 2 weeks is longer than the time left; ask Gusto whether January 8 works.** Whole setup: 2 to 6 weeks for most companies, by its glossary; 2 weeks from the kickoff with its team until your team is paid, by its offer page; less than a week, by its switching page. For a first payday on January 8, enter your business bank account by December 28 at the latest and send payroll by January 4; for January 15, by January 5 and January 11 ([how the days are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)). Listed price: $49 a month plus $7 a person, with the payroll taxes filed for you (for one state; more states need its Plus plan). [Six companies side by side, for your own number of people](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january).
 
 **How long a switch takes, from Gusto's own pages:** Less than seven days, says the headline, and 'ready to go by your next payroll cycle'. The footnote takes the time from a Techvalidate survey of 712 Gusto customers, October 2023. Every reading on timing, with its link, is under "How long Gusto says a switch takes" below.
 
@@ -341,17 +341,13 @@ Every ADP plan, offer and fee outside the plan price: [How much does ADP cost pe
 
 ## Any offer ADP states for new or switching customers
 
-Switch payroll and HR by December 24, 2026 and get up to six months free on RUN Powered by ADP. The site's banner names the day without a year; the offer's terms give the year. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 22, 2026.
-
-Up to six free months, not in a row. For new ADP clients in the Continental U.S. with 5 to 49 employees that use RUN Powered by ADP and pay by Direct Debit of Fees. The sales order must be signed and payroll started by December 24, 2026. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026.
+ADP's offer ended on December 24, 2026, the date its own page gave. Source: [adp.com/what-we-offer/payroll/payroll-for-1-49-employees/...](https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages), read December 22, 2026.
 
 Must keep processing 3 consecutive months at the same bundle, frequency and discount level. Free months are 4, 5, 6 and 13, 14, 15, if in good standing. RUN Essential Payroll bought by digital self-onboarding gets three months only. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026.
 
 Not combinable with other promotions, except free 2026 W2s when available. Covers standard payroll processing on the regular cycle; excludes non-payroll services, pass-through costs, courier and delivery fees, off-cycle fees, hardware, penalties and interest. Source: [adp.com/terms/6-month-offer-terms-sbs](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026.
 
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
-
-What each company's offer leaves to pay in the first 12 months, for your own number of people or your own quote, is in [one table](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
 
 ## Cancelling ADP
 
@@ -1044,7 +1040,7 @@ Updated: 2026-12-23
 
 On December 9, 2026, OnPay's own [page about switching payroll companies](https://onpay.com/payroll/software/switch-payroll-companies/) said that its payroll team does the legwork and moves all prior wages and employee data. OnPay's help pages say the customer signs up and completes company setup; if staff were already paid this year, the customer sends payroll reports with year-to-date wages and OnPay's Implementation team enters them.
 
-**Starting with OnPay in January:** **by the times its pages give, it fits before January 8 if you start by December 24.** Whole setup: its help page recommends a first payday at least 1 week away. For a first payday on January 8, enter your business bank account by December 24 at the latest and send payroll by January 4; for January 15, by January 4 and January 11 ([how the days are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)). Only OnPay can confirm it. Listed price: $49 a month plus $6 a person, with the payroll taxes filed for you. [Six companies side by side, for your own number of people](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january).
+**Starting with OnPay in January:** **by the times its pages give, it fits before January 15 if you start by January 4.** Whole setup: its help page recommends a first payday at least 1 week away. For a first payday on January 15, enter your business bank account by January 4 at the latest and send payroll by January 11 ([how the days are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)). Only OnPay can confirm it. Listed price: $49 a month plus $6 a person, with the payroll taxes filed for you. [Six companies side by side, for your own number of people](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january).
 
 **How long a switch takes, from OnPay's own pages:** Says setup takes a few minutes and that its team can have a customer up and running in a matter of days. No fixed number of days is given. Every reading on timing, with its link, is under "How long OnPay says a switch takes" below.
 

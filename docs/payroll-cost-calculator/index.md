@@ -8,7 +8,7 @@ On December 22, 2026, the newest price reading, the plans that 10 payroll provid
 
 ## Work out the listed monthly price for your number of people {#work-it-out}
 
-Starting with a new provider in January? For a first payday on January 8, the last day for the bank check falls between December 24 and 31, and the whole setup can take longer: [both days for each provider](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday).
+Starting with a new provider in January? For a first payday on January 8, the last day for the bank check falls between December 28 and 31, and the whole setup can take longer: [both days for each provider](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday).
 
 | Provider: plan | Listed rate | 5 people | 10 people | 25 people | Read on the provider's page |
 |---|---|---|---|---|---|
