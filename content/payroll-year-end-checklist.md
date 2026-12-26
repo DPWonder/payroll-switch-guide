@@ -182,7 +182,7 @@ The IRS pages read give no later date for a change at year-end. They point to th
 
 ### What is the last day to run payroll for 2026?
 
-For employees paid by direct deposit on Thursday, December 31, 2026, it depends on the provider and on how fast its direct deposit is: QuickBooks December 23 at 5 banking days (December 22 if it skips the 24th), 29 at 2, 30 at 1 or 31 with same-day deposit, Gusto December 24, 29 or 30, OnPay December 25 or 29, Toast and Wave December 28, Paycor December 29, Paychex December 29 by the two days it recommends, and ADP RUN December 30. OnPay's list asked for year-end bonus runs "before" December 22. The provider prints some of these days; this site counted the others from its lead time. The table above has all 12 (read December 21 to 23, 2026).
+For employees paid by direct deposit on Thursday, December 31, 2026, it depends on the provider and on how fast its direct deposit is: QuickBooks December 23 at 5 banking days (December 22 if it skips the 24th), 29 at 2, 30 at 1 or 31 with same-day deposit, Gusto December 24, 29 or 30, OnPay December 25 or 29, Toast and Wave December 28, Paycor December 29, Paychex December 29 by the two days it recommends, and ADP RUN December 30. The provider prints some of these days; this site counted the others from its lead time. The table above has all 12 (read December 21 to 23, 2026).
 
 ### What payroll figures change for 2027?
 
