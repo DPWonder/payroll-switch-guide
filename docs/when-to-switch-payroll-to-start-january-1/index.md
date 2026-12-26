@@ -26,7 +26,7 @@ Whichever payday it is, the notice the old provider asks for can run past it: [e
 
 ## What is the deadline to switch payroll so I start on January 1?
 
-There is no single cutoff date for everybody. The deadline to sign up with a new payroll provider and start its setup (implementation) is counted back from your first payroll in January 2027. Counted on December 25 from six providers' own pages:
+There is no single cutoff date for everybody. The deadline to sign up with a new payroll provider and start its setup (implementation) is counted back from your first payroll in January 2027. Counted on December 26 from six providers' own pages:
 
 - **Payday January 8:** at Gusto, even 2 weeks is longer than the time left, so ask; at SurePayroll, even 2 weeks is longer than the time left, so ask; the last day to start has passed at OnPay and Patriot; QuickBooks and Square give no time, so ask.
 - **Payday January 15:** OnPay (start by January 4) fits by the times its pages give; Gusto (December 31) fits if it takes no more than 2 weeks; Patriot (December 31) if it takes no more than 6 business days; SurePayroll (December 30) if it takes no more than 2 weeks; QuickBooks and Square give no time, so ask.
@@ -43,9 +43,9 @@ The pages read give the pieces to count back from, in this order:
 
 ## Can you still switch by January 1, 2027? {#setup-times}
 
-January 1, 2027 is a bank holiday, so this counts to the next Friday payday, January 8: it is 14 calendar days from December 25, 2026, the day this page was last built, with 8 business days before it (Monday to Friday, bank holidays left out). Payroll itself has to be sent two to five business days before the payday at the six providers that say so; [those dates are here](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). The table sets each provider's own stated setup time against that count. It is arithmetic on the providers' own figures, not a ranking and not advice; only the provider can confirm a date for your business.
+January 1, 2027 is a bank holiday, so this counts to the next Friday payday, January 8: it is 13 calendar days from December 26, 2026, the day this page was last built, with 8 business days before it (Monday to Friday, bank holidays left out). Payroll itself has to be sent two to five business days before the payday at the six providers that say so; [those dates are here](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). The table sets each provider's own stated setup time against that count. It is arithmetic on the providers' own figures, not a ranking and not advice; only the provider can confirm a date for your business.
 
-| Provider | Shortest time its page states | Longest time its page states | Inside the 14 calendar days (8 business days) left before January 8? |
+| Provider | Shortest time its page states | Longest time its page states | Inside the 13 calendar days (8 business days) left before January 8? |
 |---|---|---|---|
 | [ADP](https://payrollswitchguide.com/switch-to-adp/) | Some customers up and running within 2 days | "A few weeks" (no number) | Short end yes; long end not a number |
 | [Deel](https://payrollswitchguide.com/switch-to-deel/) | As little as 10 days (small businesses, self-guided) | One to three months (enterprises, per entity) | Short end yes; long end no |

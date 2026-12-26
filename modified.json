@@ -24,7 +24,7 @@
   "modified": "2026-12-23T13:48:04-08:00"
  },
  "cancel-adp-payroll": {
-  "hash": "aef62a955c225df58683c89fcefa804b",
+  "hash": "7b22e541afb699d629be33a4144dfcd7",
   "modified": "2026-12-23T02:36:04-08:00"
  },
  "cancel-buddy-punch-payroll": {
@@ -184,7 +184,7 @@
   "modified": "2026-12-22T16:18:43-08:00"
  },
  "how-to-give-a-new-payroll-provider-access-to-state-tax-accounts": {
-  "hash": "f47f6585b8e7b6975a5912fdab771691",
+  "hash": "5a18554be204f82680c6694abdec9bcf",
   "modified": "2026-12-23T13:36:34-08:00"
  },
  "how-to-move-from-in-house-payroll-to-a-payroll-provider": {
@@ -204,7 +204,7 @@
   "modified": "2026-12-23T00:37:45-08:00"
  },
  "is-it-too-late-to-switch-payroll-before-january-1": {
-  "hash": "fe1788592c32728f6d4ebf9ad9b00b0c",
+  "hash": "769c0f8a4d9703c520cbd2ffba0c3823",
   "modified": "2026-12-24T05:15:17-08:00"
  },
  "is-there-free-payroll-software": {
@@ -272,7 +272,7 @@
   "modified": "2026-12-09T08:14:57-08:00"
  },
  "payroll-prices-today": {
-  "hash": "4f95c3d859d9c14e6f4262bae8ecb6a1",
+  "hash": "a60c92599d428bfeca4e3dba7ee40e2a",
   "modified": "2026-12-24T08:09:25-08:00"
  },
  "payroll-provider-cancellation-notice": {
@@ -280,7 +280,7 @@
   "modified": "2026-12-23T02:36:04-08:00"
  },
  "payroll-provider-programs-for-accountants-and-bookkeepers": {
-  "hash": "2098925bd3273a50f4d959d2ccbc65b9",
+  "hash": "f298b0628436adb351e711e360507235",
   "modified": "2026-12-23T13:48:04-08:00"
  },
  "payroll-provider-switching-checklist": {
@@ -300,7 +300,7 @@
   "modified": "2026-12-23T12:28:06-08:00"
  },
  "payroll-year-end-checklist": {
-  "hash": "c4e3a62aed7ae8918ad2f072f24a1f89",
+  "hash": "f44546560f298ba1d1aff2de6285b3fc",
   "modified": "2026-12-24T05:15:17-08:00"
  },
  "privacy": {
@@ -420,7 +420,7 @@
   "modified": "2026-12-14T22:06:56-08:00"
  },
  "switch-from-adp-to-gusto": {
-  "hash": "2a7bb4d526a04d74783a815e3ed46291",
+  "hash": "510ccadfcdfbee9c57d07e96b722b159",
   "modified": "2026-12-23T07:51:44-08:00"
  },
  "switch-from-adp-to-justworks": {
@@ -768,7 +768,7 @@
   "modified": "2026-12-22T22:22:28-08:00"
  },
  "switch-to-rippling-before-january-1": {
-  "hash": "f6676f8bced8f7c009ced298b0999023",
+  "hash": "9c768ee49c8832f3dcaaa2c99bffa436",
   "modified": "2026-12-21T22:17:35-08:00"
  },
  "switch-to-square-payroll": {
@@ -860,12 +860,12 @@
   "modified": "2026-12-23T14:20:21-08:00"
  },
  "when-to-switch-payroll-to-start-january-1": {
-  "hash": "f3da578c0a8e60d53672f101f4196cfd",
+  "hash": "e768d5b67c5802ed0d397089911344de",
   "modified": "2026-12-24T05:15:17-08:00"
  },
  "which-state-unemployment-sites-are-down-for-employers": {
-  "hash": "2b42229b13c5f50bc3a8d3d000d5a98d",
-  "modified": "2026-12-25T00:23:50-08:00"
+  "hash": "b8a3f5d62f65ba6a437f040e3d80aa36",
+  "modified": "2026-12-26T00:49:39-08:00"
  },
  "who-does-the-setup-when-switching-payroll-providers": {
   "hash": "f1428eb0aa98aab28665452f26c6c7d6",
