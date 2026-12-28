@@ -10,7 +10,7 @@ On {{pday:gusto,leaving_how_to_cancel}}, Gusto's own pages said this about how a
 
 {{when:..2027-01-10|## What is the last day to run payroll in Gusto for 2026?
 
-For a regular payroll with a 2026 check date: December 24, 2026 at 4-day speed, December 29 at 2-day, December 30 for next-day direct deposit with next-day approval or an expedite request ([Gusto's year-end dates](https://support.gusto.com/article/179147571483347/end-of-year-tasks-dates-and-corrections), read {{pday:gusto,last_2026_payroll}}). January 3, 2027 is the last day to change 2026 payroll; later changes may need amended forms. [The same day at 12 providers](/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+For a regular payroll with a 2026 check date: December 24, 2026{{when:2026-12-25..| (passed)}} at 4-day speed, December 29{{when:2026-12-30..| (passed)}} at 2-day, December 30{{when:2026-12-31..| (passed)}} for next-day direct deposit with next-day approval or an expedite request ([Gusto's year-end dates](https://support.gusto.com/article/179147571483347/end-of-year-tasks-dates-and-corrections), read {{pday:gusto,last_2026_payroll}}). January 3, 2027 is the last day to change 2026 payroll; later changes may need amended forms. [The same day at 12 providers](/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
 
 }}## Cancelling Gusto in order, as Gusto's article puts it
 

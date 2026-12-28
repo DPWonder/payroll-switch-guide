@@ -36,7 +36,7 @@
   "modified": "2026-12-15T13:00:15-08:00"
  },
  "cancel-gusto-payroll": {
-  "hash": "a148effd249718fd639cbbbd8d203184",
+  "hash": "149c9503e8399e8d3e5e7949348139f0",
   "modified": "2026-12-21T23:34:13-08:00"
  },
  "cancel-justworks-payroll": {
@@ -44,11 +44,11 @@
   "modified": "2026-12-21T23:34:13-08:00"
  },
  "cancel-onpay-payroll": {
-  "hash": "9e334b2fec86f3ca487d504f4eaaaa0a",
+  "hash": "16dd41900cbf03b069bdfdddbcbfcec6",
   "modified": "2026-12-23T01:33:34-08:00"
  },
  "cancel-patriot-payroll": {
-  "hash": "2615b1767c2fe08960d0af51674c12af",
+  "hash": "0d9613028893ecc676f15cac48060747",
   "modified": "2026-12-23T07:51:44-08:00"
  },
  "cancel-paychex-payroll": {
@@ -68,7 +68,7 @@
   "modified": "2026-12-23T01:33:34-08:00"
  },
  "cancel-quickbooks-payroll": {
-  "hash": "a4e778c7f5360e7596d3ff95addad8a3",
+  "hash": "b91f88147361671ef83d868b52c59852",
   "modified": "2026-12-23T07:51:44-08:00"
  },
  "cancel-remote-payroll": {
@@ -80,11 +80,11 @@
   "modified": "2026-12-23T01:33:34-08:00"
  },
  "cancel-square-payroll": {
-  "hash": "9be083a50e70228669ebdd81969dfb62",
+  "hash": "14222c8073acd7b6b1cefbc50d6ab2f2",
   "modified": "2026-12-22T04:55:27-08:00"
  },
  "cancel-surepayroll-payroll": {
-  "hash": "f01def42578e05b998c3f3c0515a7d8b",
+  "hash": "6653a5c6038fd0b22c2d50d4f5434629",
   "modified": "2026-12-23T02:36:04-08:00"
  },
  "cancel-toast-payroll": {
@@ -260,7 +260,7 @@
   "modified": "2026-12-22T22:25:33-08:00"
  },
  "payroll-cost-for-s-corp-owner": {
-  "hash": "1e1f6adfc21c0a7d95e864e8ddd9a9f4",
+  "hash": "5f0232e86a9aa1d43e48cbd205ded116",
   "modified": "2026-12-23T14:20:21-08:00"
  },
  "payroll-price-changes": {
@@ -300,7 +300,7 @@
   "modified": "2026-12-23T12:28:06-08:00"
  },
  "payroll-year-end-checklist": {
-  "hash": "3e74b034f8d5f6c22324cdcb6f2122de",
+  "hash": "bba266b68d40cc3a4ea69e59ac75765c",
   "modified": "2026-12-24T05:15:17-08:00"
  },
  "privacy": {

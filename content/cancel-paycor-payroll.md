@@ -17,7 +17,7 @@ What Paycor's pages say about switching to it, with its prices, is on [How do I 
 
 {{when:..2027-01-10|## What is the last day to run payroll in Paycor for 2026?
 
-December 29, 2026 is Paycor's deadline to process the last payroll check of the year ([Paycor's year-end kit, PDF](https://www.paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-Kit.pdf), read {{pday:paycor,last_2026_payroll}}). Notice to hold the 2026 books open was due December 4, 2026, and reopening the 2026 payroll records costs at least $750. [The same day at 12 providers](/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+December 29, 2026{{when:2026-12-30..| (passed)}} is Paycor's deadline to process the last payroll check of the year ([Paycor's year-end kit, PDF](https://www.paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-Kit.pdf), read {{pday:paycor,last_2026_payroll}}). Notice to hold the 2026 books open was due December 4, 2026, and reopening the 2026 payroll records costs at least $750. [The same day at 12 providers](/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
 
 }}## How Paycor says to cancel
 

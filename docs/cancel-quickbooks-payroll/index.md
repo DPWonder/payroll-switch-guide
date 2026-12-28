@@ -16,7 +16,7 @@ Only the Master Administrator or Company Administrator sees the cancel option; i
 
 For direct deposit on December 31, 2026, the last time to send payroll is:
 
-- **December 23, 5 PM PT,** if your direct deposit takes 5 banking days (December 22 if QuickBooks skips [December 24](https://payrollswitchguide.com/payroll-year-end-checklist/#december-24))
+- **December 23 (passed), 5 PM PT,** if your direct deposit takes 5 banking days (December 22, passed, if QuickBooks skips [December 24](https://payrollswitchguide.com/payroll-year-end-checklist/#december-24))
 - **December 29, 5 PM PT,** if it takes 2
 - **December 30, 5 PM PT,** if it takes 1
 - **December 31, before 7 AM PT,** with same-day deposit
