@@ -14,10 +14,10 @@ January 1, 2027 is a bank holiday, so the first payday of the year is a later on
 
 | New provider | Enter your bank account by | Send payroll by |
 |---|---|---|
-| [Gusto](https://payrollswitchguide.com/switch-to-gusto/) | December 28 | January 4 |
+| [Gusto](https://payrollswitchguide.com/switch-to-gusto/) | December 28 (passed) | January 4 |
 | [OnPay](https://payrollswitchguide.com/switch-to-onpay/) | December 24 (passed) | January 4 |
 | [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/) | December 21 to 23 (passed; direct deposit application) | January 4 |
-| [QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) | December 28 | December 31 |
+| [QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) | December 28 (passed) | December 31 |
 | [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/) | December 29 | January 4 |
 | [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/) | December 31 | January 6 |
 
