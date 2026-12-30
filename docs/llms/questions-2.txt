@@ -30,7 +30,7 @@ Switching to Paychex: [How do I switch to Paychex, and what does it need from my
 
 ## What is the last day to run payroll in Paychex Flex for 2026?
 
-For direct deposit on December 31, 2026: December 29, counted from the two banking days before the check date that Paychex's 2021 year-end guide asks for around the holidays ([guide, PDF](https://go.paychex.com/sites/go/files/2021-10/2021-YE_EmployerGuide-Final-1029.pdf)); its payroll demonstration of October 2025 recommends two days as well ([demonstration](https://webinars.paychex.com/flex/smarter-payroll-with-paychex-flex), both read December 22, 2026). Its year-end page for 2026 names no direct deposit day, so ask Paychex for your day and hour. What that page does name is a day for reporting: December 31, 2026 at 4 PM local time, or before your first payroll with a 2027 check date if that comes first, is the deadline for fourth-quarter and year-end payroll information and changes. An adjustment after it goes through the service representative, with an additional charge and a processing delay ([Paychex's tax and year-end page](https://go.paychex.com/tax-filing), read December 21, 2026). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+For direct deposit on December 31, 2026: December 29 (passed), counted from the two banking days before the check date that Paychex's 2021 year-end guide asks for around the holidays ([guide, PDF](https://go.paychex.com/sites/go/files/2021-10/2021-YE_EmployerGuide-Final-1029.pdf)); its payroll demonstration of October 2025 recommends two days as well ([demonstration](https://webinars.paychex.com/flex/smarter-payroll-with-paychex-flex), both read December 22, 2026). Its year-end page for 2026 names no direct deposit day, so ask Paychex for your day and hour. What that page does name is a day for reporting: December 31, 2026 at 4 PM local time, or before your first payroll with a 2027 check date if that comes first, is the deadline for fourth-quarter and year-end payroll information and changes. An adjustment after it goes through the service representative, with an additional charge and a processing delay ([Paychex's tax and year-end page](https://go.paychex.com/tax-filing), read December 21, 2026). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
 
 ## How Paychex says to cancel
 
@@ -335,7 +335,7 @@ Switching to Paycor: [How do I switch to Paycor, and what does it need from my o
 
 ## What is the last day to run payroll in Paycor for 2026?
 
-December 29, 2026 is Paycor's deadline to process the last payroll check of the year ([Paycor's year-end kit, PDF](https://www.paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-Kit.pdf), read December 21, 2026). Notice to hold the 2026 books open was due December 4, 2026, and reopening the 2026 payroll records costs at least $750. [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+December 29, 2026 (passed) is Paycor's deadline to process the last payroll check of the year ([Paycor's year-end kit, PDF](https://www.paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-Kit.pdf), read December 21, 2026). Notice to hold the 2026 books open was due December 4, 2026, and reopening the 2026 payroll records costs at least $750. [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
 
 ## How Paycor says to cancel
 
@@ -614,7 +614,7 @@ Only the Master Administrator or Company Administrator sees the cancel option; i
 For direct deposit on December 31, 2026, the last time to send payroll is:
 
 - **December 23 (passed), 5 PM PT,** if your direct deposit takes 5 banking days (December 22, passed, if QuickBooks skips [December 24](https://payrollswitchguide.com/payroll-year-end-checklist/#december-24))
-- **December 29, 5 PM PT,** if it takes 2
+- **December 29 (passed), 5 PM PT,** if it takes 2
 - **December 30, 5 PM PT,** if it takes 1
 - **December 31, before 7 AM PT,** with same-day deposit
 
@@ -1018,7 +1018,7 @@ Switching to Square Payroll: [How do I switch to Square Payroll, and what does i
 
 ## What is the last day to run payroll in Square Payroll for 2026?
 
-For a payday on December 31, 2026: December 24 (passed) at 4 business days, or December 29 once two-day payroll is approved, by 8 PM PT. Square prints the lead times and this site counted the days ([Square on two-day payroll](https://squareup.com/help/us/en/article/6456-two-day-payroll), [on running payroll](https://squareup.com/help/us/en/article/5855-run-payroll)). Square says a bank holiday does not move its four-day due dates, so your account may show December 25 ([Square on payment schedules](https://squareup.com/help/us/en/article/5446-square-payroll-payment-schedule), read December 22, 2026). Every 2026 payment has to be submitted and recorded by the third business day of the new year, January 6, 2027 by the same count ([Square's W-2 page](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s), read December 21, 2026). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+For a payday on December 31, 2026: December 24 (passed) at 4 business days, or December 29 (passed) once two-day payroll is approved, by 8 PM PT. Square prints the lead times and this site counted the days ([Square on two-day payroll](https://squareup.com/help/us/en/article/6456-two-day-payroll), [on running payroll](https://squareup.com/help/us/en/article/5855-run-payroll)). Square says a bank holiday does not move its four-day due dates, so your account may show December 25 ([Square on payment schedules](https://squareup.com/help/us/en/article/5446-square-payroll-payment-schedule), read December 22, 2026). Every 2026 payment has to be submitted and recorded by the third business day of the new year, January 6, 2027 by the same count ([Square's W-2 page](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s), read December 21, 2026). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
 
 ## How Square Payroll says to cancel
 
@@ -1152,7 +1152,7 @@ Switching to SurePayroll: [How do I switch to SurePayroll, and what does it need
 
 ## What is the last day to run payroll in SurePayroll for 2026?
 
-For direct deposit on December 31, 2026: December 29, at the 2 business days SurePayroll asks for ([SurePayroll on direct deposit](https://www.surepayroll.com/resources/terminology/direct-deposit), read December 21, 2026; this site counted the day). On the No Tax Filing plan, with its 4-day processing, it is December 24 (passed) ([SurePayroll's plans](https://www.surepayroll.com/compare-switch), read December 22, 2026). Its year-end article prints no date: it calls the last business day before year end the practical cutoff, because standard processing takes 1-2 business days, and says a run submitted on December 31 may not process in time for 2026 ([SurePayroll's year-end article](https://www.surepayroll.com/resources/article/s-corp-payroll-before-year-end), read December 21, 2026). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
+For direct deposit on December 31, 2026: December 29 (passed), at the 2 business days SurePayroll asks for ([SurePayroll on direct deposit](https://www.surepayroll.com/resources/terminology/direct-deposit), read December 21, 2026; this site counted the day). On the No Tax Filing plan, with its 4-day processing, it is December 24 (passed) ([SurePayroll's plans](https://www.surepayroll.com/compare-switch), read December 22, 2026). Its year-end article prints no date: it calls the last business day before year end the practical cutoff, because standard processing takes 1-2 business days, and says a run submitted on December 31 may not process in time for 2026 ([SurePayroll's year-end article](https://www.surepayroll.com/resources/article/s-corp-payroll-before-year-end), read December 21, 2026). [The same day at 12 providers](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) is in one table.
 
 ## How SurePayroll says to cancel
 

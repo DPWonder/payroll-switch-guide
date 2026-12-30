@@ -24,7 +24,7 @@ January 1, 2027 is a bank holiday, so the first payday of the year is a later on
 | [OnPay](https://payrollswitchguide.com/switch-to-onpay/) | December 24 (passed) | January 4 |
 | [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/) | December 21 to 23 (passed; direct deposit application) | January 4 |
 | [QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) | December 28 (passed) | December 31 |
-| [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/) | December 29 | January 4 |
+| [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/) | December 29 (passed) | January 4 |
 | [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/) | December 31 | January 6 |
 
 These dates cover the bank and payroll steps only; the whole setup can take longer. ADP, Paychex and Rippling are left out because the pages read do not give both dates for a new customer. [The January 5 and January 15 paydays, with each provider's page linked and how the dates are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). Another payday: [the switch planner](https://payrollswitchguide.com/switch-planner/).
