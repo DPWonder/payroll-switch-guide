@@ -4,16 +4,16 @@ Source: https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-j
 Checked: 2026-12-22
 Updated: 2026-12-24
 
-At some companies there is still time, if your first January payday is January 15 or later: by the times four of six payroll providers give, the whole setup has to start by December 30 to January 4 for a payday on January 15; for January 8 none of those times still fits. For the whole setup, their times run from under seven days ([Gusto's switching page](https://gusto.com/product/solutions/switch-providers), read December 22, 2026) to four weeks ([SurePayroll's blog](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 9, 2026); QuickBooks and Square give none.
+At some companies there is still time, if your first January payday is January 15 or later: by the times four of six payroll providers give, the whole setup has to start by December 31 to January 4 for a payday on January 15; for January 8 none of those times still fits. For the whole setup, their times run from under seven days ([Gusto's switching page](https://gusto.com/product/solutions/switch-providers), read December 22, 2026) to four weeks ([SurePayroll's blog](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers), read December 9, 2026); QuickBooks and Square give none.
 
 One step, your bank account, has a last day of its own: December 31 for January 8, December 31 to January 8 for January 15. [The table just below](#first-january-payday) has both days, company by company. January 1, 2027 is a bank holiday, so the date that matters is your first January payday. The [switch planner](https://payrollswitchguide.com/switch-planner/) sets every provider's stated time against your own date, and [one table](#fastest-setup) puts the setup times of eleven companies side by side. This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## Can you still sign up with a new payroll company in time for the first January 2027 payday? {#first-january-payday}
 
-For January 15 at some companies, yes; for January 8 not by the times they give. Counted on December 30, for the whole setup, from what the six companies' own pages say:
+For January 15 at some companies, yes; for January 8 not by the times they give. Counted on December 31, for the whole setup, from what the six companies' own pages say:
 
 - **Payday January 8:** at SurePayroll, even 2 weeks is longer than the time left, so ask; the last day to start has passed at Gusto, OnPay, Patriot, QuickBooks and Square.
-- **Payday January 15:** OnPay (start by January 4) fits by the times its pages give; Gusto (December 31) fits if it takes no more than 2 weeks; Patriot (December 31) if it takes no more than 6 business days; SurePayroll (December 30) if it takes no more than 2 weeks; QuickBooks and Square give no time, so ask.
+- **Payday January 15:** OnPay (start by January 4) fits by the times its pages give; Gusto (December 31) fits if it takes no more than 2 weeks; Patriot (December 31) if it takes no more than 6 business days; at SurePayroll, even 2 weeks is longer than the time left, so ask; QuickBooks and Square give no time, so ask.
 - **Payday Friday, January 1:** by the same count it is too late at all six, so that pay stays with the company you have now. The money comes on December 31 or January 4: [what nine companies do](https://payrollswitchguide.com/payroll-year-end-checklist/#payday-january-1).
 
 In the table below, **bank check** means that the company checks your business bank account (it is not a cashier's check): the date is the last day to start it. The second date is the last day to send payroll. "Passed": that day is over.
