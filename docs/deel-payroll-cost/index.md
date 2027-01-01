@@ -33,11 +33,7 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 
 **Limited-time price.** Not stated. None marked on Deel Payroll - US or its bundles. Only the PEO card carries a limited-time line (3 months free). Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 9, 2026.
 
-**Offer for new or switching customers.** PEO only: three months of platform fees, credited at the end of the first term, on a new PEO order form of at least two years signed between July 15, 2026 and December 31, 2026. No offer is stated for Deel Payroll in the US. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 21, 2026.
-
-Through an existing user's referral link, a new customer gets $500 in Deel Billing Credits once it qualifies. The credits count only toward Deel services and may expire 12 months after they are added. The only stated new-customer benefit that can apply to US Payroll. Source: [help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Dee...](https://help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Deel-Referral-Program-Earn-Rewards-for-Sharing-Deel), read December 9, 2026.
-
-**Terms of the offer.** PEO promo: new PEO Order Form executed between July 15, 2026 and December 31, 2026; minimum two (2) year term; credit of three (3) months of Platform Fees applied at the end of the initial term; early termination means paying full list price for the whole Order Form; Deel may withdraw it anytime. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 21, 2026.
+**Offer for new or switching customers.** Through an existing user's referral link, a new customer gets $500 in Deel Billing Credits once it qualifies. The credits count only toward Deel services and may expire 12 months after they are added. The only stated new-customer benefit that can apply to US Payroll. Source: [help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Dee...](https://help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Deel-Referral-Program-Earn-Rewards-for-Sharing-Deel), read December 9, 2026.
 
 Every provider's offers, terms and end dates: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
 
@@ -91,11 +87,7 @@ What Deel's own pages showed on the day they were read. An offer can end or chan
 
 **Limited-time price.** Not stated. None marked on Deel Payroll - US or its bundles. Only the PEO card carries a limited-time line (3 months free). Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 9, 2026.
 
-**Offer for new or switching customers.** PEO only: three months of platform fees, credited at the end of the first term, on a new PEO order form of at least two years signed between July 15, 2026 and December 31, 2026. No offer is stated for Deel Payroll in the US. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 21, 2026.
-
-Through an existing user's referral link, a new customer gets $500 in Deel Billing Credits once it qualifies. The credits count only toward Deel services and may expire 12 months after they are added. The only stated new-customer benefit that can apply to US Payroll. Source: [help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Dee...](https://help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Deel-Referral-Program-Earn-Rewards-for-Sharing-Deel), read December 9, 2026.
-
-**Terms of the offer.** PEO promo: new PEO Order Form executed between July 15, 2026 and December 31, 2026; minimum two (2) year term; credit of three (3) months of Platform Fees applied at the end of the initial term; early termination means paying full list price for the whole Order Form; Deel may withdraw it anytime. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 21, 2026.
+**Offer for new or switching customers.** Through an existing user's referral link, a new customer gets $500 in Deel Billing Credits once it qualifies. The credits count only toward Deel services and may expire 12 months after they are added. The only stated new-customer benefit that can apply to US Payroll. Source: [help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Dee...](https://help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Deel-Referral-Program-Earn-Rewards-for-Sharing-Deel), read December 9, 2026.
 
 ## Sources
 

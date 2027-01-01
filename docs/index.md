@@ -8,21 +8,6 @@ On December 22, 2026, 14 of the 19 payroll providers this site reads showed a mo
 
 This site reads what each provider's own pages say about moving your payroll to it, writes each fact down with its date and a link, and says so when a page is silent. It does not rank providers or tell you which to pick. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
-## Is there still time for the first January 2027 payday?
-
-January 1, 2027 is a bank holiday, so the first payday of the year is a later one. For a payday on Friday, January 8, six providers' own pages give times that count back to these dates (read December 21, 2026; A to Z, not a ranking):
-
-| New provider | Enter your bank account by | Send payroll by |
-|---|---|---|
-| [Gusto](https://payrollswitchguide.com/switch-to-gusto/) | December 28 (passed) | January 4 |
-| [OnPay](https://payrollswitchguide.com/switch-to-onpay/) | December 24 (passed) | January 4 |
-| [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/) | December 21 to 23 (passed; direct deposit application) | January 4 |
-| [QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) | December 28 (passed) | December 31 |
-| [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/) | December 29 (passed) | January 4 |
-| [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/) | December 31 | January 6 |
-
-These dates cover the bank and payroll steps only; the whole setup can take longer. ADP, Paychex and Rippling are left out because the pages read do not give both dates for a new customer. [The January 5 and January 15 paydays, with each provider's page linked and how the dates are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). Another payday: [the switch planner](https://payrollswitchguide.com/switch-planner/).
-
 ## Leaving a provider you pay now? {#leaving}
 
 Pick the one you pay today. Each page gives how that provider's own pages say to cancel, the notice and fees they state, your records and your employees' access after you leave, and who files the quarter's returns and the year's W-2s.

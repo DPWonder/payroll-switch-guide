@@ -29,9 +29,7 @@ Every provider's changes: [What do payroll providers charge per month today?](ht
 
 **Limited-time price.** Not stated. No limited-time price is shown because no price is shown; the only limited-time item is the new-client free-month offer. Source: [paylocity.com/pricing](https://www.paylocity.com/pricing/), read December 9, 2026.
 
-**Offer for new or switching customers.** A first payroll from October 1 to December 31, 2026: the second month of payroll free, plus free W-2s for 12 months. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
-
-A first payroll from January 1 to June 30, 2027: the second month of payroll free, without the free W-2s. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
+**Offer for new or switching customers.** A first payroll from January 1 to June 30, 2027: the second month of payroll free, without the free W-2s. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
 
 **Terms of the offer.** New Paylocity clients only (new CoSet and new logo). Must buy a new Payroll bundle (payroll alone or with other products) and have fewer than 100 employees at time of purchase. Start means implementation of first payroll. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
 
@@ -87,9 +85,7 @@ What Paylocity's own pages showed on the day they were read. An offer can end or
 
 **Limited-time price.** Not stated. No limited-time price is shown because no price is shown; the only limited-time item is the new-client free-month offer. Source: [paylocity.com/pricing](https://www.paylocity.com/pricing/), read December 9, 2026.
 
-**Offer for new or switching customers.** A first payroll from October 1 to December 31, 2026: the second month of payroll free, plus free W-2s for 12 months. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
-
-A first payroll from January 1 to June 30, 2027: the second month of payroll free, without the free W-2s. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
+**Offer for new or switching customers.** A first payroll from January 1 to June 30, 2027: the second month of payroll free, without the free W-2s. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
 
 **Terms of the offer.** New Paylocity clients only (new CoSet and new logo). Must buy a new Payroll bundle (payroll alone or with other products) and have fewer than 100 employees at time of purchase. Start means implementation of first payroll. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
 

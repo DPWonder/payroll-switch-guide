@@ -77,7 +77,7 @@ Read December 21 to 23, 2026. A to Z. Not stated: not on the pages read.
 
 **New customers often start slower.** Gusto's 2-day speed opens after 15 days and one successful debit, Patriot's after at least 30 days and several, Square's and Buddy Punch's once approved. Toast wants [4 days](https://support.toasttab.com/en/article/Toast-Payroll-Payroll-Posting-Guidelines-2020) until Toast POS is live. Weekends and [Federal Reserve holidays](https://www.federalreserve.gov/aboutthefed/k8.htm) usually do not count.
 
-**Payday December 31?** [Last day by company](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll). Deadline missed? [Other ways to pay](#payroll-is-down).
+Deadline missed? [Other ways to pay](#payroll-is-down).
 
 ## How do I add holiday pay in my payroll software, and is it required? {#holiday-pay}
 
@@ -102,13 +102,13 @@ Read December 23, 2026. A to Z. Not stated: not on the pages read. No steps ther
 
 [When payroll companies and banks are closed](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#holiday-hours).
 
-## Is my payroll company down today, and how do I still pay people by December 31? {#payroll-is-down}
+## Is my payroll company down today, and how do I still pay people on payday? {#payroll-is-down}
 
 Its own status page says whether something is down right now. Nine companies have a public one, which does not mean that they are down: [FreshBooks](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#freshbooks-payroll), [Gusto](https://gusto.statuspage.io/), [Justworks](https://status.justworks.com/), [Patriot](https://status.patriotsoftware.com/), [QuickBooks](https://status.quickbooks.intuit.com/) (no line of its own for payroll), [Rippling](https://status.rippling.com/), [Square](https://www.issquareup.com/united-states), [Toast](https://status.toasttab.com/) and [Wave](https://status.waveapps.com/). We found none for ADP (RUN), OnPay, Paychex, Paycor and SurePayroll; for those five it is the support line ([hours](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#holiday-hours)).
 
-**While the software is down,** one way that does not need it is a check the employer writes. Which taxes to take out first stands higher up on this page: [what comes out of each paycheck](#what-comes-out-of-each-paycheck). ADP, Gusto, Patriot and [Toast](https://support.toasttab.com/en/article/Toast-Payroll-Missed-Employee-or-Missed-Pay-on-Payroll) describe how to enter such a check in the software, though not for an outage. Toast wants it entered in the same quarter, [ADP](https://sbshrs.adpinfo.com/blog/end-of-year-bonuses-overtime-tax-considerations-for-2026) before January 1.
+**While the software is down,** one way that does not need it is a check the employer writes. Which taxes to take out first stands higher up on this page: [what comes out of each paycheck](#what-comes-out-of-each-paycheck). ADP, Gusto, Patriot and [Toast](https://support.toasttab.com/en/article/Toast-Payroll-Missed-Employee-or-Missed-Pay-on-Payroll) describe how to enter such a check in the software, though not for an outage. Toast wants it entered in the same quarter.
 
-**Once it works, but [too late for the usual direct deposit](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll):** paper checks (ten of the eleven below); payroll one business day ahead, with the money wired to Patriot or taken from a Square balance; same-day pay, with conditions (Gusto, Paychex, QuickBooks, Rippling; at Square only to Cash App).
+**Once it works, but too late for the usual direct deposit:** paper checks (ten of the eleven below); payroll one business day ahead, with the money wired to Patriot or taken from a Square balance; same-day pay, with conditions (Gusto, Paychex, QuickBooks, Rippling; at Square only to Cash App).
 
 | Company | Other ways to pay, from its own pages |
 |---|---|

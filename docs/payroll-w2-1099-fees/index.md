@@ -79,7 +79,7 @@ Every offer with its full terms is on [Which payroll providers have an offer for
 
 Deel, Paycom, Paycor and Wave Payroll: the pages this site read named no charge for year-end W-2 or 1099 forms, and no line saying they are included. Wave's payroll page says it generates W-2, W-3 and 1099-NEC forms and files with the IRS "excluding 1099 filings" ([Wave: payroll](https://www.waveapps.com/payroll), read December 22, 2026), while its December checklist says Wave submits the federal filing for a contractor paid $2,000 or more in 2026 ([Wave: checklist](https://support.waveapps.com/hc/en-us/articles/360035504092), read December 4, 2026). Ask these providers directly.
 
-## Does my payroll company charge extra for a bonus payroll, and how do I run one by December 31? {#bonus-payroll}
+## Does my payroll company charge extra for a bonus or off-cycle payroll? {#bonus-payroll}
 
 Nine of the 13 payroll companies below say on their own pages that an extra run for a bonus costs nothing more: Buddy Punch, Gusto, OnPay, Patriot, QuickBooks, Rippling, Square, SurePayroll and, for now, Toast. Paylocity says it does not bill by the run. ADP's RUN charges a fee, amount not shown; Paychex and Paycor name no price.
 
@@ -91,7 +91,7 @@ Nine of the 13 payroll companies below say on their own pages that an extra run 
 | OnPay | [No additional charge per pay run](https://onpay.com/payroll/software/costs-pricing/) | Bonus pay run, linked from its [year-end dates](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines) |
 | Patriot Software | [No charge for extra payrolls](https://help.patriotsoftware.com/en/articles/15383530-how-do-i-run-an-off-schedule-payroll) | [Off-schedule payroll](https://help.patriotsoftware.com/en/articles/15383530-how-do-i-run-an-off-schedule-payroll) |
 | Paychex | [Names no price](https://www.paychex.com/payroll/compare-payroll-solutions); "unlimited" processing, but the bill depends on payroll frequency | [Separate payroll](https://go.paychex.com/tax-filing), added as a new pay period |
-| Paycor | [Names no price](https://www.paycor.com/plans-pricing/small-business/); no limit on runs. Reopening closed 2026 books costs [at least $750](https://www.paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-Kit.pdf) | Off-cycle payrun; no how-to found |
+| Paycor | [Names no price](https://www.paycor.com/plans-pricing/small-business/); no limit on runs | Off-cycle payrun; no how-to found |
 | Paylocity | [By employee and month, not by run](https://www.paylocity.com/who-we-serve/company-size/small/payroll/) | Not read |
 | QuickBooks Payroll | [Bonus runs included](https://quickbooks.intuit.com/compare/quickbooks-vs-adp/) in Workforce, its online payroll | [Bonus only](https://quickbooks.intuit.com/learn-support/en-us/help-article/special-payroll/pay-employee-bonus/L1wtTcHJN_US_en_US), under Run payroll |
 | Rippling | [No extra cost](https://www.rippling.com/blog/rippling-payroll-review) in the United States | [Off-cycle pay run](https://www.rippling.com/ai-use-cases/run-off-cycle-pay-runs-on-demand) |
@@ -103,9 +103,9 @@ Nine of the 13 payroll companies below say on their own pages that an extra run 
 
 Read December 23, 2026 (Paylocity and OnPay's year-end dates December 12). A to Z, not a ranking. Justworks and Wave are missing: their help centers are closed to our programs.
 
-**Federal tax on a bonus:** you may withhold a flat 22% income tax if you pay the bonus separately or show its amount, and withheld income tax from that person's regular pay this year or last; otherwise, or if you choose, tax is figured as if bonus and regular pay were one payment. Social Security, Medicare and federal unemployment tax apply either way ([IRS Publication 15 for 2026](https://www.irs.gov/pub/irs-prior/p15--2026.pdf), section 7; other rules above $1 million). Cash and gift cards count as pay, however small ([Publication 15-B](https://www.irs.gov/publications/p15b)).
+**Federal tax on a bonus:** you may withhold a flat 22% income tax if you pay the bonus separately or show its amount, and withheld income tax from that person's regular pay this year or last; otherwise, or if you choose, tax is figured as if bonus and regular pay were one payment. Social Security, Medicare and federal unemployment tax apply either way ([IRS Publication 15 for 2027](https://www.irs.gov/publications/p15), section 7; other rules above $1 million). Cash and gift cards count as pay, however small ([Publication 15-B](https://www.irs.gov/publications/p15b)).
 
-**By when:** a bonus counts in the year it is paid ([IRS](https://www.irs.gov/instructions/iw2w3)). The last day to send it, by company, is in [our table](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll). Toast's off-cycle runs need [four business days](https://support.toasttab.com/en/article/Toast-Payroll-Off-Cycle-Payrolls) if paid through Toast: sent now, by our count, they are paid in 2027.
+**By when:** a bonus counts in the year it is paid ([IRS](https://www.irs.gov/instructions/iw2w3)).
 
 Listed monthly prices for your number of people: [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
 

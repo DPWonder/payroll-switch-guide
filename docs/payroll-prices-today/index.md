@@ -57,10 +57,10 @@ Where a provider lists a plan as a monthly base fee plus a fee for each person p
 
 These totals add up each provider's listed base and per-person fee only; taxes, add-ons, state fees and offers are not included, and the price a business pays is the one in its own quote or agreement.
 
-**Starting in January: the last day to start the setup, for the prices above.** Counted on December 31 from six providers' own pages:
+**Starting in January: the last day to start the setup, for the prices above.** Counted on January 1 from six providers' own pages:
 
-- **Payday January 8:** at SurePayroll, even 2 weeks is longer than the time left, so ask; the last day to start has passed at Gusto, OnPay, Patriot, QuickBooks and Square.
-- **Payday January 15:** OnPay (start by January 4) fits by the times its pages give; Gusto (December 31) fits if it takes no more than 2 weeks; Patriot (December 31) if it takes no more than 6 business days; at SurePayroll, even 2 weeks is longer than the time left, so ask; QuickBooks and Square give no time, so ask.
+- **Payday January 8:** the last day to start has passed at Gusto, OnPay, Patriot, QuickBooks, Square and SurePayroll.
+- **Payday January 15:** OnPay (start by January 4) fits by the times its pages give; at Gusto, even 2 weeks is longer than the time left, so ask; at SurePayroll, even 2 weeks is longer than the time left, so ask; the last day to start has passed at Patriot; QuickBooks and Square give no time, so ask.
 
 Gusto's own pages give from less than seven days to six weeks for a switch ([its glossary](https://gusto.com/resources/glossary/payroll-provider): two to six weeks for most companies; read December 23, 2026), so ask Gusto to confirm your day.
 
@@ -175,13 +175,11 @@ Offers for new or switching customers, with their terms and end dates, are on [W
 
 Each answer in short; the page behind it has the companies side by side, the sources and the day they were read.
 
-- [What is the last day to run payroll for 2026?](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll) Between December 22 and 31, depending on the company and the speed of its direct deposit.
-- [Does a payroll run for a bonus cost extra?](https://payrollswitchguide.com/payroll-w2-1099-fees/#bonus-payroll) Not at nine of the 13 companies, by their own pages. ADP's RUN charges a fee and does not show how much.
 - [Which payroll company is the fastest to set up?](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#fastest-setup) Seven of 11 companies name a time for their own service. Counted in days, the shortest is 2, at ADP, for "some customers".
 - [How long does direct deposit take at each payroll company?](https://payrollswitchguide.com/how-do-i-pay-employees/#direct-deposit-speed) Ten of 12 usually want payroll 2 to 5 business days before payday. The shortest is 1, at ADP (RUN), for eligible businesses.
 - [How do I add holiday pay in my payroll software, and is it required?](https://payrollswitchguide.com/how-do-i-pay-employees/#holiday-pay) Federal wage law does not require it, says the U.S. Department of Labor; a state's law, a contract or your own policy can. Where to add it at ten companies.
 - [Is my payroll company down, and how do I still pay people?](https://payrollswitchguide.com/how-do-i-pay-employees/#payroll-is-down) Nine companies have a public status page. A check the employer writes does not need the software.
-- [Which state unemployment sites are down for employers?](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/) Read on December 31, 2026: closed to employers in Connecticut, Maine and Maryland.
+- [Which state unemployment sites are down for employers?](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/) Read on January 1, 2027: closed to employers in Connecticut, Maine and Maryland.
 - [Where do I enter my new 2027 unemployment (SUTA) rate?](https://payrollswitchguide.com/how-to-give-a-new-payroll-provider-access-to-state-tax-accounts/#suta-rate-2027) In the software's tax settings, or by sending in the state's notice. At ten of 11 products the employer does it.
 - [How do I add S corp owner health insurance to payroll and the W-2?](https://payrollswitchguide.com/s-corp-owner-health-insurance-payroll-w2/) The IRS counts it as wages in box 1. Most of 11 payroll products want it by the last payroll of 2026; the page also says which still take it in January.
 - [Does my payroll company mail the W-2s and file them with the SSA by itself?](https://payrollswitchguide.com/when-are-w2s-due/#by-itself) Filing: 11 of 13 companies say yes, on at least one plan. Paper copies: at many only on order, or left to you.

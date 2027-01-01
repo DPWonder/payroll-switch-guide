@@ -57,7 +57,6 @@ The four are A to Z, not a ranking. Gusto and Patriot pay this site when somebod
 - **Before you cancel:** run the last payroll and print the reports. On Basic, Standard or Enhanced, where you pay and file the taxes yourself, also pay the deposits still open and file the forms still open. Then, in the company file: Employees, My Payroll Service, Account/Billing Info, Cancel Service ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll-subscriptions/cancel-quickbooks-payroll-subscription/L3ad0cbFY_US_en_US), updated August 3, 2026).
 - **On Assisted, Intuit does the taxes:** the same page has its own cancel steps, and says Intuit charges $150 if you ask it to prepare the year-end filings or the W-2s.
 - **After you cancel Basic, Standard or Enhanced:** the payroll data stays, but tax forms cannot be made again. Save a copy of each one first (same page).
-- **For a first payday in January:** [the last day to start, by payroll company](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)
 
 ## What to export from QuickBooks Payroll before you cancel
 

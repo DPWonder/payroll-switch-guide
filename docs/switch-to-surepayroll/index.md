@@ -6,7 +6,7 @@ Updated: 2026-12-24
 
 On December 9 and 21, 2026, SurePayroll's own [page about switching](https://www.surepayroll.com/switch) said that a switch has five steps: pick a plan, create an account, complete enrollment, have SurePayroll staff help move the payroll history, then run payroll. A SurePayroll guide says a mid-year move needs each employee's year-to-date wages, the dates and amounts of tax deposits, and prior payroll reports.
 
-**Starting with SurePayroll in January:** **even 2 weeks is longer than the time left; ask SurePayroll whether January 8 works.** Whole setup: 2 to 4 weeks from the decision to the first payroll run, for most switches, by its blog. For a first payday on January 8, enter your business bank account by December 31 at the latest and send payroll by January 6; for January 15, by January 8 and January 13 ([how the days are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)). Its year-end article says payroll is likely due several business days before the payday, so ask for your day. Listed price: $29 a month plus $7 a person, with the payroll taxes filed for you (the first state included; local taxes extra). [Six companies side by side, for your own number of people](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january).
+**Starting with SurePayroll in January:** **even 2 weeks is longer than the time left; ask SurePayroll whether January 15 works.** Whole setup: 2 to 4 weeks from the decision to the first payroll run, for most switches, by its blog. For a first payday on January 15, enter your business bank account by January 8 at the latest and send payroll by January 13 ([how the days are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)). Its year-end article says payroll is likely due several business days before the payday, so ask for your day. Listed price: $29 a month plus $7 a person, with the payroll taxes filed for you (the first state included; local taxes extra). [Six companies side by side, for your own number of people](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january).
 
 **How long a switch takes, from SurePayroll's own pages:** Blog FAQ: most payroll transitions take two to four weeks from decision to first live payroll run; plan for at least two full pay periods before go-live. Worded as a general statement, not a SurePayroll service promise. Every reading on timing, with its link, is under "How long SurePayroll says a switch takes" below.
 
@@ -100,17 +100,13 @@ Every SurePayroll plan, offer and fee outside the plan price: [How much does Sur
 
 ## Any offer SurePayroll states for new or switching customers
 
-Nine months of payroll fees free over 18 months (months 1, 3, 5, 7, 9, 11, 13, 15 and 17), plus free 2026 W-2s with full-service payroll. For a small business that starts enrollment and signs the service agreement between December 1 and December 31, 2026 and keeps an active account for 18 consecutive months. The terms give no date for the first payroll. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 22, 2026.
+SurePayroll's offer ended on December 31, 2026, the date its own page gave. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 22, 2026.
 
 Eligible client: not a household employer; no active SurePayroll payroll account; no payroll with SurePayroll in the prior 90 days; starts enrollment and signs a service agreement before the period ends; keeps an active account for 18 consecutive months. SurePayroll may end it earlier. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
 
 Credits show on the invoice. Covers only base and per-employee payroll fees; excludes one-time exception requests, year-end fees, multi-state filing, accounting software integration and SureHR. Unused months have no cash value. Cannot be combined with any other payroll offer. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
 
-A separate household version has the same shape: 9 free months over 18 and free 2026 W2s, December 1, 2026 until December 31, 2026, for household employer clients only. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
-
 Every provider on this: [Which payroll providers have an offer for new or switching customers?](https://payrollswitchguide.com/offers/)
-
-What each company's offer leaves to pay in the first 12 months, for your own number of people or your own quote, is in [one table](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
 
 ## Cancelling SurePayroll
 

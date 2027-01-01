@@ -4,13 +4,9 @@ Source: https://payrollswitchguide.com/switch-to-paylocity-before-december-31/
 Checked: 2026-12-22
 Updated: 2026-12-23
 
-Paylocity's offer for a first payroll by December 31, 2026 is the second month of payroll free plus free W-2s for 12 months, for new clients with fewer than 100 employees ([Paylocity's offer terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026). A first payroll from January 1 to June 30, 2027 gets the free month without the free W-2s. This page contains only what Paylocity's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
-
-**Can it still be met?** Only Paylocity can say. The terms count the first payroll it runs, not the signature ([offer terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026), and its pages name no setup time for payroll alone; the timeline it prints is for a whole HR and payroll system and runs over months ([Paylocity's timeline](https://www.paylocity.com/resources/learn/articles/hris-implementation/), read December 9, 2026). Before you sign, get the date of the first payroll in writing, and the offer itself written into the order form, quote or agreement; the terms ask for that. If the date falls in January, the current terms still give the free month, but not the free W-2s; Paylocity may change or end the offer. Other companies: [offers with an end date](https://payrollswitchguide.com/payroll-price-changes/#which-offers-have-an-end-date-coming-up).
+Paylocity's offer for a first payroll by December 31, 2026 is the second month of payroll free plus free W-2s for 12 months, for new clients with fewer than 100 employees ([Paylocity's offer terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026). **That part ended on December 31, 2026.** A first payroll from January 1 to June 30, 2027 gets the free month without the free W-2s. This page contains only what Paylocity's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What is Paylocity's December 31, 2026 offer?
-
-A first payroll from October 1 to December 31, 2026: the second month of payroll free, plus free W-2s for 12 months. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
 
 A first payroll from January 1 to June 30, 2027: the second month of payroll free, without the free W-2s. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
 
@@ -31,8 +27,6 @@ Not stated in the switching guide. It says only that switching is not hard and i
 ## Is there a stated January 1 deadline to sign up?
 
 Not stated. No sign-up cutoff for a January 1 start is given. The guide says end of year or end of quarter is the best time and that year-end gives a fresh start. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 9, 2026.
-
-Not stated. Related date only: the current small-business offer's Phase 1 needs the first payroll to be implemented between October 1 and December 31, 2026. This is an offer window, not a stated Jan 1 readiness deadline. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
 
 ## What data does Paylocity say it needs to switch?
 
@@ -73,8 +67,6 @@ For more on year-end timing, see [What payroll switch offers expire before Janua
 ## Quick answers
 
 ### What is Paylocity's December 31, 2026 offer?
-
-A first payroll from October 1 to December 31, 2026: the second month of payroll free, plus free W-2s for 12 months. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
 
 A first payroll from January 1 to June 30, 2027: the second month of payroll free, without the free W-2s. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
 

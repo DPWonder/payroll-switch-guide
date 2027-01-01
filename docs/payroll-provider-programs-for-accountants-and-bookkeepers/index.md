@@ -10,9 +10,7 @@ An accountant or bookkeeper who moves several clients from one payroll provider 
 
 What every provider asks a new customer to bring is on [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/), and the timing of a January start is on [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 
-**For clients at year-end, on one sheet to print or copy:** [the last day each payroll company takes a payroll with a 2026 payday](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll). It lies between December 22 and 31, depending on the company and the speed of its direct deposit.
-
-**State unemployment sites:** Read on December 31, 2026: closed to employers in Connecticut, Maine and Maryland. [Every state, with its notice and what still works](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/).
+**State unemployment sites:** Read on January 1, 2027: closed to employers in Connecticut, Maine and Maryland. [Every state, with its notice and what still works](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/).
 
 ## What each provider's page for accountants said
 

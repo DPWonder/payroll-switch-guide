@@ -51,8 +51,6 @@ Every provider on this: [Do payroll providers charge a setup fee when I switch?]
 
 Not stated. No sign-up cutoff for a January 1 start is given. The guide says end of year or end of quarter is the best time and that year-end gives a fresh start. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 9, 2026.
 
-Not stated. Related date only: the current small-business offer's Phase 1 needs the first payroll to be implemented between October 1 and December 31, 2026. This is an offer window, not a stated Jan 1 readiness deadline. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
-
 Every provider on this: [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 
 ## Switching to Paylocity mid-year or mid-quarter
@@ -84,8 +82,6 @@ Every provider's prices, with the day each was read: [What do payroll providers 
 Every Paylocity plan, offer and fee outside the plan price: [How much does Paylocity cost per month?](https://payrollswitchguide.com/paylocity-payroll-cost/)
 
 ## Any offer Paylocity states for new or switching customers
-
-A first payroll from October 1 to December 31, 2026: the second month of payroll free, plus free W-2s for 12 months. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
 
 A first payroll from January 1 to June 30, 2027: the second month of payroll free, without the free W-2s. For new clients with fewer than 100 employees. Source: [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026.
 

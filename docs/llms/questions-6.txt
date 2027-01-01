@@ -2,7 +2,7 @@
 
 > What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
 
-The full text of 10 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+The full text of 11 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
 
 # What do payroll providers charge for year-end W-2s and 1099s?
 
@@ -85,7 +85,7 @@ Every offer with its full terms is on [Which payroll providers have an offer for
 
 Deel, Paycom, Paycor and Wave Payroll: the pages this site read named no charge for year-end W-2 or 1099 forms, and no line saying they are included. Wave's payroll page says it generates W-2, W-3 and 1099-NEC forms and files with the IRS "excluding 1099 filings" ([Wave: payroll](https://www.waveapps.com/payroll), read December 22, 2026), while its December checklist says Wave submits the federal filing for a contractor paid $2,000 or more in 2026 ([Wave: checklist](https://support.waveapps.com/hc/en-us/articles/360035504092), read December 4, 2026). Ask these providers directly.
 
-## Does my payroll company charge extra for a bonus payroll, and how do I run one by December 31? {#bonus-payroll}
+## Does my payroll company charge extra for a bonus or off-cycle payroll? {#bonus-payroll}
 
 Nine of the 13 payroll companies below say on their own pages that an extra run for a bonus costs nothing more: Buddy Punch, Gusto, OnPay, Patriot, QuickBooks, Rippling, Square, SurePayroll and, for now, Toast. Paylocity says it does not bill by the run. ADP's RUN charges a fee, amount not shown; Paychex and Paycor name no price.
 
@@ -97,7 +97,7 @@ Nine of the 13 payroll companies below say on their own pages that an extra run 
 | OnPay | [No additional charge per pay run](https://onpay.com/payroll/software/costs-pricing/) | Bonus pay run, linked from its [year-end dates](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines) |
 | Patriot Software | [No charge for extra payrolls](https://help.patriotsoftware.com/en/articles/15383530-how-do-i-run-an-off-schedule-payroll) | [Off-schedule payroll](https://help.patriotsoftware.com/en/articles/15383530-how-do-i-run-an-off-schedule-payroll) |
 | Paychex | [Names no price](https://www.paychex.com/payroll/compare-payroll-solutions); "unlimited" processing, but the bill depends on payroll frequency | [Separate payroll](https://go.paychex.com/tax-filing), added as a new pay period |
-| Paycor | [Names no price](https://www.paycor.com/plans-pricing/small-business/); no limit on runs. Reopening closed 2026 books costs [at least $750](https://www.paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-Kit.pdf) | Off-cycle payrun; no how-to found |
+| Paycor | [Names no price](https://www.paycor.com/plans-pricing/small-business/); no limit on runs | Off-cycle payrun; no how-to found |
 | Paylocity | [By employee and month, not by run](https://www.paylocity.com/who-we-serve/company-size/small/payroll/) | Not read |
 | QuickBooks Payroll | [Bonus runs included](https://quickbooks.intuit.com/compare/quickbooks-vs-adp/) in Workforce, its online payroll | [Bonus only](https://quickbooks.intuit.com/learn-support/en-us/help-article/special-payroll/pay-employee-bonus/L1wtTcHJN_US_en_US), under Run payroll |
 | Rippling | [No extra cost](https://www.rippling.com/blog/rippling-payroll-review) in the United States | [Off-cycle pay run](https://www.rippling.com/ai-use-cases/run-off-cycle-pay-runs-on-demand) |
@@ -109,9 +109,9 @@ Nine of the 13 payroll companies below say on their own pages that an extra run 
 
 Read December 23, 2026 (Paylocity and OnPay's year-end dates December 12). A to Z, not a ranking. Justworks and Wave are missing: their help centers are closed to our programs.
 
-**Federal tax on a bonus:** you may withhold a flat 22% income tax if you pay the bonus separately or show its amount, and withheld income tax from that person's regular pay this year or last; otherwise, or if you choose, tax is figured as if bonus and regular pay were one payment. Social Security, Medicare and federal unemployment tax apply either way ([IRS Publication 15 for 2026](https://www.irs.gov/pub/irs-prior/p15--2026.pdf), section 7; other rules above $1 million). Cash and gift cards count as pay, however small ([Publication 15-B](https://www.irs.gov/publications/p15b)).
+**Federal tax on a bonus:** you may withhold a flat 22% income tax if you pay the bonus separately or show its amount, and withheld income tax from that person's regular pay this year or last; otherwise, or if you choose, tax is figured as if bonus and regular pay were one payment. Social Security, Medicare and federal unemployment tax apply either way ([IRS Publication 15 for 2027](https://www.irs.gov/publications/p15), section 7; other rules above $1 million). Cash and gift cards count as pay, however small ([Publication 15-B](https://www.irs.gov/publications/p15b)).
 
-**By when:** a bonus counts in the year it is paid ([IRS](https://www.irs.gov/instructions/iw2w3)). The last day to send it, by company, is in [our table](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll). Toast's off-cycle runs need [four business days](https://support.toasttab.com/en/article/Toast-Payroll-Off-Cycle-Payrolls) if paid through Toast: sent now, by our count, they are paid in 2027.
+**By when:** a bonus counts in the year it is paid ([IRS](https://www.irs.gov/instructions/iw2w3)).
 
 Listed monthly prices for your number of people: [payroll cost calculator](https://payrollswitchguide.com/payroll-cost-calculator/).
 
@@ -381,7 +381,7 @@ This page is information, not tax, legal or payroll advice.
 Source: https://payrollswitchguide.com/s-corp-owner-health-insurance-payroll-w2/
 Checked: 2026-12-23
 
-Health insurance premiums that an S corporation pays or reimburses for an employee who owns more than 2 percent of it are wages: they go in box 1 of that person's W-2, with income tax withholding ([IRS, S corporation compensation and medical insurance issues](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues), read December 23, 2026). Most of the 11 payroll products below want the amount by the last payroll of 2026. For the time after that: [what if December 31 has passed?](#after-december-31)
+Health insurance premiums that an S corporation pays or reimburses for an employee who owns more than 2 percent of it are wages: they go in box 1 of that person's W-2, with income tax withholding ([IRS, S corporation compensation and medical insurance issues](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues), read December 23, 2026). Most of the 11 payroll products below wanted the amount by the last payroll of 2026; [some still take it in January](#after-december-31).
 
 This page puts the payroll companies' own instructions side by side. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -413,9 +413,7 @@ Some companies take the amount after that: Gusto [corrects benefits already on a
 
 ## What if you change payroll companies at year-end? {#changing}
 
-The amount goes to the company that makes [your 2026 W-2](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/). If that is the old one, most of them want it by the last 2026 payroll: [the last day at each company](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll).
-
-**No payroll at all yet in 2026?** Paid by check, a first payroll can still have a December 31 payday: [where, and what has to be ready first](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/#by-december-31).
+The amount goes to the company that makes [your 2026 W-2](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/). 
 
 What payroll costs when the owner is the only person on it: [the plans for one owner](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/).
 
@@ -455,7 +453,7 @@ Source: https://payrollswitchguide.com/switch-payroll-before-january-1/
 Checked: 2026-12-22
 Updated: 2026-12-23
 
-Four offers for new payroll customers end on December 31, 2026: those of Deel (PEO only), Paychex, Paylocity (its free W-2s) and SurePayroll. ADP's ended on December 24. [What each one needs from you](#offers-by-date) and [what it leaves to pay in the first 12 months](#first-12-months) are in the tables below, from the provider's own terms ([ADP's](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026). If your first payroll with the new provider is in January, Gusto's offers run to January 31, 2027 and QuickBooks Payroll's to February 8, 2027 at the latest. An offer's end date is not a deadline for switching: for that, see [the last day to start and to send payroll for the first January payday](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
+The offers that ended in December 2026 were ADP's on December 24, and those of Deel (PEO only), Paychex, Paylocity (its free W-2s) and SurePayroll on December 31. [What each one needs from you](#offers-by-date) and [what it leaves to pay in the first 12 months](#first-12-months) are in the tables below, from the provider's own terms ([ADP's](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026). For a first payroll in 2027, Gusto's offers run to January 31, 2027 and QuickBooks Payroll's to February 8, 2027 at the latest. An offer's end date is not a deadline for switching: for that, see [the last day to start and to send payroll for the first January payday](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday). This page is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## Which payroll offers end in December 2026, and what does each one need? {#offers-by-date}
 
@@ -464,21 +462,21 @@ In order of end date, then A to Z; this is not a ranking.
 | Provider and end date | The offer | What has to be done by that day | Does a first payroll in January still count? |
 |---|---|---|---|
 | [ADP](https://payrollswitchguide.com/switch-to-adp-before-december-24/): December 24, 2026 (ended) | Up to six free months of RUN Powered by ADP | Sales order signed and payroll started. New clients with 5 to 49 employees ([terms](https://www.adp.com/terms/6-month-offer-terms-sbs), read December 22, 2026) | No. Payroll has to start by December 24 |
-| [Deel](https://payrollswitchguide.com/switch-to-deel/), PEO only: December 31, 2026 | Three months of platform fees, credited at the end of the first term | A new PEO order form of at least two years signed ([terms on its pricing page](https://www.deel.com/pricing/), read December 21, 2026) | Its terms name no date for the first payroll |
-| [Paychex](https://payrollswitchguide.com/switch-to-paychex-before-december-31/): December 31, 2026 | Six free months, as credits in months 4 to 9 | An eligible package chosen. New clients with 1 to 49 employees, for 12 months in a row ([terms on its pricing page](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026) | Not clear. The terms put the first payroll "on or before 6/25/2027" and also inside the promotion period, which ends on December 31 |
-| [Paylocity](https://payrollswitchguide.com/switch-to-paylocity/): December 31, 2026 | The second month free, plus free W-2s for 12 months | First payroll run. New clients with fewer than 100 employees ([terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026) | Yes for the free month (first payroll by June 30, 2027), but without the free W-2s |
-| [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/): December 31, 2026 | Nine free months over 18, plus free 2026 W-2s with full-service payroll | Enrollment started and the service agreement signed; the account then stays active for 18 months ([terms](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026) | Its terms name no date for the first payroll |
+| [Deel](https://payrollswitchguide.com/switch-to-deel/), PEO only: December 31, 2026 (ended) | Three months of platform fees, credited at the end of the first term | A new PEO order form of at least two years signed ([terms on its pricing page](https://www.deel.com/pricing/), read December 21, 2026) | Its terms name no date for the first payroll |
+| [Paychex](https://payrollswitchguide.com/switch-to-paychex-before-december-31/): December 31, 2026 (ended) | Six free months, as credits in months 4 to 9 | An eligible package chosen. New clients with 1 to 49 employees, for 12 months in a row ([terms on its pricing page](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026) | Not clear. The terms put the first payroll "on or before 6/25/2027" and also inside the promotion period, which ends on December 31 |
+| [Paylocity](https://payrollswitchguide.com/switch-to-paylocity/): December 31, 2026 (ended) | The second month free, plus free W-2s for 12 months | First payroll run. New clients with fewer than 100 employees ([terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026) | Yes for the free month (first payroll by June 30, 2027), but without the free W-2s |
+| [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/): December 31, 2026 (ended) | Nine free months over 18, plus free 2026 W-2s with full-service payroll | Enrollment started and the service agreement signed; the account then stays active for 18 months ([terms](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026) | Its terms name no date for the first payroll |
 
 ## What do the first 12 months cost after each offer? {#first-12-months}
 
-Example for five people: the first 12 months come to $384 (SurePayroll) to $1,080 (Justworks) once each company's own offer for new customers, if it shows one, is taken off its listed price. At the listed prices alone, 12 months are $744 to $1,128. Type your own number of people and the table counts again. If you have a bill or a quote, pick it and type its price for a month: it takes its place in the table, with that company's own offer counted.
+Example for five people: the first 12 months come to $589 (Patriot) to $1,080 (Justworks) once each company's own offer for new customers, if it shows one, is taken off its listed price. At the listed prices alone, 12 months are $744 to $1,128. Type your own number of people and the table counts again. If you have a bill or a quote, pick it and type its price for a month: it takes its place in the table, with that company's own offer counted.
 
 | Company, plan and its offer | First 12 months, 5 people | 12 months at the listed price |
 |---|---|---|
-| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/#your-bill) Full Service: 9 months free, every other month for 18 months: 6 of them in the first 12; agreement signed by December 31, 2026, account kept for 18 months | $384 | $768 |
 | [Patriot](https://payrollswitchguide.com/patriot-payroll-cost/#your-bill) Full Service Payroll: 30 days free, then half price for 3 months; no end date given | $589 | $744 |
 | [Gusto](https://payrollswitchguide.com/gusto-payroll-cost/#your-bill) Simple: 3 months free; account by January 31, 2027, payroll run by February 28 | $756 | $1,008 |
 | [QuickBooks](https://payrollswitchguide.com/quickbooks-payroll-cost/#your-bill) Workforce Payroll: $1 a month for 3 months, counted with no fee per person, as its offer terms say (its plan card shows $7 a person a month); on the monthly plan; ends by February 8, 2027 at the latest | $768 | $1,020 |
+| [SurePayroll](https://payrollswitchguide.com/surepayroll-payroll-cost/#your-bill) Full Service: its offer ended on December 31, 2026 | $768 | $768 |
 | [Wave](https://payrollswitchguide.com/wave-payroll-cost/#your-bill) US payroll: up to 30 days free; from the first payroll; no end date given | $770 | $840 |
 | [Square](https://payrollswitchguide.com/square-payroll-cost/#your-bill) full-service payroll: no offer shown | $780 | $780 |
 | [Roll by ADP](https://payrollswitchguide.com/adp-payroll-cost/#your-bill): 3 months free; for new Roll customers; no end date given | $846 | $1,128 |
@@ -489,7 +487,7 @@ Lowest first 12 months first; a sum, not a ranking of the services. Listed fees 
 
 **To start in January with Gusto, OnPay, Patriot, QuickBooks, Square or SurePayroll:** [the day to start by, where the company gives a time, and a button to each](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january); referral links are marked there.
 
-**"Free months" do not all fall in the first year.** SurePayroll's nine are spread over 18 months, every other month ([terms](https://www.surepayroll.com/legal/disclaimer), read December 22, 2026). Deel's three, for its PEO only, come as a credit at the end of a term of at least two years ([terms](https://www.deel.com/pricing/), read December 21, 2026). Paychex's six are all in the first year, as credits in months 4 to 9 ([terms](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026). Paycor's offer is half price for the first six months ([its small-business page](https://www.paycor.com/plans-pricing/small-business/), read December 21, 2026), and Paylocity's is the second month ([terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026). Paycor and Paylocity list no price for the plans these offers cover; Paychex shows a starting price, $65 a month plus $8 per employee, without saying for which plan ([plans](https://www.paychex.com/payroll/compare-payroll-solutions), read December 22, 2026); its [Flex Essentials](https://www.paychex.com/payroll/paychex-flex-essentials) plan, a limited-time $39 a month plus $5 per employee for 1 to 9 employees that sign up online, is not among the plans its offer names. Only a quote completes the sum.
+Paycor's offer is half price for the first six months ([its small-business page](https://www.paycor.com/plans-pricing/small-business/), read December 21, 2026), and Paylocity's is the second month ([terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 22, 2026). Both list no price for the plans these offers cover, so only a quote completes the sum.
 
 ## Which offers can a first payroll in January still get?
 
@@ -508,11 +506,11 @@ It asked for a signed sales order and payroll started by December 24, 2026 ([ADP
 
 ## Deel: PEO only, order form signed by December 31, 2026
 
-PEO promo: new PEO Order Form executed between July 15, 2026 and December 31, 2026; minimum two (2) year term; credit of three (3) months of Platform Fees applied at the end of the initial term; early termination means paying full list price for the whole Order Form; Deel may withdraw it anytime. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 21, 2026.
+Deel's offer ended on December 31, 2026, the date its own page gave. Source: [deel.com/pricing](https://www.deel.com/pricing/), read December 21, 2026.
 
 ## Paychex: six free months, package chosen by December 31, 2026
 
-Six Months Free Payroll promotion, June 1 to December 31, 2026. For clients not currently receiving payroll services from Paychex, with 1 to 49 employees, that choose Paychex Flex Pro, Select, Enterprise, Express, Basic, Foundations, Advanced or Complete and process payroll for 12 consecutive months. The six free months are credits in months 4 to 9, and the promotion cannot be combined with other offers. The terms put the first payroll 'on or before 6/25/2027' and also 'during the Promotion Period', and do not say which of the two dates counts. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026.
+Not stated, apart from the end date of an offer, December 31, 2026, which has passed. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026. Paychex's pages were last read December 22, 2026.
 
 Paychex's setup time and what it asks for are on [What is Paychex's December 31, 2026 switching offer, and what does it cover?](https://payrollswitchguide.com/switch-to-paychex-before-december-31/)
 
@@ -531,8 +529,6 @@ Benefit must be written into the order form, quote or agreement. Client must sta
 Eligible client: not a household employer; no active SurePayroll payroll account; no payroll with SurePayroll in the prior 90 days; starts enrollment and signs a service agreement before the period ends; keeps an active account for 18 consecutive months. SurePayroll may end it earlier. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
 
 Credits show on the invoice. Covers only base and per-employee payroll fees; excludes one-time exception requests, year-end fees, multi-state filing, accounting software integration and SureHR. Unused months have no cash value. Cannot be combined with any other payroll offer. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
-
-A separate household version has the same shape: 9 free months over 18 and free 2026 W2s, December 1, 2026 until December 31, 2026, for household employer clients only. Source: [surepayroll.com/legal/disclaimer](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026.
 
 ## Gusto: all three offers run to January 31, 2027 {#gusto-both-offers-run-to-january-31-2027}
 
@@ -570,7 +566,7 @@ It ended on December 24, 2026. It gave up to six free months to new RUN clients 
 
 ### Do SurePayroll and Paylocity have December offers?
 
-Yes, both to December 31, 2026. SurePayroll's gives nine free months over 18 (months 1, 3, 5, 7, 9, 11, 13, 15 and 17; base and per-employee fees) and free 2026 W-2s with full-service payroll, to a new customer that starts enrollment and signs the agreement by that day ([SurePayroll's terms](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026). Paylocity's gives the second month of payroll free plus free W-2s for 12 months when the first payroll runs by that day; a first payroll from January 1 to June 30, 2027 gets the free month without the W-2s ([Paylocity's terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026).
+Both ended on December 31, 2026. SurePayroll's gives nine free months over 18 (months 1, 3, 5, 7, 9, 11, 13, 15 and 17; base and per-employee fees) and free 2026 W-2s with full-service payroll, to a new customer that starts enrollment and signs the agreement by that day ([SurePayroll's terms](https://www.surepayroll.com/legal/disclaimer), read December 21, 2026). Paylocity's gives the second month of payroll free plus free W-2s for 12 months when the first payroll runs by that day; a first payroll from January 1 to June 30, 2027 gets the free month without the W-2s ([Paylocity's terms](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 21, 2026).
 
 ## Sources
 
@@ -640,7 +636,7 @@ Providers whose pages did not state this when read: TriNet.
 - **[Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/):** Blog example (2024/2025 dates): a December 16-31 pay period paid on January 5 should ideally run with the new provider, because wages count in the year they are paid and go on the new year's W-2s. Year-end rule for payroll already in Square: all W-2 employee payments for a tax year must be submitted and recorded in Square Payroll by the third business day of the new year. Draft W-2s can be reviewed until January 6, 2027 before filing. Source: [squareup.com/us/en/the-bottom-line/operating-your-busines...](https://squareup.com/us/en/the-bottom-line/operating-your-business/switch-payroll-providers), [squareup.com/help/us/en/article/5445-understanding-and-di...](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s), read December 9, 2026.
 - **[Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/):** Not stated. No cutoff or recommended sign-up date for a January 1 start on any page read. FAQ says customers can switch at any time, including fresh in the new year. Blog guide says year-end is the easiest time, quarter-end next. Not stated. Related year-end limit: Patriot says back-filing of payroll taxes for the past year closes in January of the current year. Source: [patriotsoftware.com/faqs](https://www.patriotsoftware.com/faqs/), [help.patriotsoftware.com/en/articles/15383396-questions-a...](https://help.patriotsoftware.com/en/articles/15383396-questions-about-the-payroll-tax-filing-service), read December 9, 2026.
 - **[SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/):** Not stated. No fixed cutoff date stated. Says to work backward from the first January payday and its payroll submission deadline (likely several business days before payday). Starting in October gives more room, but October 'is not a hard deadline'. Source: [surepayroll.com/resources/article/how-to-switch-payroll-p...](https://www.surepayroll.com/resources/article/how-to-switch-payroll-providers-at-year-end), read December 9, 2026.
-- **[Paylocity](https://payrollswitchguide.com/switch-to-paylocity/):** Not stated. No sign-up cutoff for a January 1 start is given. The guide says end of year or end of quarter is the best time and that year-end gives a fresh start. Not stated. Related date only: the current small-business offer's Phase 1 needs the first payroll to be implemented between October 1 and December 31, 2026. This is an offer window, not a stated Jan 1 readiness deadline. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), [paylocity.com/who-we-serve/company-size/small/smb-promo/t...](https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/), read December 9, 2026.
+- **[Paylocity](https://payrollswitchguide.com/switch-to-paylocity/):** Not stated. No sign-up cutoff for a January 1 start is given. The guide says end of year or end of quarter is the best time and that year-end gives a fresh start. Source: [paylocity.com/resources/learn/articles/how-to-switch-payr...](https://www.paylocity.com/resources/learn/articles/how-to-switch-payroll-companies/), read December 9, 2026.
 - **[Deel](https://payrollswitchguide.com/switch-to-deel/):** Not stated. No dated cutoff for a January 1 start is stated. Blog says the best time is typically the start of a new quarter, tax year, or January 1, and that in the US one should move before December close to avoid year-end filings. Not stated. Related only: Help centre note in payroll group setup: the first available payroll cycle cannot be the immediately upcoming month (its example: activate in November, first cycle begins in January). Written under the non-US entity steps; the US steps say to follow the same group setup. Source: [deel.com/blog/switching-payroll-companies](https://www.deel.com/blog/switching-payroll-companies/), [help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-b...](https://help.letsdeel.com/hc/en-gb/articles/21957084668689-Step-by-Step-Process-for-Setting-Up-a-Deel-Payroll-US-Account), read December 9, 2026.
 - **[Remote](https://payrollswitchguide.com/switch-to-remote/):** Not stated. No date to be ready for a January 1 start is given on any page read. Related: a go-live at the start of the tax year needs no YTD load; Remote instead does a test run on a sample payroll from the previous year. Not stated as a date. The YTD conversion register is described as required only for companies migrating from a prior provider after the first payroll of the year in January. Source: [support.remote.com/payroll/client-onboarding/what-does-th...](https://support.remote.com/payroll/client-onboarding/what-does-the-implementation-process-look-like-for-payroll-with-remote), [support.remote.com/payroll/united-states/employee-payroll...](https://support.remote.com/payroll/united-states/employee-payroll/how-does-the-us-payroll-implementation-process-work), read December 9, 2026.
 - **[Paycor](https://payrollswitchguide.com/switch-to-paycor/):** For a January 1 go-live, the article says start no later than October; Q4 is often providers' busiest period. Source: [paycor.com/resource-center/articles/switching-payroll-com...](https://www.paycor.com/resource-center/articles/switching-payroll-companies/), read December 9, 2026.
@@ -961,7 +957,7 @@ Source: https://payrollswitchguide.com/switch-to-gusto-before-january-31/
 Checked: 2026-12-22
 Updated: 2026-12-23
 
-Gusto names no last day to sign up, but its processing times set one for each January payday. For Friday, January 8, 2027: the last day to start the bank step, December 28, has passed; payroll by January 4. For Friday, January 15: bank check by January 5, payroll by January 11 ([Gusto on payment speeds](https://support.gusto.com/article/999752211000000/direct-deposit-payment-speeds-in-gusto), [Gusto on the bank check](https://support.gusto.com/article/106622100100000/Set-up-your-Gusto-account-for-employers), read December 21, 2026; this site counted the days). By the two weeks Gusto's offer page shows, the whole setup has to start earlier: by December 31 for January 15. Payroll goes in by 4 PM Pacific. That is for most new employers, whose direct deposit takes 4 business days, and for a bank tested with small deposits. Gusto also describes an instant bank link, which skips that test.
+Gusto names no last day to sign up, but its processing times set one for each January payday. For Friday, January 8, 2027: the last day to start the bank step, December 28, has passed; payroll by January 4. For Friday, January 15: bank check by January 5, payroll by January 11 ([Gusto on payment speeds](https://support.gusto.com/article/999752211000000/direct-deposit-payment-speeds-in-gusto), [Gusto on the bank check](https://support.gusto.com/article/106622100100000/Set-up-your-Gusto-account-for-employers), read December 21, 2026; this site counted the days). By the two weeks Gusto's offer page shows, the last day to start the whole setup has passed for both paydays. Payroll goes in by 4 PM Pacific. That is for most new employers, whose direct deposit takes 4 business days, and for a bank tested with small deposits. Gusto also describes an instant bank link, which skips that test.
 
 **Your own payday and number of people:** pick January 8 or 15 and type how many people you pay, and the box on this page gives the last day to start with Gusto and with five other providers, and what each lists a month for that many people.
 
@@ -1057,5 +1053,94 @@ If your business switched to Gusto for a January 1 or later start, we want to kn
 - [Gusto: migration offer page](https://gusto.com/go/limited-time-migration), December 2026
 - [Gusto: enter previous payrolls](https://support.gusto.com/article/100759043100000/Enter-previous-payrolls-during-account-setup-for-admins), December 2026
 - [Every provider reading on this site](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# What is Paychex's December 31, 2026 switching offer, and what does it cover?
+
+Source: https://payrollswitchguide.com/switch-to-paychex-before-december-31/
+Checked: 2026-12-22
+
+On December 21, 2026, Paychex's pricing page showed a promotion for new payroll clients with 1 to 49 employees: six months of payroll credits, in months 4 to 9, for businesses that choose an eligible package by December 31, 2026 ([Paychex pricing](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026). **The promotion period in its terms ended on December 31, 2026.** Paychex says its specialists handle setup, and its switching FAQ says a move can take as few as two business days or up to a few weeks. This page contains only what Paychex's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## What is Paychex's December 31, 2026 offer?
+
+Not stated, apart from the end date of an offer, December 31, 2026, which has passed. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026. Paychex's pages were last read December 22, 2026.
+
+## How long does Paychex say switching takes?
+
+The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026.
+
+Its payroll demonstration says setup usually takes about one to two weeks, with a Paychex coordinator who enters the data and trains the client. Source: [webinars.paychex.com/flex/smarter-payroll-with-paychex-flex](https://webinars.paychex.com/flex/smarter-payroll-with-paychex-flex), read December 22, 2026.
+
+## Is there a stated January 1 deadline to sign up?
+
+Not stated. No cutoff or recommended sign-up date for a January 1 start appears on the switching page, the pricing page, the small-business page, the year-end resources page or the 2026 year-end checklist article. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026.
+
+## What data does Paychex say it needs to switch?
+
+Your name, email and phone; the company's Federal Tax ID Number; employees' personal, payment and tax information; the company's tax information; business bank account details; signed federal and state tax documents and service agreements. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026.
+
+From the outgoing provider, collect copies of filed returns, deposit confirmations, payroll registers and IRS correspondence. Source: [paychex.com/articles/payroll-taxes/form-8655](https://www.paychex.com/articles/payroll-taxes/form-8655), read December 9, 2026.
+
+For a list of the reports each provider asks for, see [What reports do I need from my old payroll provider when switching?](https://payrollswitchguide.com/what-reports-do-i-need-from-my-old-payroll-provider/)
+
+## Who does the setup?
+
+Paychex staff do it: sales representatives help gather the information; implementation specialists set up the account and process the first few payrolls. Any fee for setup or for bringing over history: not stated. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026.
+
+Small-business page says onboarding can be done on your own or with an implementation specialist, whether switching or starting fresh. Cost: not stated. Source: [paychex.com/payroll/small-business-payroll](https://www.paychex.com/payroll/small-business-payroll), read December 9, 2026.
+
+## What about switching mid-December?
+
+Says you can switch at any point in the year. Quarter-end or year-end may be more convenient because of business tax filing deadlines; a mid-quarter or mid-year switch may make more sense given your current provider's contract. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026.
+
+A mid-quarter switch needs extra care because the business files one Form 941 for the whole quarter. Employer should decide which provider files returns for quarters that end before or during the transition. Source: [paychex.com/articles/payroll-taxes/form-8655](https://www.paychex.com/articles/payroll-taxes/form-8655), read December 9, 2026.
+
+## Who files W-2s and quarterly forms after the switch?
+
+A new Form 8655 makes the new provider the IRS reporting agent from the period written on it. The old provider keeps authority for earlier periods unless revoked, and may still be needed to correct an earlier quarter's return or answer an IRS notice. Source: [paychex.com/articles/payroll-taxes/form-8655](https://www.paychex.com/articles/payroll-taxes/form-8655), read December 9, 2026.
+
+With Paychex payroll plus Taxpay tax filing, Paychex acts as the IRS reporting agent: it files Form 940, Form 941 and other authorized federal employment tax returns and makes federal deposits through EFTPS. Source: [paychex.com/articles/payroll-taxes/form-8655](https://www.paychex.com/articles/payroll-taxes/form-8655), read December 9, 2026.
+
+Not stated on the switching page: who issues W-2s for the year of a switch. It only says implementation specialists audit back to the beginning of the year and balance year-to-date data. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026.
+
+For more on quarterly and year-end filing responsibilities, see [Who files Form 941 for the quarter I switch payroll providers?](https://payrollswitchguide.com/who-files-form-941-for-the-quarter-i-switch-payroll-providers/)
+
+## Who should not switch now
+
+- A business counting on the offer that has not asked Paychex which date applies to its first payroll. The terms read on December 21, 2026 give two: "on or before 6/25/2027", and during a promotion period that ends December 31, 2026 ([Paychex pricing page, offer terms](https://www.paychex.com/payroll/compare-payroll-solutions)).
+- A business mid-quarter with an open payroll tax notice or correction in progress.
+- A business that has not agreed in writing with both providers on who files the fourth-quarter Form 941 (due February 1, 2027, because January 31 is a Sunday; [IRS dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)) and the 2026 W-2s.
+
+For year-end offers from other providers, see [What payroll switch offers expire before January 1, 2027?](https://payrollswitchguide.com/switch-payroll-before-january-1/)
+
+## Quick answers
+
+### What is Paychex's December 31 promotion?
+
+Not stated, apart from the end date of an offer, December 31, 2026, which has passed. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026. Paychex's pages were last read December 22, 2026.
+
+### How long does Paychex say it takes to switch?
+
+The switching page's FAQ, worded generally and not as a Paychex promise: as few as two business days or up to a few weeks, depending on the provider and how fast you supply information. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026.
+
+Its payroll demonstration says setup usually takes about one to two weeks, with a Paychex coordinator who enters the data and trains the client. Source: [webinars.paychex.com/flex/smarter-payroll-with-paychex-flex](https://webinars.paychex.com/flex/smarter-payroll-with-paychex-flex), read December 22, 2026.
+
+### Does Paychex charge a setup fee when switching?
+
+Paychex staff do it: sales representatives help gather the information; implementation specialists set up the account and process the first few payrolls. Any fee for setup or for bringing over history: not stated. Source: [paychex.com/payroll/switch-payroll-companies](https://www.paychex.com/payroll/switch-payroll-companies), read December 9, 2026.
+
+Small-business page says onboarding can be done on your own or with an implementation specialist, whether switching or starting fresh. Cost: not stated. Source: [paychex.com/payroll/small-business-payroll](https://www.paychex.com/payroll/small-business-payroll), read December 9, 2026.
+
+## Sources
+
+- [Paychex: compare payroll solutions](https://www.paychex.com/payroll/compare-payroll-solutions), December 2026
+- [Paychex: how to switch payroll companies](https://www.paychex.com/payroll/switch-payroll-companies), December 2026
+- [Every provider reading on this site](https://payrollswitchguide.com/data/provider-facts.csv)
+
+[Changing payroll for January? Last day to start and price, six providers side by side](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/#your-january). A page on this site, not a referral link. Some provider links on it are referral links and say so.
 
 This page is information, not tax, legal or payroll advice.

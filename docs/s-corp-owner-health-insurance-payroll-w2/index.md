@@ -3,7 +3,7 @@
 Source: https://payrollswitchguide.com/s-corp-owner-health-insurance-payroll-w2/
 Checked: 2026-12-23
 
-Health insurance premiums that an S corporation pays or reimburses for an employee who owns more than 2 percent of it are wages: they go in box 1 of that person's W-2, with income tax withholding ([IRS, S corporation compensation and medical insurance issues](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues), read December 23, 2026). Most of the 11 payroll products below want the amount by the last payroll of 2026. For the time after that: [what if December 31 has passed?](#after-december-31)
+Health insurance premiums that an S corporation pays or reimburses for an employee who owns more than 2 percent of it are wages: they go in box 1 of that person's W-2, with income tax withholding ([IRS, S corporation compensation and medical insurance issues](https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues), read December 23, 2026). Most of the 11 payroll products below wanted the amount by the last payroll of 2026; [some still take it in January](#after-december-31).
 
 This page puts the payroll companies' own instructions side by side. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
@@ -35,9 +35,7 @@ Some companies take the amount after that: Gusto [corrects benefits already on a
 
 ## What if you change payroll companies at year-end? {#changing}
 
-The amount goes to the company that makes [your 2026 W-2](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/). If that is the old one, most of them want it by the last 2026 payroll: [the last day at each company](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll).
-
-**No payroll at all yet in 2026?** Paid by check, a first payroll can still have a December 31 payday: [where, and what has to be ready first](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/#by-december-31).
+The amount goes to the company that makes [your 2026 W-2](https://payrollswitchguide.com/who-files-w2s-if-i-switch-payroll/). 
 
 What payroll costs when the owner is the only person on it: [the plans for one owner](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/).
 

@@ -2,7 +2,7 @@
 
 > What each payroll provider's own pages say about switching to it: steps, documents, timing, year-end and price, read and dated. Every provider fact is read from that provider's own public page and carries the date it was read and a link. Official facts come from IRS, SSA and state pages. Where a page is silent, the site says so. No rankings, no advice.
 
-The full text of 10 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
+The full text of 11 pages, one after another. Every page: https://payrollswitchguide.com/llms.txt
 
 # How do I pay employees as a small business?
 
@@ -83,7 +83,7 @@ Read December 21 to 23, 2026. A to Z. Not stated: not on the pages read.
 
 **New customers often start slower.** Gusto's 2-day speed opens after 15 days and one successful debit, Patriot's after at least 30 days and several, Square's and Buddy Punch's once approved. Toast wants [4 days](https://support.toasttab.com/en/article/Toast-Payroll-Payroll-Posting-Guidelines-2020) until Toast POS is live. Weekends and [Federal Reserve holidays](https://www.federalreserve.gov/aboutthefed/k8.htm) usually do not count.
 
-**Payday December 31?** [Last day by company](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll). Deadline missed? [Other ways to pay](#payroll-is-down).
+Deadline missed? [Other ways to pay](#payroll-is-down).
 
 ## How do I add holiday pay in my payroll software, and is it required? {#holiday-pay}
 
@@ -108,13 +108,13 @@ Read December 23, 2026. A to Z. Not stated: not on the pages read. No steps ther
 
 [When payroll companies and banks are closed](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#holiday-hours).
 
-## Is my payroll company down today, and how do I still pay people by December 31? {#payroll-is-down}
+## Is my payroll company down today, and how do I still pay people on payday? {#payroll-is-down}
 
 Its own status page says whether something is down right now. Nine companies have a public one, which does not mean that they are down: [FreshBooks](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#freshbooks-payroll), [Gusto](https://gusto.statuspage.io/), [Justworks](https://status.justworks.com/), [Patriot](https://status.patriotsoftware.com/), [QuickBooks](https://status.quickbooks.intuit.com/) (no line of its own for payroll), [Rippling](https://status.rippling.com/), [Square](https://www.issquareup.com/united-states), [Toast](https://status.toasttab.com/) and [Wave](https://status.waveapps.com/). We found none for ADP (RUN), OnPay, Paychex, Paycor and SurePayroll; for those five it is the support line ([hours](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#holiday-hours)).
 
-**While the software is down,** one way that does not need it is a check the employer writes. Which taxes to take out first stands higher up on this page: [what comes out of each paycheck](#what-comes-out-of-each-paycheck). ADP, Gusto, Patriot and [Toast](https://support.toasttab.com/en/article/Toast-Payroll-Missed-Employee-or-Missed-Pay-on-Payroll) describe how to enter such a check in the software, though not for an outage. Toast wants it entered in the same quarter, [ADP](https://sbshrs.adpinfo.com/blog/end-of-year-bonuses-overtime-tax-considerations-for-2026) before January 1.
+**While the software is down,** one way that does not need it is a check the employer writes. Which taxes to take out first stands higher up on this page: [what comes out of each paycheck](#what-comes-out-of-each-paycheck). ADP, Gusto, Patriot and [Toast](https://support.toasttab.com/en/article/Toast-Payroll-Missed-Employee-or-Missed-Pay-on-Payroll) describe how to enter such a check in the software, though not for an outage. Toast wants it entered in the same quarter.
 
-**Once it works, but [too late for the usual direct deposit](https://payrollswitchguide.com/payroll-year-end-checklist/#last-day-2026-payroll):** paper checks (ten of the eleven below); payroll one business day ahead, with the money wired to Patriot or taken from a Square balance; same-day pay, with conditions (Gusto, Paychex, QuickBooks, Rippling; at Square only to Cash App).
+**Once it works, but too late for the usual direct deposit:** paper checks (ten of the eleven below); payroll one business day ahead, with the money wired to Patriot or taken from a Square balance; same-day pay, with conditions (Gusto, Paychex, QuickBooks, Rippling; at Square only to Cash App).
 
 | Company | Other ways to pay, from its own pages |
 |---|---|
@@ -415,7 +415,6 @@ A to Z, not a ranking. Read December 22, 2026, before taxes, add-ons and offers.
 
 - **What stays with you on such a plan:** the federal deposits in Step 4, the returns and Forms W-2 in Step 5 below, on [these dates](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/), and your state's own. At Patriot you can ask for the W-2s to be filed for you, for a small fee ([its help page](https://help.patriotsoftware.com/en/articles/16222137-will-patriot-file-my-company-s-taxes-and-w-2s-this-year), read December 22).
 - **QuickBooks Desktop is different:** with Desktop Payroll Enhanced the employer still files and pays ([Intuit's Desktop checklist](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/year-end-checklist-quickbooks-desktop-payroll/L72tiQmbn_US_en_US)). Intuit stopped selling it to new subscribers after September 30, 2024, outside its Enterprise packages ([Intuit](https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/us-quickbooks-desktop-sold-july-2024/L5lkQNq7L_US_en_US)). [Keeping Desktop and moving only the payroll](https://payrollswitchguide.com/what-happens-to-payroll-records-when-i-leave-quickbooks-payroll/#desktop)
-- **For a first payday on January 15:** at Patriot, the last day to start the bank step, December 29, has passed; payroll by January 11. At SurePayroll, counted with 4 days: start the test of your bank account by January 6 and send payroll by January 11. [How the days are counted](https://payrollswitchguide.com/is-it-too-late-to-switch-payroll-before-january-1/#first-january-payday)
 - **Leaving QuickBooks:** [its cancel steps, in order](https://payrollswitchguide.com/cancel-quickbooks-payroll/)
 
 ## When does QuickBooks take the money for payroll taxes? {#tax-money}
@@ -679,17 +678,6 @@ Updated: 2026-12-24
 
 The last day to send a payroll with a 2026 payday falls between December 22 and December 31, 2026, depending on the provider and the speed of its direct deposit ([what 12 providers' own pages say](#last-day-2026-payroll)). The 2026 Forms W-2 are due to employees and to the Social Security Administration by February 1, 2027 ([IRS, General Instructions for Forms W-2 and W-3 (2026)](https://www.irs.gov/instructions/iw2w3), read December 22, 2026), and the 2026 Form 940 by the same day, or by February 10, 2027 if all FUTA tax was deposited when due. Further down: [the whole checklist, by date](#the-2026-payroll-year-end-checklist-by-date).
 
-Four of the 12, for direct deposit on Thursday, December 31, 2026:
-
-- **ADP RUN:** December 30; for changes, before December 29 if RUN & Done runs it by itself
-- **Gusto:** December 24 at 4-day speed, December 29 at 2-day
-- **Paychex Flex:** December 29, by the two days it recommends; ask Paychex for your day and hour. Changes to 2026: before your first payroll with a 2027 check date, December 31, 4 PM, at the latest
-- **QuickBooks Payroll:** December 23 at 5 banking days, December 22 if it skips [the 24th](#december-24), December 29 at 2; earlier if a state holiday falls in between
-
-**Payday on Friday, January 1?** It is a bank holiday. Paid December 31 instead, it counts for 2026 and has to be sent by the days above: [what nine companies do with it](#payday-january-1).
-
-From their own pages, or counted from the lead time they give (read December 21 and 22, 2026). Each company's row has the hour and more conditions. Speed unknown: the earlier day is the safe one. If your account shows an even earlier day, that day counts.
-
 Federal dates, forms and 2027 figures are given as the IRS or SSA page states them, with the day each was read. State forms and dates come from each state. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## The 2026 payroll year-end checklist, by date
@@ -719,21 +707,19 @@ Between December 22 and December 31, 2026, depending on the provider and the [sp
 | Provider | Last day to run a payroll with a 2026 payday | Adding or correcting 2026 pay in January | Source |
 |---|---|---|---|
 | [ADP](https://payrollswitchguide.com/switch-to-adp/) (RUN) | December 30 (passed)†, 5 PM ET (4:45 PM PT for clients on Pacific time). December 29 (passed)† only when RUN & Done runs the payroll by itself and you have Full Service Direct Deposit. Its article gives December 30 (passed) for bonus payrolls | Before January 1, when ADP starts producing W-2s | [Cut-off](https://sbshrs.adpinfo.com/getting-started-with-adp), [year-end article](https://sbshrs.adpinfo.com/blog/end-of-year-bonuses-overtime-tax-considerations-for-2026) |
-| [Gusto](https://payrollswitchguide.com/switch-to-gusto/) | December 24 (passed) at 4-day speed, December 29 (passed) at 2-day, December 30 (passed) for next-day with approval or an expedite request (Gusto does not guarantee a 2026 check date then), 4 PM PT. A late regular payroll or a bonus run may qualify for Same-day Pay: December 31†, before 11 AM PT | By January 3, also for an off-cycle payroll backdated into 2026; later changes may need amended forms | [Year-end dates](https://support.gusto.com/article/179147571483347/end-of-year-tasks-dates-and-corrections), [hour](https://support.gusto.com/article/999752211000000/direct-deposit-payment-speeds-in-gusto) |
+| [Gusto](https://payrollswitchguide.com/switch-to-gusto/) | December 24 (passed) at 4-day speed, December 29 (passed) at 2-day, December 30 (passed) for next-day with approval or an expedite request (Gusto does not guarantee a 2026 check date then), 4 PM PT. A late regular payroll or a bonus run may qualify for Same-day Pay: December 31 (passed)†, before 11 AM PT | By January 3, also for an off-cycle payroll backdated into 2026; later changes may need amended forms | [Year-end dates](https://support.gusto.com/article/179147571483347/end-of-year-tasks-dates-and-corrections), [hour](https://support.gusto.com/article/999752211000000/direct-deposit-payment-speeds-in-gusto) |
 | [Justworks Payroll](https://payrollswitchguide.com/switch-to-justworks/) | Each company's own day, at the top of its year-end task list | After that day a correction needs a Form W-2c | [Justworks Payroll's task list](https://help.justworks.com/hc/en-us/articles/30319977757979-Justworks-Payroll-End-of-Year-Task-List-2026) |
-| [OnPay](https://payrollswitchguide.com/switch-to-onpay/) | December 25 (passed; a bank holiday, but OnPay's own date) at a 4-day turnaround, December 29 (passed) at 2-day, 11:30 PM ET. Its year-end list asked for bonus and supplemental runs "before" December 22 (passed) | Not stated on the page read; it asked for adjustments that affect W-2s in early December | [December 31 payday](https://help.onpay.com/hc/en-us/articles/360036571532-New-Year-s-Day-Friday-January-1-2027), [year-end deadlines](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines) |
+| [OnPay](https://payrollswitchguide.com/switch-to-onpay/) | December 25 (passed; a bank holiday, but OnPay's own date) at a 4-day turnaround, December 29 (passed) at 2-day, 11:30 PM ET. Its year-end list asked for bonus and supplemental runs "before" December 22 (passed) | Not stated on the page read; it asked for adjustments that affect W-2s in early December | [December 31 (passed) payday](https://help.onpay.com/hc/en-us/articles/360036571532-New-Year-s-Day-Friday-January-1-2027), [year-end deadlines](https://help.onpay.com/hc/en-us/articles/360020578212-2026-year-end-pay-run-deadlines) |
 | [Patriot Software](https://payrollswitchguide.com/switch-to-patriot-software/) | December 24 (passed)† at 4 banking days, December 29 (passed)† at 2, December 30 (passed)† from a balance it collected earlier, 8 PM ET. Too late? December 30 (passed)†, 3 PM ET, if you wire the money or send it as an instant payment, for a fee | Through its support, with a possible fee for each amended quarter; [S corporation health premiums](https://payrollswitchguide.com/s-corp-owner-health-insurance-payroll-w2/) until January 10 | [Lead times](https://help.patriotsoftware.com/en/articles/15400739-direct-deposit-funding-and-timing-options), [changes](https://help.patriotsoftware.com/en/articles/15383639-how-do-i-make-changes-at-the-end-of-the-quarter-before-tax-filings), [S corp premiums](https://help.patriotsoftware.com/en/articles/15383584-adding-a-s-corp-health-premium-update), [wire or instant payment](https://help.patriotsoftware.com/en/articles/15383301-instructions-to-send-bank-wires-or-instant-payments-for-direct-deposit) |
-| [Paychex Flex](https://payrollswitchguide.com/switch-to-paychex/) | December 29 (passed)†, by the two banking days its 2021 year-end guide asks for around the holidays and its payroll demonstration of October 2025 recommends. Its page for 2026 names no direct deposit day: ask Paychex for yours. December 31, 4 PM local time, is its deadline to report 2026 payroll information or changes, or before your first payroll with a 2027 check date if that comes first | Through your service representative, with an additional charge and a processing delay | [Paychex's tax and year-end page](https://go.paychex.com/tax-filing), [2021 guide (PDF)](https://go.paychex.com/sites/go/files/2021-10/2021-YE_EmployerGuide-Final-1029.pdf), [payroll demonstration](https://webinars.paychex.com/flex/smarter-payroll-with-paychex-flex) |
+| [Paychex Flex](https://payrollswitchguide.com/switch-to-paychex/) | December 29 (passed)†, by the two banking days its 2021 year-end guide asks for around the holidays and its payroll demonstration of October 2025 recommends. Its page for 2026 names no direct deposit day: ask Paychex for yours. December 31 (passed), 4 PM local time, is its deadline to report 2026 payroll information or changes, or before your first payroll with a 2027 check date if that comes first | Through your service representative, with an additional charge and a processing delay | [Paychex's tax and year-end page](https://go.paychex.com/tax-filing), [2021 guide (PDF)](https://go.paychex.com/sites/go/files/2021-10/2021-YE_EmployerGuide-Final-1029.pdf), [payroll demonstration](https://webinars.paychex.com/flex/smarter-payroll-with-paychex-flex) |
 | [Paycor](https://payrollswitchguide.com/switch-to-paycor/) | December 29 (passed), 3 PM ET | Reopening 2026 costs at least $750; the notice to keep the books open was due December 4, 2026 | [Paycor's year-end kit (PDF)](https://www.paycor.com/wp-content/uploads/2026/10/2026_CPA-Year-End-Kit.pdf), [hour](https://www.paycor.com/holiday-paycheck-processing-dates/) |
-| [QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) | December 23 (passed)† when your direct deposit takes 5 banking days, December 22 (passed)† if QuickBooks skips [the 24th](#december-24), December 29 (passed)† at 2 and December 30 (passed)† at 1, 5 PM PT. December 31†, before 7 AM PT, with same-day deposit. Same-day and 1-day come with Premium and Elite, 1-day also with Desktop Assisted and, by Intuit's price and holiday pages, with Workforce Payroll. See yours under Settings, Payroll settings. It processes nothing on a state holiday | Online: W-2 errors by January 3 in its final payroll checklist, by January 6 on its help page; the earlier day meets both. Desktop Assisted: by December 15 (passed) | [Lead times](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/view-change-direct-deposit-funding-time/L2QoK2Y75_US_en_US), [W-2 dates](https://quickbooks.intuit.com/learn-support/en-us/help-article/printers-printing/quickbooks-file-deliver-w-2s/L8zwjjzQf_US_en_US), [final checklist](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/final-payroll-checklist-for-2026-in-quickbooks-workforce-run-payroll-december-29-31-and-preview-your-w-2s-377548), [prices](https://quickbooks.intuit.com/payroll/pricing/) |
-| [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/) | December 24 (passed)† at 4 business days, December 29 (passed)† once two-day payroll is approved, 8 PM PT. December 30 (passed)† with instant payments from a Square balance (Cash App: December 31†). Square says a bank holiday does not move its four-day due dates, so your account may show December 25 (passed) | By January 6 (the third business day of the year): every 2026 payment submitted and recorded | [Two-day payroll](https://squareup.com/help/us/en/article/6456-two-day-payroll), [holidays](https://squareup.com/help/us/en/article/5446-square-payroll-payment-schedule), [instant payments](https://squareup.com/help/us/en/article/6917-square-payroll-pay-your-team-faster-using-your-square-balance), [run payroll](https://squareup.com/help/us/en/article/5855-run-payroll), [W-2s](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s) |
-| [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/) | December 29 (passed)† at its 2 business days for direct deposit, December 24 (passed)† on the No Tax Filing plan at its 4-day processing. A run sent on the 31st may not process in time | Payroll processed after December 31 counts for the next tax year, its article says | [Direct deposit](https://www.surepayroll.com/resources/terminology/direct-deposit), [plans](https://www.surepayroll.com/compare-switch), [year-end article](https://www.surepayroll.com/resources/article/s-corp-payroll-before-year-end) |
+| [QuickBooks Payroll](https://payrollswitchguide.com/switch-to-quickbooks-payroll/) | December 23 (passed)† when your direct deposit takes 5 banking days, December 22 (passed)† if QuickBooks skips [the 24th](#december-24), December 29 (passed)† at 2 and December 30 (passed)† at 1, 5 PM PT. December 31 (passed)†, before 7 AM PT, with same-day deposit. Same-day and 1-day come with Premium and Elite, 1-day also with Desktop Assisted and, by Intuit's price and holiday pages, with Workforce Payroll. See yours under Settings, Payroll settings. It processes nothing on a state holiday | Online: W-2 errors by January 3 in its final payroll checklist, by January 6 on its help page; the earlier day meets both. Desktop Assisted: by December 15 (passed) | [Lead times](https://quickbooks.intuit.com/learn-support/en-us/help-article/payroll/view-change-direct-deposit-funding-time/L2QoK2Y75_US_en_US), [W-2 dates](https://quickbooks.intuit.com/learn-support/en-us/help-article/printers-printing/quickbooks-file-deliver-w-2s/L8zwjjzQf_US_en_US), [final checklist](https://quickbooks.intuit.com/community/getting-the-most-out-of-quickbooks-11/final-payroll-checklist-for-2026-in-quickbooks-workforce-run-payroll-december-29-31-and-preview-your-w-2s-377548), [prices](https://quickbooks.intuit.com/payroll/pricing/) |
+| [Square Payroll](https://payrollswitchguide.com/switch-to-square-payroll/) | December 24 (passed)† at 4 business days, December 29 (passed)† once two-day payroll is approved, 8 PM PT. December 30 (passed)† with instant payments from a Square balance (Cash App: December 31 (passed)†). Square says a bank holiday does not move its four-day due dates, so your account may show December 25 (passed) | By January 6 (the third business day of the year): every 2026 payment submitted and recorded | [Two-day payroll](https://squareup.com/help/us/en/article/6456-two-day-payroll), [holidays](https://squareup.com/help/us/en/article/5446-square-payroll-payment-schedule), [instant payments](https://squareup.com/help/us/en/article/6917-square-payroll-pay-your-team-faster-using-your-square-balance), [run payroll](https://squareup.com/help/us/en/article/5855-run-payroll), [W-2s](https://squareup.com/help/us/en/article/5445-understanding-and-distributing-your-w-2s) |
+| [SurePayroll](https://payrollswitchguide.com/switch-to-surepayroll/) | December 29 (passed)† at its 2 business days for direct deposit, December 24 (passed)† on the No Tax Filing plan at its 4-day processing. A run sent on the 31st may not process in time | Payroll processed after December 31 (passed) counts for the next tax year, its article says | [Direct deposit](https://www.surepayroll.com/resources/terminology/direct-deposit), [plans](https://www.surepayroll.com/compare-switch), [year-end article](https://www.surepayroll.com/resources/article/s-corp-payroll-before-year-end) |
 | [Toast Payroll](https://payrollswitchguide.com/switch-to-toast-payroll/) | December 28 (passed)†, 4 PM CT, its due date (an older page says 4:20 PM). The latest it names is December 30 (passed)†, 4:20 PM CT, without a buffer for delays. Before going live on Toast POS: four days. Off-cycle payrolls (bonuses): December 24 (passed)†, before the last payroll of the year | By January 6; later changes miss the fourth-quarter and annual filings | [When employees are paid](https://support.toasttab.com/en/article/Toast-Payroll-When-Will-My-Employees-Be-Paid), [due dates](https://support.toasttab.com/en/article/Toast-Payroll-Payroll-Posting-Guidelines-2020), [year-end checklist](https://support.toasttab.com/en/article/Toast-Payroll-Year-End-Checklist), [off-cycle](https://support.toasttab.com/en/article/Toast-Payroll-Off-Cycle-Payrolls) |
-| [Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/) | December 28 (passed)† for direct deposit, before 3 PM ET. Every payroll with a 2026 payday has to be in by December 31 | The day to ask for W-2 adjustments was November 22, 2026; later requests are more likely to be done after filing | [Direct deposit](https://support.waveapps.com/hc/en-us/articles/36781194642708--US-Frequently-asked-questions-about-direct-deposit), [year-end dates](https://support.waveapps.com/hc/en-us/articles/360054849152-Payroll-year-end-Important-dates) |
+| [Wave Payroll](https://payrollswitchguide.com/switch-to-wave-payroll/) | December 28 (passed)† for direct deposit, before 3 PM ET. Every payroll with a 2026 payday has to be in by December 31 (passed) | The day to ask for W-2 adjustments was November 22, 2026; later requests are more likely to be done after filing | [Direct deposit](https://support.waveapps.com/hc/en-us/articles/36781194642708--US-Frequently-asked-questions-about-direct-deposit), [year-end dates](https://support.waveapps.com/hc/en-us/articles/360054849152-Payroll-year-end-Important-dates) |
 
 † Counted by this site from the provider's own lead time, back from December 31, with weekends and December 25 left out and December 24 counted: the Federal Reserve's ACH processing, which carries direct deposit, runs until 11:30 PM ET that day and starts again on December 27, and the order that closes federal offices does not mention banks (both read December 22, 2026). The other days are printed on the provider's page. All pages in the table were read December 21 to 23, 2026. Providers A to Z; this is a list, not a ranking. The January column is for recording or correcting pay that already had a 2026 payday, not for paying 2026 wages late: pay handed over in January belongs to 2027. Gusto says a backdated payroll may bring penalties and interest for late taxes. No such day was found on the Paycom pages read; Rippling names only an hour, for customers of its [Business Banking](https://www.rippling.com/blog/introducing-business-banking): 1 PM ET on payday. Buddy Punch, Deel, Paylocity, Remote and TriNet were not read for this table.
-
-**No payroll at all yet in 2026,** for example for the owner of an S corporation? Paid by check, a first payroll can still have a December 31 payday: [where, by which day, and what has to be ready first](https://payrollswitchguide.com/payroll-cost-for-s-corp-owner/#by-december-31).
 
 The payday decides the year, not the days worked: pay with a check date up to December 31, 2026 goes on the 2026 Form W-2 ([IRS, W-2 and W-3 instructions](https://www.irs.gov/instructions/iw2w3), read December 9, 2026).
 
@@ -742,8 +728,6 @@ The last day to send the first payroll of 2027 at a new provider is on [Is it to
 ## What if payday falls on Friday, January 1, 2027? {#payday-january-1}
 
 January 1 is a bank holiday, so direct deposit cannot arrive that day ([Federal Reserve](https://www.federalreserve.gov/aboutthefed/k8.htm), read December 22, 2026). It comes on Thursday, December 31, or on Monday, January 4, and that decides the tax year: paid on December 31 it goes on the 2026 Form W-2, paid in January on the 2027 form, even for work done in December ([IRS, W-2 and W-3 instructions](https://www.irs.gov/instructions/iw2w3), "Calendar year basis", read December 9, 2026). Moved to December 31, an every-other-Friday schedule has 27 paydays in 2026 and 26 in 2027, a weekly one 53 and 52.
-
-For money on December 31, send payroll by [the days in the table above](#last-day-2026-payroll), also where the payday moves by itself. "One day earlier than usual" can come a day short, because December 25 is a bank holiday too.
 
 Leave the pay date at January 1, and Gusto pays on December 31, as does Square at four-day speed or with instant payments; at Patriot and SurePayroll, and by Paycor's table, the money comes on January 4. At OnPay you have to change the date; ADP's and Paychex's pages do not say. Some states want pay on the workday before, [Delaware](https://delcode.delaware.gov/title19/c011/index.html), [Idaho](https://legislature.idaho.gov/statutesrules/idstat/Title45/T45CH6/SECT45-608/) and [Maryland](https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=gle&section=3-502) among them (read December 23).
 
@@ -794,7 +778,7 @@ Each W-2 date: [When are W-2s due for 2026 wages?](https://payrollswitchguide.co
 - FUTA tax is figured each quarter for deposits. A liability of $500 or less for a quarter is carried forward to the next; once the running total is over $500 it must be deposited by electronic funds transfer by the last day of the month after the quarter ends: Apr. 30, July 31, Oct. 31, Jan. 31. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
 - For tax year 2026, California is the only FUTA credit reduction state: employers with wages under California unemployment law check line 2 and complete Schedule A (Form 940), and may owe more FUTA tax. Source: [IRS, irs.gov/pub/irs-pdf/i940.pdf](https://www.irs.gov/pub/irs-pdf/i940.pdf).
 - Pub. 15 covers federal tax only: for state or local income tax it says to contact the state or local tax department. It says most employers pay both a federal and a state unemployment tax and points to the U.S. Department of Labor's list of state unemployment agencies. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
-- Unemployment sites closed to employers on December 31, 2026: Connecticut, Maine and Maryland ([every state](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/)).
+- Unemployment sites closed to employers on January 1, 2027: Connecticut, Maine and Maryland ([every state](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/)).
 
 More on [What is FUTA tax, and how much does an employer pay?](https://payrollswitchguide.com/what-is-futa-tax/)
 
@@ -1198,5 +1182,106 @@ What each provider publishes is on [What do payroll providers charge per month t
 - [IRS, third-party arrangements](https://www.irs.gov/businesses/small-businesses-self-employed/third-party-arrangements)
 - [IRS, outsourcing payroll and third-party payers](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers)
 - [Every reading, with the provider's page linked](https://payrollswitchguide.com/data/provider-facts.csv)
+
+This page is information, not tax, legal or payroll advice.
+
+---
+
+# What payroll taxes does an employer pay?
+
+Source: https://payrollswitchguide.com/what-payroll-taxes-does-an-employer-pay/
+Checked: 2026-12-22
+
+On December 22, 2026, IRS Publication 15 (2027) said an employer pays 6.2% social security tax on each employee's wages up to $192,300 in 2027, 1.45% Medicare tax on all wages, and 6.0% federal unemployment (FUTA) tax on the first $7,000 paid to each employee, or 0.6% after the maximum 5.4% state credit ([IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15)). For 2026 the rates are the same and the social security limit is $184,500. It also withholds the employee's own 6.2% and 1.45% and federal income tax from pay.
+
+## How much is the employer payroll tax?
+
+| Federal tax, 2026 and 2027 | Employer pays | On which wages | Also withheld from the employee? |
+|---|---|---|---|
+| Social security | 6.2% | Each employee's wages up to $184,500 in 2026, $192,300 in 2027 | Yes, 6.2% |
+| Medicare | 1.45% | All wages; no wage base limit | Yes, 1.45% |
+| Additional Medicare Tax | No employer share | Wages above $200,000 in a calendar year | Yes, 0.9% |
+| Federal unemployment (FUTA) | 6.0%, or 0.6% after the maximum 5.4% state credit | The first $7,000 paid to each employee in the year | No |
+| Federal income tax | No employer share | Figured from each employee's Form W-4 | Yes |
+
+Source for every rate and wage base: [IRS, Publication 15 (2027)](https://www.irs.gov/publications/p15), read December 22, 2026, and for 2026 [Publication 15 (2026)](https://www.irs.gov/pub/irs-prior/p15--2026.pdf), read December 4, 2026; the FUTA credit rule is also on [IRS, Topic no. 759](https://www.irs.gov/taxtopics/tc759) and who pays which tax on [IRS, Understanding employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes). The 2027 wage base is also in [SSA's notice in the Federal Register of October 26, 2026](https://www.federalregister.gov/documents/2026/10/26/2026-21796/cost-of-living-increase-and-other-determinations-for-2027). State unemployment tax comes on top: Publication 15 says most employers pay both a federal and a state unemployment tax, and the federal pages read give no state rates. The IRS pages give rates, not one dollar total per employee, and this page does not add one up.
+
+So there are two groups: taxes the employer pays on top of the wages, and taxes it takes out of the wages and passes on. This page lists each one with the IRS page that states it, read on December 22, 2026. It covers federal taxes; for state taxes it gives only what the federal pages said. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+
+## Taxes the employer pays itself
+
+- Who pays which federal employment tax: federal income tax is withheld from the employee's wages; social security and Medicare taxes are withheld from the employee and also paid by the employer; federal unemployment (FUTA) tax is paid only from the employer's own funds and is not withheld from pay. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
+- For 2027 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $192,300. The Medicare tax rate is 1.45% each, as for 2026, with no wage base limit. The FUTA tax rate is 6.0% on the first $7,000 paid to each employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- For 2026 the social security tax rate is 6.2% each for the employer and the employee (12.4% total), on wages up to the wage base limit of $184,500. The Medicare tax rate is 1.45% each (2.9% total) and has no wage base limit: all covered wages are subject to it. Source: [IRS, irs.gov/pub/irs-prior/p15--2026.pdf](https://www.irs.gov/pub/irs-prior/p15--2026.pdf).
+- For 2026 and for 2027 the FUTA rate is 6.0% on the first $7,000 paid to each employee in the year (the federal wage base). With the maximum 5.4% state credit the rate is 0.6%. Pub. 15 notes a state's wage base may be different. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- The FUTA tax rate is 6.0% on the first $7,000 paid to each employee in the year. An employer that paid its state unemployment taxes in full, by the Form 940 due date, on the same wages, in a state that is not a credit reduction state, gets the maximum 5.4% credit, which leaves a rate of 0.6%. Source: [IRS, irs.gov/taxtopics/tc759](https://www.irs.gov/taxtopics/tc759).
+- General test for 2027: an employer is subject to FUTA tax if it paid wages of $1,500 or more in any calendar quarter of 2026 or 2027, or had one or more employees for at least some part of a day in 20 or more different weeks of 2026 or of 2027. The test for 2026 is the same with 2025 and 2026. Household and farm employers have their own tests. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+A family that employs a nanny or other household employee has its own thresholds and reports on Schedule H; those are on [How does nanny payroll work in 2026?](https://payrollswitchguide.com/nanny-payroll/)
+
+## Taxes the employer withholds from pay and passes on
+
+- Withheld federal income tax and the employee's share of social security and Medicare taxes are called trust fund taxes: they are part of the employee's wages that the employer pays to the U.S. Treasury, by federal tax deposits, instead of to the employee. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Federal income tax withholding is figured from the employee's Form W-4 with the method and withholding table in Publication 15-T. Social security and Medicare withholding is each wage payment multiplied by the employee tax rate. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/underst...](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes).
+- The employer must also withhold a 0.9% Additional Medicare Tax from wages it pays an employee above $200,000 in a calendar year, starting in the pay period in which the wages pass $200,000. It is imposed only on the employee; there is no employer share. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+
+## Other years
+
+The rates and wage bases for other years are on [How much are payroll taxes?](https://payrollswitchguide.com/how-much-are-payroll-taxes/)
+
+## State payroll taxes
+
+- Pub. 15 covers federal tax only: for state or local income tax it says to contact the state or local tax department. It says most employers pay both a federal and a state unemployment tax and points to the U.S. Department of Labor's list of state unemployment agencies. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- A business with employees is responsible for state employment taxes. SBA says they vary by state and often include workers' compensation insurance, unemployment insurance taxes and temporary disability insurance, and that the business may also have to withhold state income tax; the state tax authority says how much and when. Source: [SBA, sba.gov/counseling/manage-your-business](https://www.sba.gov/counseling/manage-your-business/).
+
+The federal pages read give no state rates, and this page gives none.
+
+## How these taxes reach the government
+
+- There are two deposit schedules, monthly and semi-weekly, and the employer must work out which one it is on before each calendar year begins. What is deposited: federal income tax and Additional Medicare Tax withheld, and both the employer and employee shares of social security and Medicare taxes. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/deposit...](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes).
+- FUTA tax is figured each quarter for deposits. A liability of $500 or less for a quarter is carried forward to the next; once the running total is over $500 it must be deposited by electronic funds transfer by the last day of the month after the quarter ends: Apr. 30, July 31, Oct. 31, Jan. 31. Source: [IRS, irs.gov/publications/p15](https://www.irs.gov/publications/p15).
+- Employers that withhold federal income tax, social security or Medicare taxes file Form 941 each quarter, or Form 944 once a year if the IRS has notified them in writing. FUTA tax is reported on Form 940. At year end each employee's pay goes on Form W-2, sent to SSA with Form W-3. Source: [IRS, irs.gov/businesses/small-businesses-self-employed/deposit...](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes).
+
+The schedules and dates are on [When are payroll tax deposits, Form 941 and W-2s due?](https://payrollswitchguide.com/when-are-payroll-tax-deposits-and-forms-due/)
+
+## If a payroll provider or a PEO handles the payroll
+
+- Even with a payroll provider, the employer is ultimately responsible for paying withheld income tax and both the employer and employee shares of social security and Medicare tax. The one exception flagged: some customers of a Certified PEO (CPEO). Source: [IRS, irs.gov/businesses/small-businesses-self-employed/outsour...](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers).
+
+What a professional employer organization is, and who is liable with one, is on [What is a PEO?](https://payrollswitchguide.com/what-is-a-peo/) What payroll providers charge is on [What do payroll providers charge per month today?](https://payrollswitchguide.com/payroll-prices-today/)
+
+## Who should not switch now
+
+This page is about the taxes, not about changing providers. For an employer that is thinking of moving its payroll, the official pages read point to these cases:
+
+- An employer that has not checked, with its own EFTPS access, that the taxes on this page were deposited for the quarters already run. The IRS says the employer is ultimately responsible for them even when a provider makes the deposits.
+- An employer moving to or from an arrangement that files under a different employer identification number that has not asked what happens to the social security and FUTA wage bases already counted this year. What the IRS pages said is on [Do tax wage bases restart when I join or leave a PEO mid-year?](https://payrollswitchguide.com/do-wage-bases-restart-when-i-join-or-leave-a-peo/)
+- Anyone unsure what a change does to their own filings: ask your accountant first.
+
+## Quick answers
+
+### What are employer payroll taxes?
+
+On the IRS pages read on December 22, 2026, the federal taxes an employer pays itself are its share of social security tax, its share of Medicare tax and [federal unemployment (FUTA) tax](https://payrollswitchguide.com/what-is-futa-tax/). The employer also withholds federal income tax and the employee's share of social security and Medicare taxes from pay and deposits them. Publication 15 says most employers also pay a state unemployment tax.
+
+### Does the employer pay half of social security and Medicare?
+
+IRS Publication 15 (2027), read on December 22, 2026, gives the same rate for each side in 2027, as in 2026: social security tax is 6.2% each for the employer and the employee (12.4% total) and Medicare tax is 1.45% each (2.9% total). The 0.9% Additional Medicare Tax on wages above $200,000 is imposed only on the employee; there is no employer share.
+
+### How much does an employer pay in payroll taxes per employee?
+
+IRS Publication 15 (2027), read on December 22, 2026, gives the employer's federal share for each employee as 6.2% social security tax on that employee's wages up to $192,300 in 2027 ($184,500 in 2026), 1.45% Medicare tax on all of that employee's wages, and 6.0% FUTA tax on the first $7,000 paid to that employee in the year, or 0.6% after the maximum 5.4% credit for state unemployment tax. State unemployment tax is separate and set by each state.
+
+## Sources
+
+- [IRS: Publication 15 (2027), Employer's Tax Guide](https://www.irs.gov/publications/p15)
+- [IRS: Publication 15 (2026), Employer's Tax Guide (PDF)](https://www.irs.gov/pub/irs-prior/p15--2026.pdf)
+- [IRS: Understanding employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/understanding-employment-taxes)
+- [IRS: Topic no. 751, Social Security and Medicare withholding rates](https://www.irs.gov/taxtopics/tc751)
+- [IRS: Topic no. 759, Form 940 and FUTA tax](https://www.irs.gov/taxtopics/tc759)
+- [IRS: Depositing and reporting employment taxes](https://www.irs.gov/businesses/small-businesses-self-employed/depositing-and-reporting-employment-taxes)
+- [IRS: Outsourcing payroll and third party payers](https://www.irs.gov/businesses/small-businesses-self-employed/outsourcing-payroll-and-third-party-payers)
+- [SBA: Manage your business](https://www.sba.gov/counseling/manage-your-business/)
+- [Official facts from IRS, SSA and state pages (CSV)](https://payrollswitchguide.com/data/official.csv)
 
 This page is information, not tax, legal or payroll advice.

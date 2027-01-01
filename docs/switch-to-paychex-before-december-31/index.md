@@ -3,13 +3,11 @@
 Source: https://payrollswitchguide.com/switch-to-paychex-before-december-31/
 Checked: 2026-12-22
 
-On December 21, 2026, Paychex's pricing page showed a promotion for new payroll clients with 1 to 49 employees: six months of payroll credits, in months 4 to 9, for businesses that choose an eligible package by December 31, 2026 ([Paychex pricing](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026). Paychex says its specialists handle setup, and its switching FAQ says a move can take as few as two business days or up to a few weeks. This page contains only what Paychex's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
+On December 21, 2026, Paychex's pricing page showed a promotion for new payroll clients with 1 to 49 employees: six months of payroll credits, in months 4 to 9, for businesses that choose an eligible package by December 31, 2026 ([Paychex pricing](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026). **The promotion period in its terms ended on December 31, 2026.** Paychex says its specialists handle setup, and its switching FAQ says a move can take as few as two business days or up to a few weeks. This page contains only what Paychex's own public pages say. It is information, not tax, legal or payroll advice; ask your accountant about your own case.
 
 ## What is Paychex's December 31, 2026 offer?
 
-Six Months Free Payroll promotion, June 1 to December 31, 2026. For clients not currently receiving payroll services from Paychex, with 1 to 49 employees, that choose Paychex Flex Pro, Select, Enterprise, Express, Basic, Foundations, Advanced or Complete and process payroll for 12 consecutive months. The six free months are credits in months 4 to 9, and the promotion cannot be combined with other offers. The terms put the first payroll 'on or before 6/25/2027' and also 'during the Promotion Period', and do not say which of the two dates counts. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026.
-
-What that leaves to pay in the first 12 months on your own quote, next to other companies' listed prices: [type its price for a month](https://payrollswitchguide.com/switch-payroll-before-january-1/#first-12-months).
+Not stated, apart from the end date of an offer, December 31, 2026, which has passed. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026. Paychex's pages were last read December 22, 2026.
 
 ## How long does Paychex say switching takes?
 
@@ -63,7 +61,7 @@ For year-end offers from other providers, see [What payroll switch offers expire
 
 ### What is Paychex's December 31 promotion?
 
-Six Months Free Payroll promotion, June 1 to December 31, 2026. For clients not currently receiving payroll services from Paychex, with 1 to 49 employees, that choose Paychex Flex Pro, Select, Enterprise, Express, Basic, Foundations, Advanced or Complete and process payroll for 12 consecutive months. The six free months are credits in months 4 to 9, and the promotion cannot be combined with other offers. The terms put the first payroll 'on or before 6/25/2027' and also 'during the Promotion Period', and do not say which of the two dates counts. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026.
+Not stated, apart from the end date of an offer, December 31, 2026, which has passed. Source: [paychex.com/payroll/compare-payroll-solutions](https://www.paychex.com/payroll/compare-payroll-solutions), read December 21, 2026. Paychex's pages were last read December 22, 2026.
 
 ### How long does Paychex say it takes to switch?
 

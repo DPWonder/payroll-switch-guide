@@ -56,11 +56,6 @@
      "value": "Add-on only, not the payroll fee: Paychex Promise (a payroll cash-flow buffer service) is free for the first three months, then $99 per year.",
      "date_read": "2026-12-09",
      "source_url": "https://www.paychex.com/payroll/payroll-protection"
-    },
-    {
-     "value": "Six months of free payroll, as credits in months 4 to 9, for new payroll clients with 1 to 49 employees that choose an eligible package in the promotion period, June 1 to December 31, 2026, and process payroll for 12 consecutive months. The terms put the first payroll 'on or before 6/25/2027' and also 'during the Promotion Period', and do not say which of the two dates counts.",
-     "date_read": "2026-12-21",
-     "source_url": "https://www.paychex.com/payroll/compare-payroll-solutions"
     }
    ],
    "terms": [
@@ -189,42 +184,9 @@
    ]
   },
   {
-   "provider": "SurePayroll",
-   "page": "https://payrollswitchguide.com/surepayroll-payroll-cost/",
-   "offers": [
-    {
-     "value": "Nine months of payroll fees free over 18 months (months 1, 3, 5, 7, 9, 11, 13, 15 and 17), plus free 2026 W-2s with full-service payroll. For a small business that starts enrollment and signs the service agreement between December 1 and December 31, 2026 and keeps an active account for 18 consecutive months. The terms give no date for the first payroll.",
-     "date_read": "2026-12-22",
-     "source_url": "https://www.surepayroll.com/legal/disclaimer"
-    }
-   ],
-   "terms": [
-    {
-     "value": "Eligible client: not a household employer; no active SurePayroll payroll account; no payroll with SurePayroll in the prior 90 days; starts enrollment and signs a service agreement before the period ends; keeps an active account for 18 consecutive months. SurePayroll may end it earlier.",
-     "date_read": "2026-12-21",
-     "source_url": "https://www.surepayroll.com/legal/disclaimer"
-    },
-    {
-     "value": "Credits show on the invoice. Covers only base and per-employee payroll fees; excludes one-time exception requests, year-end fees, multi-state filing, accounting software integration and SureHR. Unused months have no cash value. Cannot be combined with any other payroll offer.",
-     "date_read": "2026-12-21",
-     "source_url": "https://www.surepayroll.com/legal/disclaimer"
-    },
-    {
-     "value": "A separate household version has the same shape: 9 free months over 18 and free 2026 W2s, December 1, 2026 until December 31, 2026, for household employer clients only.",
-     "date_read": "2026-12-21",
-     "source_url": "https://www.surepayroll.com/legal/disclaimer"
-    }
-   ]
-  },
-  {
    "provider": "Paylocity",
    "page": "https://payrollswitchguide.com/paylocity-payroll-cost/",
    "offers": [
-    {
-     "value": "A first payroll from October 1 to December 31, 2026: the second month of payroll free, plus free W-2s for 12 months. For new clients with fewer than 100 employees.",
-     "date_read": "2026-12-22",
-     "source_url": "https://www.paylocity.com/who-we-serve/company-size/small/smb-promo/terms-and-conditions/"
-    },
     {
      "value": "A first payroll from January 1 to June 30, 2027: the second month of payroll free, without the free W-2s. For new clients with fewer than 100 employees.",
      "date_read": "2026-12-22",
@@ -259,23 +221,12 @@
    "page": "https://payrollswitchguide.com/deel-payroll-cost/",
    "offers": [
     {
-     "value": "PEO only: three months of platform fees, credited at the end of the first term, on a new PEO order form of at least two years signed between July 15, 2026 and December 31, 2026. No offer is stated for Deel Payroll in the US.",
-     "date_read": "2026-12-21",
-     "source_url": "https://www.deel.com/pricing/"
-    },
-    {
      "value": "Through an existing user's referral link, a new customer gets $500 in Deel Billing Credits once it qualifies. The credits count only toward Deel services and may expire 12 months after they are added. The only stated new-customer benefit that can apply to US Payroll.",
      "date_read": "2026-12-09",
      "source_url": "https://help.letsdeel.com/hc/en-gb/articles/4631291138321-The-Deel-Referral-Program-Earn-Rewards-for-Sharing-Deel"
     }
    ],
-   "terms": [
-    {
-     "value": "PEO promo: new PEO Order Form executed between July 15, 2026 and December 31, 2026; minimum two (2) year term; credit of three (3) months of Platform Fees applied at the end of the initial term; early termination means paying full list price for the whole Order Form; Deel may withdraw it anytime.",
-     "date_read": "2026-12-21",
-     "source_url": "https://www.deel.com/pricing/"
-    }
-   ]
+   "terms": []
   },
   {
    "provider": "Remote",
