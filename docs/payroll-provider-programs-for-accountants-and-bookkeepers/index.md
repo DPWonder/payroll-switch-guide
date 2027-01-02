@@ -10,7 +10,7 @@ An accountant or bookkeeper who moves several clients from one payroll provider 
 
 What every provider asks a new customer to bring is on [What is on a payroll provider switching checklist?](https://payrollswitchguide.com/payroll-provider-switching-checklist/), and the timing of a January start is on [When do I have to switch payroll to start on January 1?](https://payrollswitchguide.com/when-to-switch-payroll-to-start-january-1/)
 
-**State unemployment sites:** Read on January 1, 2027: closed to employers in Connecticut, Maine and Maryland. [Every state, with its notice and what still works](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/).
+**State unemployment sites:** Read on January 2, 2027: closed to employers in Connecticut, Maine and Maryland. [Every state, with its notice and what still works](https://payrollswitchguide.com/which-state-unemployment-sites-are-down-for-employers/).
 
 ## What each provider's page for accountants said
 

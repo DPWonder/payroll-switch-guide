@@ -10,7 +10,7 @@ One step, your bank account, has a last day of its own: January 4 to 8 for Janua
 
 ## Can you still sign up with a new payroll company in time for the first January 2027 payday? {#first-january-payday}
 
-For January 15 at some companies, yes; for January 5 and 8 the last day has passed. Counted on January 1, for the whole setup, from what the six companies' own pages say:
+For January 15 at some companies, yes; for January 5 and 8 the last day has passed. Counted on January 2, for the whole setup, from what the six companies' own pages say:
 
 - **Payday January 15:** OnPay (start by January 4) fits by the times its pages give; at Gusto, even 2 weeks is longer than the time left, so ask; at SurePayroll, even 2 weeks is longer than the time left, so ask; the last day to start has passed at Patriot; QuickBooks and Square give no time, so ask.
 
